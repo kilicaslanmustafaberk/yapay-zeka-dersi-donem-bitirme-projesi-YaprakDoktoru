@@ -1,0 +1,16 @@
+{
+  "model": "simple_cnn",
+  "best_epoch": 29,
+  "photos": 1017,
+  "accuracy": 0.12979,
+  "macro_precision": 0.17777,
+  "macro_recall": 0.12866,
+  "macro_f1": 0.10471,
+  "classes_in_macro": 12,
+  "wrong_plant": 0.44543,
+  "median_confidence_right": 0.9433,
+  "median_confidence_wrong": 0.9351,
+  "wrong_above_90": 501,
+  "plantvillage_test_accuracy": 0.97841,
+  "plantvillage_test_macro_f1": 0.97111
+}

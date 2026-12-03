@@ -1,0 +1,16 @@
+{
+  "model": "efficientnet_b0",
+  "best_epoch": 14,
+  "photos": 1017,
+  "accuracy": 0.17011,
+  "macro_precision": 0.32815,
+  "macro_recall": 0.16469,
+  "macro_f1": 0.12009,
+  "classes_in_macro": 12,
+  "wrong_plant": 0.3058,
+  "median_confidence_right": 0.9628,
+  "median_confidence_wrong": 0.922,
+  "wrong_above_90": 462,
+  "plantvillage_test_accuracy": 0.99183,
+  "plantvillage_test_macro_f1": 0.99201
+}

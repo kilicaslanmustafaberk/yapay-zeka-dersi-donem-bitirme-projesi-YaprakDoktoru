@@ -55,3 +55,4 @@ results/tables/near_duplicates.csv
 
 # Per-photo predictions (about 1 MB each); scripts/evaluate.py regenerates them from the models
 results/eval/**/predictions_*.csv
+results/eval/**/plantdoc/**/predictions.csv

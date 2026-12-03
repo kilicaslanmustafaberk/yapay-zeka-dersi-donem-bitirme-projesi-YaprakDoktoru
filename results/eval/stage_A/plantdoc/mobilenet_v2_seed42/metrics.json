@@ -1,0 +1,16 @@
+{
+  "model": "mobilenet_v2",
+  "best_epoch": 30,
+  "photos": 1017,
+  "accuracy": 0.22616,
+  "macro_precision": 0.27685,
+  "macro_recall": 0.21773,
+  "macro_f1": 0.18419,
+  "classes_in_macro": 12,
+  "wrong_plant": 0.36775,
+  "median_confidence_right": 0.9816,
+  "median_confidence_wrong": 0.9279,
+  "wrong_above_90": 432,
+  "plantvillage_test_accuracy": 0.99183,
+  "plantvillage_test_macro_f1": 0.99218
+}

@@ -1,0 +1,16 @@
+true \ predicted,"Pepper,_bell___Bacterial_spot","Pepper,_bell___healthy",Potato___Early_blight,Potato___Late_blight,Potato___healthy,Tomato___Bacterial_spot,Tomato___Early_blight,Tomato___Late_blight,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,Tomato___healthy
+"Pepper,_bell___Bacterial_spot",20,0,3,0,0,9,21,5,2,3,0,2,0,0,0
+"Pepper,_bell___healthy",9,0,4,1,0,5,29,7,2,1,0,1,1,0,1
+Potato___Early_blight,24,0,11,4,0,11,31,9,4,4,0,1,0,0,0
+Potato___Late_blight,15,6,5,2,0,10,25,21,4,3,0,0,0,0,1
+Potato___healthy,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tomato___Bacterial_spot,34,1,4,0,0,11,34,6,2,9,0,2,1,0,1
+Tomato___Early_blight,13,0,2,0,0,13,41,4,2,2,0,1,0,0,0
+Tomato___Late_blight,22,3,1,0,0,4,35,17,10,6,0,1,2,0,0
+Tomato___Leaf_Mold,23,3,4,0,0,8,27,15,4,2,0,4,0,0,0
+Tomato___Septoria_leaf_spot,21,0,7,0,0,19,60,4,6,16,0,2,1,0,1
+Tomato___Spider_mites Two-spotted_spider_mite,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0
+Tomato___Target_Spot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,12,0,1,0,0,9,23,4,1,3,0,8,8,2,1
+Tomato___Tomato_mosaic_virus,8,3,1,0,1,6,22,4,2,1,0,1,4,0,0
+Tomato___healthy,5,15,3,0,0,4,20,11,0,1,0,0,1,0,2

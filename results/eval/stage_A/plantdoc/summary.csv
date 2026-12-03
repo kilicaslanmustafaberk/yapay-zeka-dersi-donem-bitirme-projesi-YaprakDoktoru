@@ -1,0 +1,4 @@
+model,best_epoch,photos,accuracy,macro_precision,macro_recall,macro_f1,classes_in_macro,wrong_plant,median_confidence_right,median_confidence_wrong,wrong_above_90,plantvillage_test_accuracy,plantvillage_test_macro_f1
+simple_cnn,29,1017,0.12979,0.17777,0.12866,0.10471,12,0.44543,0.9433,0.9351,501,0.97841,0.97111
+mobilenet_v2,30,1017,0.22616,0.27685,0.21773,0.18419,12,0.36775,0.9816,0.9279,432,0.99183,0.99218
+efficientnet_b0,14,1017,0.17011,0.32815,0.16469,0.12009,12,0.3058,0.9628,0.922,462,0.99183,0.99201
