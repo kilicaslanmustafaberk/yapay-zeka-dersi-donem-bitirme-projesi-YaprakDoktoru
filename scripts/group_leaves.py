@@ -44,7 +44,7 @@ from src.plantvillage import PROJECT_ROOT, RESULTS_DIR  # noqa: E402
 EMBEDDINGS = PROJECT_ROOT / "data" / "cache" / "embeddings_resnet50.npz"
 MAX_GAP = 8          # number jump that always ends a run
 MAX_GROUP = 24       # a group has at most 24 images ...
-MAX_SHARE = 0.04     # ... and at most 4% of its class
+MAX_SHARE = 0.07     # ... and at most 7% of its class
 LEAF_NAME = re.compile(r"^(?P<series>.*?leaf)\s*(?P<num>\d+)\b.*$", re.I)
 TRAILING_NUMBER = re.compile(r"^(?P<series>.*?)[\s_]*(?P<num>\d+)$")
 

@@ -1,0 +1,16 @@
+label,class,crop,disease,images,excluded,used,leaf_groups
+0,"Pepper,_bell___Bacterial_spot","Pepper,_bell",Bacterial_spot,997,0,997,175
+1,"Pepper,_bell___healthy","Pepper,_bell",healthy,1478,1,1477,166
+2,Potato___Early_blight,Potato,Early_blight,1000,0,1000,250
+3,Potato___Late_blight,Potato,Late_blight,1000,0,1000,250
+4,Potato___healthy,Potato,healthy,152,0,152,38
+5,Tomato___Bacterial_spot,Tomato,Bacterial_spot,2127,0,2127,532
+6,Tomato___Early_blight,Tomato,Early_blight,1000,0,1000,251
+7,Tomato___Late_blight,Tomato,Late_blight,1909,10,1899,307
+8,Tomato___Leaf_Mold,Tomato,Leaf_Mold,952,0,952,238
+9,Tomato___Septoria_leaf_spot,Tomato,Septoria_leaf_spot,1771,0,1771,308
+10,Tomato___Spider_mites Two-spotted_spider_mite,Tomato,Spider_mites Two-spotted_spider_mite,1676,0,1676,419
+11,Tomato___Target_Spot,Tomato,Target_Spot,1404,0,1404,107
+12,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato_Yellow_Leaf_Curl_Virus,5357,0,5357,892
+13,Tomato___Tomato_mosaic_virus,Tomato,Tomato_mosaic_virus,373,0,373,31
+14,Tomato___healthy,Tomato,healthy,1591,6,1585,306

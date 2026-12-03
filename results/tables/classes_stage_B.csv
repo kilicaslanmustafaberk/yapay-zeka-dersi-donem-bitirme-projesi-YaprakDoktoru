@@ -1,0 +1,28 @@
+label,class,crop,disease,images,excluded,used,leaf_groups
+0,Apple___Apple_scab,Apple,Apple_scab,630,0,630,108
+1,Apple___Black_rot,Apple,Black_rot,621,0,621,71
+2,Apple___Cedar_apple_rust,Apple,Cedar_apple_rust,275,0,275,69
+3,Apple___healthy,Apple,healthy,1645,7,1638,257
+4,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize),Cercospora_leaf_spot Gray_leaf_spot,513,0,513,43
+5,Corn_(maize)___Common_rust_,Corn_(maize),Common_rust_,1192,0,1192,99
+6,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize),Northern_Leaf_Blight,985,0,985,79
+7,Corn_(maize)___healthy,Corn_(maize),healthy,1162,0,1162,102
+8,Grape___Black_rot,Grape,Black_rot,1180,0,1180,295
+9,Grape___Esca_(Black_Measles),Grape,Esca_(Black_Measles),1383,0,1383,346
+10,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape,Leaf_blight_(Isariopsis_Leaf_Spot),1076,0,1076,269
+11,Grape___healthy,Grape,healthy,423,0,423,30
+12,"Pepper,_bell___Bacterial_spot","Pepper,_bell",Bacterial_spot,997,0,997,175
+13,"Pepper,_bell___healthy","Pepper,_bell",healthy,1478,1,1477,166
+14,Potato___Early_blight,Potato,Early_blight,1000,0,1000,250
+15,Potato___Late_blight,Potato,Late_blight,1000,0,1000,250
+16,Potato___healthy,Potato,healthy,152,0,152,38
+17,Tomato___Bacterial_spot,Tomato,Bacterial_spot,2127,0,2127,532
+18,Tomato___Early_blight,Tomato,Early_blight,1000,0,1000,251
+19,Tomato___Late_blight,Tomato,Late_blight,1909,10,1899,307
+20,Tomato___Leaf_Mold,Tomato,Leaf_Mold,952,0,952,238
+21,Tomato___Septoria_leaf_spot,Tomato,Septoria_leaf_spot,1771,0,1771,308
+22,Tomato___Spider_mites Two-spotted_spider_mite,Tomato,Spider_mites Two-spotted_spider_mite,1676,0,1676,419
+23,Tomato___Target_Spot,Tomato,Target_Spot,1404,0,1404,107
+24,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato_Yellow_Leaf_Curl_Virus,5357,0,5357,892
+25,Tomato___Tomato_mosaic_virus,Tomato,Tomato_mosaic_virus,373,0,373,31
+26,Tomato___healthy,Tomato,healthy,1591,6,1585,306
