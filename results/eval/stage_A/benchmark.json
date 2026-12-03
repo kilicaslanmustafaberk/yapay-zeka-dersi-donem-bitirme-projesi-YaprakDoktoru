@@ -1,0 +1,44 @@
+{
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_threads_used": 16,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "photos_timed": 100,
+  "warmup_runs": 10,
+  "preprocess_ms_median": 1.2,
+  "models": {
+    "simple_cnn": {
+      "model": "simple_cnn",
+      "test_accuracy": "0.97841",
+      "test_macro_f1": "0.97111",
+      "test_mistakes": 74,
+      "parameters": 392751,
+      "file_mb": 1.6,
+      "cpu_ms_per_photo": 4.52,
+      "cpu_ms_with_preprocess": 5.72,
+      "gpu_ms_per_photo": 2.28
+    },
+    "mobilenet_v2": {
+      "model": "mobilenet_v2",
+      "test_accuracy": "0.99183",
+      "test_macro_f1": "0.99218",
+      "test_mistakes": 28,
+      "parameters": 2243087,
+      "file_mb": 9.2,
+      "cpu_ms_per_photo": 7.59,
+      "cpu_ms_with_preprocess": 8.79,
+      "gpu_ms_per_photo": 3.33
+    },
+    "efficientnet_b0": {
+      "model": "efficientnet_b0",
+      "test_accuracy": "0.99183",
+      "test_macro_f1": "0.99201",
+      "test_mistakes": 28,
+      "parameters": 4026763,
+      "file_mb": 16.4,
+      "cpu_ms_per_photo": 11.11,
+      "cpu_ms_with_preprocess": 12.31,
+      "gpu_ms_per_photo": 5.36
+    }
+  }
+}

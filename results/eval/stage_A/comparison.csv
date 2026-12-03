@@ -1,0 +1,4 @@
+model,test_accuracy,test_macro_f1,test_mistakes,parameters,file_mb,cpu_ms_per_photo,cpu_ms_with_preprocess,gpu_ms_per_photo
+simple_cnn,0.97841,0.97111,74,392751,1.6,4.52,5.72,2.28
+mobilenet_v2,0.99183,0.99218,28,2243087,9.2,7.59,8.79,3.33
+efficientnet_b0,0.99183,0.99201,28,4026763,16.4,11.11,12.31,5.36
