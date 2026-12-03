@@ -1,0 +1,75 @@
+#!/bin/sh
+# Yaprak Doktoru - pre-commit hook
+# Stops the commit if a staged file is private, a dataset/model/venv file,
+# larger than 50 MB, or contains text that looks like a password or key.
+
+MAX_BYTES=52428800  # 50 MB
+fail=0
+
+# 1) Forbidden paths (case-insensitive).
+#    -z / NUL separation keeps names with spaces or Turkish letters intact.
+git diff --cached --name-only --diff-filter=ACMR -z |
+while IFS= read -r -d '' path; do
+    lower=$(printf '%s' "$path" | tr '[:upper:]' '[:lower:]')
+    case "$lower" in
+        claude.md|*/claude.md|claude.local.md|*/claude.local.md)
+            echo "BLOCKED: private file: $path" >&2; echo x ;;
+        ozel/*|*/ozel/*)
+            echo "BLOCKED: private folder ozel/: $path" >&2; echo x ;;
+        ilk-mesaj.md|kurulum.md|*ai_kullanim_beyani*)
+            echo "BLOCKED: private note: $path" >&2; echo x ;;
+        .claude/*|*/.claude/*)
+            echo "BLOCKED: Claude settings: $path" >&2; echo x ;;
+        data/*|*/data/*|datasets/*|*/datasets/*)
+            echo "BLOCKED: dataset folder: $path" >&2; echo x ;;
+        .venv/*|venv/*|env/*)
+            echo "BLOCKED: virtual environment: $path" >&2; echo x ;;
+        checkpoints/*|*/checkpoints/*|runs/*|*/runs/*)
+            echo "BLOCKED: training output: $path" >&2; echo x ;;
+        *.pt|*.pth|*.ckpt|*.onnx)
+            echo "BLOCKED: model file (goes to GitHub Releases): $path" >&2; echo x ;;
+        *.zip|*.tar|*.tar.gz|*.7z)
+            echo "BLOCKED: archive file: $path" >&2; echo x ;;
+        .env|.env.*|*/.env|*/.env.*|*.key|*.pem)
+            echo "BLOCKED: secret file: $path" >&2; echo x ;;
+    esac
+done > "${TMPDIR:-/tmp}/yd_precommit_$$"
+if [ -s "${TMPDIR:-/tmp}/yd_precommit_$$" ]; then fail=1; fi
+rm -f "${TMPDIR:-/tmp}/yd_precommit_$$"
+
+# 2) Files larger than 50 MB.
+git diff --cached --name-only --diff-filter=ACMR -z |
+while IFS= read -r -d '' path; do
+    size=$(git cat-file -s ":$path" 2>/dev/null || echo 0)
+    if [ "$size" -gt "$MAX_BYTES" ]; then
+        echo "BLOCKED: file larger than 50 MB ($size bytes): $path" >&2
+        echo x
+    fi
+done > "${TMPDIR:-/tmp}/yd_precommit_size_$$"
+if [ -s "${TMPDIR:-/tmp}/yd_precommit_size_$$" ]; then fail=1; fi
+rm -f "${TMPDIR:-/tmp}/yd_precommit_size_$$"
+
+# 3) Password / key / token patterns in added lines.
+secrets=$(git diff --cached -U0 --no-color --diff-filter=ACMR -- . ':(exclude).githooks/*' |
+    grep -E '^\+' | grep -v '^+++' |
+    grep -E -i -e '-----BEGIN [A-Z ]*PRIVATE KEY-----' \
+              -e 'AKIA[0-9A-Z]{16}' \
+              -e 'gh[pousr]_[A-Za-z0-9]{30,}' \
+              -e 'github_pat_[A-Za-z0-9_]{20,}' \
+              -e 'sk-[A-Za-z0-9_-]{20,}' \
+              -e 'hf_[A-Za-z0-9]{30,}' \
+              -e 'xox[abprs]-[A-Za-z0-9-]{10,}' \
+              -e '(password|passwd|secret|api[_-]?key|token)[[:space:]]*[:=][[:space:]]*["'\''][^"'\'']{6,}["'\'']')
+if [ -n "$secrets" ]; then
+    echo "BLOCKED: text that looks like a password/key/token:" >&2
+    printf '%s\n' "$secrets" | cut -c1-120 >&2
+    fail=1
+fi
+
+if [ "$fail" -ne 0 ]; then
+    echo "" >&2
+    echo "Commit stopped by .githooks/pre-commit. Unstage the files above:" >&2
+    echo "    git restore --staged <file>" >&2
+    exit 1
+fi
+exit 0

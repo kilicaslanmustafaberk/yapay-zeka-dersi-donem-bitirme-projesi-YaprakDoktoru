@@ -1,0 +1,50 @@
+# ===== GİZLİ: ASLA GITHUB'A GİTMEZ =====
+CLAUDE.md
+CLAUDE.local.md
+ozel/
+.claude/
+ILK-MESAJ.md
+KURULUM.md
+
+# ===== Veri ve büyük dosyalar =====
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ===== Eğitim çıktıları =====
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ===== Paketleme =====
+build/
+dist/
+*.spec.bak
+
+# ===== Gizli bilgiler =====
+.env
+.env.*
+*.key
+*.pem
+
+# ===== Sistem =====
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

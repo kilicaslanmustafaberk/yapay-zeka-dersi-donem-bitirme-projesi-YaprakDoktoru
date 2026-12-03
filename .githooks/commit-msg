@@ -1,0 +1,28 @@
+#!/bin/sh
+# Yaprak Doktoru - commit-msg hook
+# Stops the commit unless BOTH team members appear on it:
+#   - author: Mustafa Berk Kılıçaslan
+#   - co-author trailer: Efe Bafralı
+
+MSG_FILE="$1"
+AUTHOR_EMAIL="kilicaslanmustafaberk@gmail.com"
+COAUTHOR_EMAIL="efebafrali08@gmail.com"
+fail=0
+
+author=$(git var GIT_AUTHOR_IDENT)
+case "$author" in
+    *"<$AUTHOR_EMAIL>"*) ;;
+    *)
+        echo "BLOCKED: commit author must be Mustafa Berk Kılıçaslan <$AUTHOR_EMAIL>" >&2
+        echo "         current author: $author" >&2
+        fail=1 ;;
+esac
+
+# Only real trailers at the end of the message count (GitHub reads these).
+if ! git interpret-trailers --parse "$MSG_FILE" |
+        grep -i -q "^co-authored-by: .*<$COAUTHOR_EMAIL>\$"; then
+    echo "BLOCKED: missing trailer: Co-authored-by: Efe Bafralı <$COAUTHOR_EMAIL>" >&2
+    fail=1
+fi
+
+exit $fail

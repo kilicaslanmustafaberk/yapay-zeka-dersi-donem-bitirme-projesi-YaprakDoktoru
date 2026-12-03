@@ -1,0 +1,9 @@
+#!/bin/sh
+# Yaprak Doktoru - prepare-commit-msg hook
+# Automatically adds the co-author line for Efe Bafralı to every commit message.
+
+MSG_FILE="$1"
+
+git interpret-trailers --in-place --if-exists addIfDifferent \
+    --trailer "Co-authored-by: Efe Bafralı <efebafrali08@gmail.com>" \
+    "$MSG_FILE"

@@ -1,0 +1,13 @@
+# Normalize line endings in the repository.
+* text=auto
+
+# Git hooks are shell scripts: they must keep Unix (LF) line endings to run.
+.githooks/* text eol=lf
+*.sh text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.onnx binary
+*.exe binary
