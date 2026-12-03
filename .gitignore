@@ -48,3 +48,7 @@ desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Large result tables that scripts/check_images.py regenerates in about a minute
+results/tables/image_index.csv
+results/tables/near_duplicates.csv

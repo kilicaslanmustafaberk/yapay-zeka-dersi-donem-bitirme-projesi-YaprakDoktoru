@@ -1,0 +1,15 @@
+class,images,true_leaves,rule_groups,largest_group,same_leaf_pairs,pairs_separated,separated_percent
+Apple___Apple_scab,630,108,48,23,1644,44,2.68
+Apple___Black_rot,621,71,54,24,2858,394,13.79
+Apple___Cedar_apple_rust,275,69,58,11,411,97,23.6
+Apple___healthy,1645,257,124,24,4699,376,8.0
+Grape___Black_rot,1180,295,102,24,1770,11,0.62
+Grape___Esca_(Black_Measles),1383,346,113,24,2073,12,0.58
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),1076,269,81,24,1614,3,0.19
+"Pepper,_bell___Bacterial_spot",997,175,74,24,3069,176,5.73
+Potato___Early_blight,1000,250,89,24,1500,14,0.93
+Potato___Late_blight,1000,250,79,24,1500,7,0.47
+Potato___healthy,152,38,47,6,228,68,29.82
+Tomato___Bacterial_spot,2127,532,198,24,3189,92,2.88
+Tomato___Leaf_Mold,952,238,73,24,1428,32,2.24
+Tomato___Spider_mites Two-spotted_spider_mite,1676,419,130,24,2514,86,3.42
