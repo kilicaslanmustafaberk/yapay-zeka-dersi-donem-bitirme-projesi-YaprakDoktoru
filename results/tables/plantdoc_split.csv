@@ -1,0 +1,1774 @@
+class,file,plantdoc_set,group,split
+Apple___Apple_scab,test/Apple Scab Leaf/0d9a9af556.jpg,test,Apple___Apple_scab:0,train
+Apple___Apple_scab,test/Apple Scab Leaf/9eaa4922b7.jpg,test,Apple___Apple_scab:1,test
+Apple___Apple_scab,test/Apple Scab Leaf/c81a10615f.jpg,test,Apple___Apple_scab:2,train
+Apple___Apple_scab,test/Apple Scab Leaf/6d7d30a4da.jpg,test,Apple___Apple_scab:3,train
+Apple___Apple_scab,test/Apple Scab Leaf/0628b3946f.jpg,test,Apple___Apple_scab:4,train
+Apple___Apple_scab,test/Apple Scab Leaf/298e962e7d.jpg,test,Apple___Apple_scab:5,train
+Apple___Apple_scab,test/Apple Scab Leaf/93cf87a47d.jpg,test,Apple___Apple_scab:6,test
+Apple___Apple_scab,test/Apple Scab Leaf/bd4a04f869.jpg,test,Apple___Apple_scab:7,test
+Apple___Apple_scab,test/Apple Scab Leaf/e59df29d0b.jpg,test,Apple___Apple_scab:8,train
+Apple___Apple_scab,test/Apple Scab Leaf/669a3b9bc0.jpg,test,Apple___Apple_scab:9,train
+Apple___Apple_scab,train/Apple Scab Leaf/b7635e39d7.jpg,train,Apple___Apple_scab:10,train
+Apple___Apple_scab,train/Apple Scab Leaf/56ba5eff07.jpg,train,Apple___Apple_scab:11,train
+Apple___Apple_scab,train/Apple Scab Leaf/3d35b64e2f.jpg,train,Apple___Apple_scab:12,test
+Apple___Apple_scab,train/Apple Scab Leaf/652f14d121.jpg,train,Apple___Apple_scab:13,train
+Apple___Apple_scab,train/Apple Scab Leaf/14acf04846.jpeg,train,Apple___Apple_scab:14,train
+Apple___Apple_scab,train/Apple Scab Leaf/56b0ef84e1.jpg,train,Apple___Apple_scab:15,test
+Apple___Apple_scab,train/Apple Scab Leaf/12bf7c1327.jpg,train,Apple___Apple_scab:16,train
+Apple___Apple_scab,train/Apple Scab Leaf/4e784612ef.jpg,train,Apple___Apple_scab:17,val
+Apple___Apple_scab,train/Apple Scab Leaf/e7afb9d949.jpg,train,Apple___Apple_scab:18,train
+Apple___Apple_scab,train/Apple Scab Leaf/a958b435eb.jpg,train,Apple___Apple_scab:18,train
+Apple___Apple_scab,train/Apple Scab Leaf/9ed5f20b36.jpg,train,Apple___Apple_scab:19,train
+Apple___Apple_scab,train/Apple Scab Leaf/6a83974f71.jpg,train,Apple___Apple_scab:20,train
+Apple___Apple_scab,train/Apple Scab Leaf/540dad9393.jpg,train,Apple___Apple_scab:21,train
+Apple___Apple_scab,train/Apple Scab Leaf/2a3d7701a1.jpg,train,Apple___Apple_scab:22,test
+Apple___Apple_scab,train/Apple Scab Leaf/d06220ad64.jpg,train,Apple___Apple_scab:23,train
+Apple___Apple_scab,train/Apple Scab Leaf/fcf358937b.jpg,train,Apple___Apple_scab:24,train
+Apple___Apple_scab,train/Apple Scab Leaf/8f43ee6442.jpg,train,Apple___Apple_scab:25,val
+Apple___Apple_scab,train/Apple Scab Leaf/2f4c5b464a.jpg,train,Apple___Apple_scab:75,val
+Apple___Apple_scab,train/Apple Scab Leaf/fc904c41ff.jpg,train,Apple___Apple_scab:26,train
+Apple___Apple_scab,train/Apple Scab Leaf/276fdd026c.jpg,train,Apple___Apple_scab:27,train
+Apple___Apple_scab,train/Apple Scab Leaf/30fb382141.jpg,train,Apple___Apple_scab:28,val
+Apple___Apple_scab,train/Apple Scab Leaf/a4929e3229.jpg,train,Apple___Apple_scab:29,test
+Apple___Apple_scab,train/Apple Scab Leaf/f29c31a7fc.jpg,train,Apple___Apple_scab:30,test
+Apple___Apple_scab,train/Apple Scab Leaf/43a06baa35.jpg,train,Apple___Apple_scab:31,val
+Apple___Apple_scab,train/Apple Scab Leaf/4996691c5a.jpg,train,Apple___Apple_scab:32,test
+Apple___Apple_scab,train/Apple Scab Leaf/0e4cc2f30a.jpg,train,Apple___Apple_scab:33,train
+Apple___Apple_scab,train/Apple Scab Leaf/db542c59d1.jpg,train,Apple___Apple_scab:34,val
+Apple___Apple_scab,train/Apple Scab Leaf/4aba54825c.jpg,train,Apple___Apple_scab:35,train
+Apple___Apple_scab,train/Apple Scab Leaf/32e81eec4e.jpg,train,Apple___Apple_scab:36,test
+Apple___Apple_scab,train/Apple Scab Leaf/42b22e78a8.jpg,train,Apple___Apple_scab:37,train
+Apple___Apple_scab,train/Apple Scab Leaf/c7bb66a113.jpg,train,Apple___Apple_scab:38,val
+Apple___Apple_scab,train/Apple Scab Leaf/999d8c5404.jpg,train,Apple___Apple_scab:39,train
+Apple___Apple_scab,train/Apple Scab Leaf/c0e98d31e5.jpg,train,Apple___Apple_scab:40,train
+Apple___Apple_scab,train/Apple Scab Leaf/5588f816b2.jpg,train,Apple___Apple_scab:41,val
+Apple___Apple_scab,train/Apple Scab Leaf/fede24a140.jpg,train,Apple___Apple_scab:42,val
+Apple___Apple_scab,train/Apple Scab Leaf/12188cc988.jpg,train,Apple___Apple_scab:43,train
+Apple___Apple_scab,train/Apple Scab Leaf/b328a7fe48.jpg,train,Apple___Apple_scab:44,train
+Apple___Apple_scab,train/Apple Scab Leaf/2c5987b7b7.jpg,train,Apple___Apple_scab:45,train
+Apple___Apple_scab,train/Apple Scab Leaf/63f98ef379.jpg,train,Apple___Apple_scab:46,test
+Apple___Apple_scab,train/Apple Scab Leaf/4549a7f170.jpg,train,Apple___Apple_scab:47,val
+Apple___Apple_scab,train/Apple Scab Leaf/b4fa78733e.jpg,train,Apple___Apple_scab:48,val
+Apple___Apple_scab,train/Apple Scab Leaf/7358e2efad.jpg,train,Apple___Apple_scab:49,val
+Apple___Apple_scab,train/Apple Scab Leaf/449b4725a7.jpg,train,Apple___Apple_scab:50,test
+Apple___Apple_scab,train/Apple Scab Leaf/3ca7614544.jpg,train,Apple___Apple_scab:51,train
+Apple___Apple_scab,train/Apple Scab Leaf/2868419002.jpg,train,Apple___Apple_scab:52,test
+Apple___Apple_scab,train/Apple Scab Leaf/d22444164b.jpg,train,Apple___Apple_scab:53,train
+Apple___Apple_scab,train/Apple Scab Leaf/d6df07eef1.jpg,train,Apple___Apple_scab:54,train
+Apple___Apple_scab,train/Apple Scab Leaf/0df17580d3.jpg,train,Apple___Apple_scab:55,train
+Apple___Apple_scab,train/Apple Scab Leaf/efb300ebbb.jpg,train,Apple___Apple_scab:56,train
+Apple___Apple_scab,train/Apple Scab Leaf/7722e83f8d.jpg,train,Apple___Apple_scab:57,val
+Apple___Apple_scab,train/Apple Scab Leaf/7792f1d3d8.jpg,train,Apple___Apple_scab:58,train
+Apple___Apple_scab,train/Apple Scab Leaf/84ce8d5b32.jpg,train,Apple___Apple_scab:59,train
+Apple___Apple_scab,train/Apple Scab Leaf/508462885b.jpg,train,Apple___Apple_scab:60,train
+Apple___Apple_scab,train/Apple Scab Leaf/c8b43c335c.jpg,train,Apple___Apple_scab:61,train
+Apple___Apple_scab,train/Apple Scab Leaf/5156a5803b.jpg,train,Apple___Apple_scab:62,train
+Apple___Apple_scab,train/Apple Scab Leaf/51f967e989.jpg,train,Apple___Apple_scab:63,test
+Apple___Apple_scab,train/Apple Scab Leaf/470ae19626.jpg,train,Apple___Apple_scab:64,train
+Apple___Apple_scab,train/Apple Scab Leaf/23fe356d45.jpg,train,Apple___Apple_scab:65,train
+Apple___Apple_scab,train/Apple Scab Leaf/db0f298884.jpg,train,Apple___Apple_scab:66,val
+Apple___Apple_scab,train/Apple Scab Leaf/ecfeaa019b.jpg,train,Apple___Apple_scab:67,train
+Apple___Apple_scab,train/Apple Scab Leaf/87a7227987.jpg,train,Apple___Apple_scab:68,val
+Apple___Apple_scab,train/Apple Scab Leaf/83fd3accd8.jpg,train,Apple___Apple_scab:69,train
+Apple___Apple_scab,train/Apple Scab Leaf/e780c65d6b.jpg,train,Apple___Apple_scab:70,test
+Apple___Apple_scab,train/Apple Scab Leaf/c67293326b.jpg,train,Apple___Apple_scab:71,train
+Apple___Apple_scab,train/Apple Scab Leaf/eeb6fed776.jpg,train,Apple___Apple_scab:72,val
+Apple___Apple_scab,train/Apple Scab Leaf/8c90400a6e.jpg,train,Apple___Apple_scab:73,train
+Apple___Apple_scab,train/Apple Scab Leaf/910aeceee7.jpg,train,Apple___Apple_scab:74,train
+Apple___Apple_scab,train/Apple Scab Leaf/b440d7565e.jpg,train,Apple___Apple_scab:75,val
+Apple___Apple_scab,train/Apple Scab Leaf/497523051d.jpg,train,Apple___Apple_scab:76,train
+Apple___Apple_scab,train/Apple Scab Leaf/a71e20a4b7.jpg,train,Apple___Apple_scab:77,train
+Apple___Apple_scab,train/Apple Scab Leaf/6191f46a2c.jpg,train,Apple___Apple_scab:78,val
+Apple___Apple_scab,train/Apple Scab Leaf/c2c7e5277f.jpg,train,Apple___Apple_scab:79,train
+Apple___Apple_scab,train/Apple Scab Leaf/dad48e6cc4.jpg,train,Apple___Apple_scab:80,train
+Apple___Apple_scab,train/Apple Scab Leaf/460db1a3bc.jpg,train,Apple___Apple_scab:81,train
+Apple___Apple_scab,train/Apple Scab Leaf/838ffc69de.jpg,train,Apple___Apple_scab:82,test
+Apple___Apple_scab,train/Apple Scab Leaf/db95d5e050.jpg,train,Apple___Apple_scab:83,train
+Apple___Apple_scab,train/Apple Scab Leaf/24bfc33715.jpg,train,Apple___Apple_scab:84,train
+Apple___Apple_scab,train/Apple Scab Leaf/a4f0609226.jpg,train,Apple___Apple_scab:85,train
+Apple___Apple_scab,train/Apple Scab Leaf/0670a8d919.jpg,train,Apple___Apple_scab:86,test
+Apple___Apple_scab,train/Apple Scab Leaf/8298f7e659.jpg,train,Apple___Apple_scab:87,train
+Apple___Apple_scab,train/Apple Scab Leaf/bcc50e4193.jpg,train,Apple___Apple_scab:88,test
+Apple___Cedar_apple_rust,test/Apple rust leaf/9ffaf070c0.jpg,test,Apple___Cedar_apple_rust:0,val
+Apple___Cedar_apple_rust,test/Apple rust leaf/26ac0d59db.jpg,test,Apple___Cedar_apple_rust:1,train
+Apple___Cedar_apple_rust,test/Apple rust leaf/0f0795199a.jpg,test,Apple___Cedar_apple_rust:2,val
+Apple___Cedar_apple_rust,test/Apple rust leaf/c3213bb1f5.jpg,test,Apple___Cedar_apple_rust:3,train
+Apple___Cedar_apple_rust,test/Apple rust leaf/62cb9dc12d.jpg,test,Apple___Cedar_apple_rust:4,train
+Apple___Cedar_apple_rust,test/Apple rust leaf/ee61f1d731.jpg,test,Apple___Cedar_apple_rust:5,train
+Apple___Cedar_apple_rust,test/Apple rust leaf/fae1140bd7.jpg,test,Apple___Cedar_apple_rust:6,train
+Apple___Cedar_apple_rust,test/Apple rust leaf/841186f4f3.jpg,test,Apple___Cedar_apple_rust:7,val
+Apple___Cedar_apple_rust,test/Apple rust leaf/387b6662d0.jpg,test,Apple___Cedar_apple_rust:8,val
+Apple___Cedar_apple_rust,test/Apple rust leaf/9d4b97872d.jpg,test,Apple___Cedar_apple_rust:9,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/1f831e854f.jpg,train,Apple___Cedar_apple_rust:10,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/94ba07de97.jpg,train,Apple___Cedar_apple_rust:11,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/57e305c320.jpg,train,Apple___Cedar_apple_rust:12,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/b09cc8c4fb.jpg,train,Apple___Cedar_apple_rust:13,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/c7fee1f663.jpg,train,Apple___Cedar_apple_rust:14,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/2a20368a0d.jpg,train,Apple___Cedar_apple_rust:67,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/f85658ac97.jpg,train,Apple___Cedar_apple_rust:67,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/17675493e8.jpg,train,Apple___Cedar_apple_rust:26,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/4359e165a9.jpg,train,Apple___Cedar_apple_rust:15,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/d0ed983d59.jpg,train,Apple___Cedar_apple_rust:16,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/1ebf707c40.jpg,train,Apple___Cedar_apple_rust:17,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/4b2cb5d919.jpg,train,Apple___Cedar_apple_rust:18,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/3a572d2844.jpg,train,Apple___Cedar_apple_rust:19,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/00998d4b0f.jpg,train,Apple___Cedar_apple_rust:20,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/92c5c3c2cc.jpg,train,Apple___Cedar_apple_rust:21,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/db08c7f549.jpg,train,Apple___Cedar_apple_rust:67,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/9d43486eb5.jpg,train,Apple___Cedar_apple_rust:22,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/79e659b1c2.jpg,train,Apple___Cedar_apple_rust:55,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/f767b3ccd3.jpg,train,Apple___Cedar_apple_rust:23,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/4e3916e832.jpg,train,Apple___Cedar_apple_rust:24,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/2830e4d650.jpg,train,Apple___Cedar_apple_rust:25,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/a3d64b83ae.jpg,train,Apple___Cedar_apple_rust:26,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/f3b8b2d3e6.jpg,train,Apple___Cedar_apple_rust:27,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/a99a17cb64.jpg,train,Apple___Cedar_apple_rust:55,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/b0cebf7cd8.jpg,train,Apple___Cedar_apple_rust:28,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/8000efd306.jpg,train,Apple___Cedar_apple_rust:29,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/56f1553e6f.jpg,train,Apple___Cedar_apple_rust:30,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/b7e44401d9.jpg,train,Apple___Cedar_apple_rust:31,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/253d5cb98c.jpg,train,Apple___Cedar_apple_rust:32,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/ecdc899130.jpg,train,Apple___Cedar_apple_rust:33,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/32622a0068.jpg,train,Apple___Cedar_apple_rust:34,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/1401c3b1bf.jpg,train,Apple___Cedar_apple_rust:35,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/0d7127fdd4.jpg,train,Apple___Cedar_apple_rust:36,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/424a7d6888.jpg,train,Apple___Cedar_apple_rust:37,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/e4f8ddf7c5.jpg,train,Apple___Cedar_apple_rust:38,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/5572cf9ad8.jpg,train,Apple___Cedar_apple_rust:39,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/b54a1bc460.jpg,train,Apple___Cedar_apple_rust:40,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/918e3e64c6.jpg,train,Apple___Cedar_apple_rust:41,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/50698c164c.jpg,train,Apple___Cedar_apple_rust:42,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/f716d1ba9d.jpg,train,Apple___Cedar_apple_rust:43,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/a15d122965.jpg,train,Apple___Cedar_apple_rust:44,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/53d3c4a000.jpg,train,Apple___Cedar_apple_rust:45,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/51a8dd5180.jpg,train,Apple___Cedar_apple_rust:46,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/df5b31c159.jpg,train,Apple___Cedar_apple_rust:47,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/dbacf2f2a8.jpg,train,Apple___Cedar_apple_rust:48,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/d3a08980f4.jpg,train,Apple___Cedar_apple_rust:49,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/f2428480e3.jpg,train,Apple___Cedar_apple_rust:50,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/99bbaba77c.jpg,train,Apple___Cedar_apple_rust:51,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/1915056643.jpg,train,Apple___Cedar_apple_rust:52,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/9a39fdae3e.jpg,train,Apple___Cedar_apple_rust:53,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/2b44c0f98a.jpg,train,Apple___Cedar_apple_rust:55,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/4bdd3c6b19.jpg,train,Apple___Cedar_apple_rust:54,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/dbb9ca9149.jpg,train,Apple___Cedar_apple_rust:55,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/93776eaf2b.jpg,train,Apple___Cedar_apple_rust:55,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/bf1b5f21a1.jpg,train,Apple___Cedar_apple_rust:56,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/ab08efbcd9.jpg,train,Apple___Cedar_apple_rust:57,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/6728a8bd96.jpg,train,Apple___Cedar_apple_rust:58,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/5957c42157.jpg,train,Apple___Cedar_apple_rust:59,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/efa211047d.jpg,train,Apple___Cedar_apple_rust:60,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/abe3e46322.jpg,train,Apple___Cedar_apple_rust:61,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/2414250c6c.jpg,train,Apple___Cedar_apple_rust:62,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/b26ae04018.jpg,train,Apple___Cedar_apple_rust:63,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/d0418a4778.jpg,train,Apple___Cedar_apple_rust:64,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/9127fe8f08.jpg,train,Apple___Cedar_apple_rust:65,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/50faa0fbc2.jpg,train,Apple___Cedar_apple_rust:66,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/71a3470f78.jpg,train,Apple___Cedar_apple_rust:67,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/26ad0a2d62.jpg,train,Apple___Cedar_apple_rust:68,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/a984725501.jpg,train,Apple___Cedar_apple_rust:69,val
+Apple___Cedar_apple_rust,train/Apple rust leaf/a3bbd2ba64.jpg,train,Apple___Cedar_apple_rust:70,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/3b09d20bcd.jpg,train,Apple___Cedar_apple_rust:71,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/baf8f80772.jpg,train,Apple___Cedar_apple_rust:72,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/c661d8be84.jpg,train,Apple___Cedar_apple_rust:73,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/f03ae341c6.jpg,train,Apple___Cedar_apple_rust:74,test
+Apple___Cedar_apple_rust,train/Apple rust leaf/9abbca253b.jpg,train,Apple___Cedar_apple_rust:75,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/9e18646941.jpg,train,Apple___Cedar_apple_rust:76,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/13585d67c3.jpg,train,Apple___Cedar_apple_rust:77,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/f67fbe3300.jpg,train,Apple___Cedar_apple_rust:78,train
+Apple___Cedar_apple_rust,train/Apple rust leaf/018dc6fc3b.jpg,train,Apple___Cedar_apple_rust:79,train
+Apple___healthy,test/Apple leaf/8df5c78e75.jpg,test,Apple___healthy:17,test
+Apple___healthy,test/Apple leaf/93765f515f.jpg,test,Apple___healthy:0,val
+Apple___healthy,test/Apple leaf/ab5205fef9.jpg,test,Apple___healthy:1,train
+Apple___healthy,test/Apple leaf/25f8ab2e69.jpg,test,Apple___healthy:37,train
+Apple___healthy,test/Apple leaf/9350af13cb.jpg,test,Apple___healthy:2,train
+Apple___healthy,test/Apple leaf/44003c90d1.jpg,test,Apple___healthy:37,train
+Apple___healthy,test/Apple leaf/9250857ce6.jpg,test,Apple___healthy:3,val
+Apple___healthy,test/Apple leaf/81640fc97c.jpg,test,Apple___healthy:37,train
+Apple___healthy,test/Apple leaf/b5d173c8ae.jpg,test,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/6c3981ea12.jpg,train,Apple___healthy:17,test
+Apple___healthy,train/Apple leaf/afd5593c5c.jpg,train,Apple___healthy:4,train
+Apple___healthy,train/Apple leaf/607693253c.jpg,train,Apple___healthy:34,train
+Apple___healthy,train/Apple leaf/470d0f455f.jpg,train,Apple___healthy:5,train
+Apple___healthy,train/Apple leaf/9865b3bceb.jpg,train,Apple___healthy:6,test
+Apple___healthy,train/Apple leaf/3903a1ce79.jpg,train,Apple___healthy:7,train
+Apple___healthy,train/Apple leaf/3ddf56edd3.jpg,train,Apple___healthy:17,test
+Apple___healthy,train/Apple leaf/50b05e3328.jpg,train,Apple___healthy:8,train
+Apple___healthy,train/Apple leaf/4ce1f5a72b.jpg,train,Apple___healthy:17,test
+Apple___healthy,train/Apple leaf/bb87652214.jpg,train,Apple___healthy:9,train
+Apple___healthy,train/Apple leaf/c41e5c3574.jpg,train,Apple___healthy:10,train
+Apple___healthy,train/Apple leaf/f2a4607112.jpg,train,Apple___healthy:17,test
+Apple___healthy,train/Apple leaf/4f712c856c.jpg,train,Apple___healthy:11,val
+Apple___healthy,train/Apple leaf/e9d90bd860.jpg,train,Apple___healthy:25,train
+Apple___healthy,train/Apple leaf/5ff0e215d3.jpg,train,Apple___healthy:12,val
+Apple___healthy,train/Apple leaf/55ac7eb5e0.jpg,train,Apple___healthy:12,val
+Apple___healthy,train/Apple leaf/14072d01b2.jpg,train,Apple___healthy:13,train
+Apple___healthy,train/Apple leaf/dc2a1728e3.jpg,train,Apple___healthy:14,train
+Apple___healthy,train/Apple leaf/a725000f73.jpg,train,Apple___healthy:15,test
+Apple___healthy,train/Apple leaf/433f999ef3.jpg,train,Apple___healthy:16,train
+Apple___healthy,train/Apple leaf/5c2776bb00.jpg,train,Apple___healthy:17,test
+Apple___healthy,train/Apple leaf/6b06223655.jpg,train,Apple___healthy:18,train
+Apple___healthy,train/Apple leaf/0f9b2ab133.jpg,train,Apple___healthy:19,train
+Apple___healthy,train/Apple leaf/037065e2c5.jpg,train,Apple___healthy:20,val
+Apple___healthy,train/Apple leaf/6a77c69a82.jpg,train,Apple___healthy:21,test
+Apple___healthy,train/Apple leaf/c38d68004b.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/d51388fb42.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/b85b047d99.jpg,train,Apple___healthy:22,val
+Apple___healthy,train/Apple leaf/bb514cf466.jpg,train,Apple___healthy:23,train
+Apple___healthy,train/Apple leaf/092faa1284.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/f7eeff4a35.jpg,train,Apple___healthy:24,train
+Apple___healthy,train/Apple leaf/a605d3368f.jpg,train,Apple___healthy:34,train
+Apple___healthy,train/Apple leaf/71a02f6e05.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/22eb81eb54.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/45cec1db09.jpg,train,Apple___healthy:25,train
+Apple___healthy,train/Apple leaf/6be3009bfb.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/66fe064678.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/678c1cdca8.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/befe1c96bf.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/79cd40ad50.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/0f766adf33.jpg,train,Apple___healthy:26,train
+Apple___healthy,train/Apple leaf/4a42b6603c.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/b904ed7f2c.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/a3fddf61e1.jpg,train,Apple___healthy:27,val
+Apple___healthy,train/Apple leaf/f2fed74f15.jpg,train,Apple___healthy:28,train
+Apple___healthy,train/Apple leaf/5f8adc8eb8.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/ded2c02e50.jpg,train,Apple___healthy:29,train
+Apple___healthy,train/Apple leaf/f795b3448b.jpg,train,Apple___healthy:30,train
+Apple___healthy,train/Apple leaf/0d4754c57e.jpg,train,Apple___healthy:31,test
+Apple___healthy,train/Apple leaf/1ae9acbe22.jpg,train,Apple___healthy:32,test
+Apple___healthy,train/Apple leaf/5c433099cc.jpg,train,Apple___healthy:33,train
+Apple___healthy,train/Apple leaf/5675f22a45.jpg,train,Apple___healthy:34,train
+Apple___healthy,train/Apple leaf/1c769f9b42.jpg,train,Apple___healthy:34,train
+Apple___healthy,train/Apple leaf/7104c03322.jpg,train,Apple___healthy:35,train
+Apple___healthy,train/Apple leaf/c9c9076196.jpg,train,Apple___healthy:38,test
+Apple___healthy,train/Apple leaf/e201f6fc60.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/5161836ee8.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/0e4928209a.jpg,train,Apple___healthy:36,test
+Apple___healthy,train/Apple leaf/635ca6d5bc.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/e05239a9d0.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/d14ffd645d.jpg,train,Apple___healthy:38,test
+Apple___healthy,train/Apple leaf/4252c68969.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/e5589153de.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/a2221cf842.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/90d50cf0eb.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/d84d0e1670.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/0b3f594a12.jpg,train,Apple___healthy:38,test
+Apple___healthy,train/Apple leaf/80fe65780f.jpg,train,Apple___healthy:38,test
+Apple___healthy,train/Apple leaf/1ded5eca5c.jpg,train,Apple___healthy:37,train
+Apple___healthy,train/Apple leaf/1511cb8341.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/f8a61373ae.jpg,train,Apple___healthy:38,test
+Apple___healthy,train/Apple leaf/c522d8f1db.jpg,train,Apple___healthy:40,train
+Apple___healthy,train/Apple leaf/9f3085268a.jpg,train,Apple___healthy:39,train
+Apple___healthy,train/Apple leaf/06fc762538.jpg,train,Apple___healthy:40,train
+Apple___healthy,train/Apple leaf/16e655244e.jpg,train,Apple___healthy:39,train
+Apple___healthy,train/Apple leaf/e3de1631fe.jpg,train,Apple___healthy:40,train
+Apple___healthy,train/Apple leaf/67a564430e.jpg,train,Apple___healthy:41,val
+Apple___healthy,train/Apple leaf/e9461348cb.jpg,train,Apple___healthy:42,test
+Apple___healthy,train/Apple leaf/89f048185b.jpg,train,Apple___healthy:41,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,test/Corn Gray leaf spot/175f85fc1b.jpg,test,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:0,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,test/Corn Gray leaf spot/beed2f71bf.jpg,test,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:11,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,test/Corn Gray leaf spot/69a808643a.jpg,test,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:1,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/12e2112b14.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:10,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/45515b203f.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:2,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/b63dae2512.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:3,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/335c7c0a28.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:4,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/6d6cf1e0d5.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:5,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/9d803b02c8.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:6,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/5ef52a7027.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:7,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/e9c84d9e89.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:8,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/7ec0de2de5.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:9,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/70ac0d3e5c.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:10,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f68c9b58bb.jpeg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:11,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/e1beedd176.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:12,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/b8e5808e69.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:13,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/b6a157a46f.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:14,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/83e6c432ab.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:15,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/758f89ed56.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:16,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/439eae9eb1.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:17,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/54401c1244.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:18,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/cead75e33e.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:19,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/c1743b61c6.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:20,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/fdc29bd69f.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:21,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/5d8a35cee4.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:22,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f70d67a74a.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:23,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/71b108309d.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:24,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/11759c52bb.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:25,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/c7e1aa7fb9.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:26,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/dc94cc56fb.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:27,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/6c8b219225.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:28,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/47ba00ceb8.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:29,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/917d73dcaa.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:30,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/71542fb215.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:31,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/74956d55c9.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:32,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/bdf4924656.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:33,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/fe59599852.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:34,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/ad833f7a85.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:35,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/57b8d51ffa.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:36,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f68dd1b033.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:37,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/8067e3fae5.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:38,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/49afdbc290.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:39,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/1a47d4b1c9.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:40,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/76c8cdefa4.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:41,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f9be46efc0.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:42,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/0f6b130804.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:43,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/5d88f37fe0.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:44,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/ccd6f69e24.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:45,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/1ef62a1d63.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:46,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/56a689e8da.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:47,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/adee0599fc.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:48,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/ee40395567.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:49,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/e2f6de25cc.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:50,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f54ad1a231.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:51,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/9b511b5c20.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:51,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/510079741c.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:52,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/d4c18a6da9.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:53,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f27aa00a8c.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:54,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/89e7ac7582.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:55,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/f037dd1048.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:56,test
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/faa3321247.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:57,train
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/afaf72c784.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:58,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/3e9de01072.jpg,train,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot:59,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/f1ccbae78c.jpg,test,Corn_(maize)___Common_rust_:0,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/5238a99b6d.jpg,test,Corn_(maize)___Common_rust_:1,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/66cd7192ad.jpg,test,Corn_(maize)___Common_rust_:2,val
+Corn_(maize)___Common_rust_,test/Corn rust leaf/5372a5aba6.jpg,test,Corn_(maize)___Common_rust_:3,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/73486b4138.jpg,test,Corn_(maize)___Common_rust_:4,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/b5224c3952.jpg,test,Corn_(maize)___Common_rust_:5,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/f9aa9ca253.jpg,test,Corn_(maize)___Common_rust_:6,val
+Corn_(maize)___Common_rust_,test/Corn rust leaf/bab41fb22e.jpg,test,Corn_(maize)___Common_rust_:7,train
+Corn_(maize)___Common_rust_,test/Corn rust leaf/944d05753c.jpg,test,Corn_(maize)___Common_rust_:8,test
+Corn_(maize)___Common_rust_,test/Corn rust leaf/66c8b8ac6a.jpg,test,Corn_(maize)___Common_rust_:9,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/c7a760dfdf.jpg,train,Corn_(maize)___Common_rust_:10,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/18bdc18b1c.jpg,train,Corn_(maize)___Common_rust_:12,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/5c8882005e.jpg,train,Corn_(maize)___Common_rust_:11,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4e0e5e7c94.jpg,train,Corn_(maize)___Common_rust_:12,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4d00bc95f6.jpg,train,Corn_(maize)___Common_rust_:13,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/62332b7127.jpg,train,Corn_(maize)___Common_rust_:14,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/a5e6fd8010.jpg,train,Corn_(maize)___Common_rust_:15,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/278d896502.jpg,train,Corn_(maize)___Common_rust_:16,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/305be1fca8.jpg,train,Corn_(maize)___Common_rust_:84,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/0a3ce78684.jpg,train,Corn_(maize)___Common_rust_:17,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/0375b0e36e.jpg,train,Corn_(maize)___Common_rust_:18,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/73beba5180.jpg,train,Corn_(maize)___Common_rust_:19,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8771b5ceb6.jpg,train,Corn_(maize)___Common_rust_:20,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/6697f72e57.jpg,train,Corn_(maize)___Common_rust_:21,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/3418d60542.jpg,train,Corn_(maize)___Common_rust_:22,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b772492497.jpg,train,Corn_(maize)___Common_rust_:23,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/469d597ccf.jpg,train,Corn_(maize)___Common_rust_:91,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/c9fb446e01.jpg,train,Corn_(maize)___Common_rust_:24,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/1a2e444c9f.jpg,train,Corn_(maize)___Common_rust_:25,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/0f6ca1ddfd.jpg,train,Corn_(maize)___Common_rust_:26,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4ccb6012af.jpg,train,Corn_(maize)___Common_rust_:27,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8a6e3e99b7.jpg,train,Corn_(maize)___Common_rust_:28,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/88d2895e8d.jpg,train,Corn_(maize)___Common_rust_:29,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/f864158654.jpg,train,Corn_(maize)___Common_rust_:30,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/436c816f0a.jpg,train,Corn_(maize)___Common_rust_:31,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/a2cb8eaff1.jpg,train,Corn_(maize)___Common_rust_:32,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b6be73c425.jpg,train,Corn_(maize)___Common_rust_:33,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/2750ccdcaa.jpg,train,Corn_(maize)___Common_rust_:34,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/69a64a97cd.jpg,train,Corn_(maize)___Common_rust_:35,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/f541984857.jpg,train,Corn_(maize)___Common_rust_:36,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/327a12d891.jpg,train,Corn_(maize)___Common_rust_:37,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/7054c3d558.jpg,train,Corn_(maize)___Common_rust_:38,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/affc9d9df6.jpg,train,Corn_(maize)___Common_rust_:39,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/006a9fbf5b.jpg,train,Corn_(maize)___Common_rust_:40,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ab40ab0f98.jpg,train,Corn_(maize)___Common_rust_:41,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8a8b548d66.jpg,train,Corn_(maize)___Common_rust_:42,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/bbf67c3285.jpg,train,Corn_(maize)___Common_rust_:43,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8470e32d03.jpg,train,Corn_(maize)___Common_rust_:84,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/159a4b5c65.jpg,train,Corn_(maize)___Common_rust_:44,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b9ed397f05.jpg,train,Corn_(maize)___Common_rust_:45,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/304a631921.jpg,train,Corn_(maize)___Common_rust_:46,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/cefdbbe8ba.jpg,train,Corn_(maize)___Common_rust_:47,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/7c265f5985.jpg,train,Corn_(maize)___Common_rust_:48,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/afb626cff4.jpg,train,Corn_(maize)___Common_rust_:49,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/d0441d6c01.jpg,train,Corn_(maize)___Common_rust_:50,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/6eaddd66b2.jpg,train,Corn_(maize)___Common_rust_:51,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/826f80efb5.jpg,train,Corn_(maize)___Common_rust_:52,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/26288c6ca4.jpg,train,Corn_(maize)___Common_rust_:53,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ee7db7d58b.jpg,train,Corn_(maize)___Common_rust_:101,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/be98159db5.jpg,train,Corn_(maize)___Common_rust_:101,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/e11082771f.jpg,train,Corn_(maize)___Common_rust_:76,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/99240e9333.jpg,train,Corn_(maize)___Common_rust_:54,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/79de9587f6.jpg,train,Corn_(maize)___Common_rust_:55,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/c400b7a19f.jpg,train,Corn_(maize)___Common_rust_:56,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4d21246254.jpg,train,Corn_(maize)___Common_rust_:57,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/fcdb380f17.jpg,train,Corn_(maize)___Common_rust_:58,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/bf2038dd2a.jpg,train,Corn_(maize)___Common_rust_:59,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ed10f95c3d.jpg,train,Corn_(maize)___Common_rust_:60,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b9cb57049d.jpg,train,Corn_(maize)___Common_rust_:61,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/c437faf82b.jpg,train,Corn_(maize)___Common_rust_:62,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/48515d668f.jpg,train,Corn_(maize)___Common_rust_:63,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/5a97528f03.jpg,train,Corn_(maize)___Common_rust_:64,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/53a47d6de2.jpg,train,Corn_(maize)___Common_rust_:65,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/7556968e38.jpg,train,Corn_(maize)___Common_rust_:66,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8012a4eeac.jpg,train,Corn_(maize)___Common_rust_:67,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/baa92e23cf.jpg,train,Corn_(maize)___Common_rust_:68,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/73f340d340.jpg,train,Corn_(maize)___Common_rust_:69,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b380308def.jpg,train,Corn_(maize)___Common_rust_:70,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/182713d8b0.jpg,train,Corn_(maize)___Common_rust_:71,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/b53ba9cb90.jpg,train,Corn_(maize)___Common_rust_:72,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/6b3eff8674.jpg,train,Corn_(maize)___Common_rust_:73,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/6b01d20cdd.jpg,train,Corn_(maize)___Common_rust_:74,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/26b186a5a3.jpg,train,Corn_(maize)___Common_rust_:75,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ae3ccb60db.jpg,train,Corn_(maize)___Common_rust_:76,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/349cf4673e.jpg,train,Corn_(maize)___Common_rust_:84,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ecb1aa7bb6.jpg,train,Corn_(maize)___Common_rust_:84,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/00dde8de67.jpg,train,Corn_(maize)___Common_rust_:90,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/7b41c5d676.jpg,train,Corn_(maize)___Common_rust_:77,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/df7a7203ae.jpg,train,Corn_(maize)___Common_rust_:78,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/e8dd351811.jpg,train,Corn_(maize)___Common_rust_:79,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/6d7edc91f1.jpg,train,Corn_(maize)___Common_rust_:80,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/50fa21871d.jpg,train,Corn_(maize)___Common_rust_:81,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/2cb2460443.jpg,train,Corn_(maize)___Common_rust_:82,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/95b56c76d5.jpg,train,Corn_(maize)___Common_rust_:90,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4aee25ef27.jpg,train,Corn_(maize)___Common_rust_:83,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/e2e76613ac.jpg,train,Corn_(maize)___Common_rust_:84,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/ec93e05a55.jpg,train,Corn_(maize)___Common_rust_:85,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/58abcd4add.jpg,train,Corn_(maize)___Common_rust_:86,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/4bd8bd8885.jpg,train,Corn_(maize)___Common_rust_:87,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/e9a3b6b859.jpg,train,Corn_(maize)___Common_rust_:88,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/7bf8f4a568.jpg,train,Corn_(maize)___Common_rust_:89,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/11f2ac3ef0.jpg,train,Corn_(maize)___Common_rust_:90,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/0ced692487.jpg,train,Corn_(maize)___Common_rust_:91,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/dc76ab40ba.jpg,train,Corn_(maize)___Common_rust_:92,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/8944b063b9.jpg,train,Corn_(maize)___Common_rust_:101,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/85fa5e79fe.jpg,train,Corn_(maize)___Common_rust_:101,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/a9ec8f6dd2.jpg,train,Corn_(maize)___Common_rust_:93,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/d67c3e289e.jpg,train,Corn_(maize)___Common_rust_:94,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/0e19784689.jpg,train,Corn_(maize)___Common_rust_:95,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/1be28a7337.jpg,train,Corn_(maize)___Common_rust_:96,train
+Corn_(maize)___Common_rust_,train/Corn rust leaf/a0527a2cbe.jpg,train,Corn_(maize)___Common_rust_:97,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/f5de493beb.jpg,train,Corn_(maize)___Common_rust_:98,test
+Corn_(maize)___Common_rust_,train/Corn rust leaf/e06cf69093.jpg,train,Corn_(maize)___Common_rust_:99,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/1b8f16d578.jpg,train,Corn_(maize)___Common_rust_:100,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/d9678d134a.jpg,train,Corn_(maize)___Common_rust_:101,val
+Corn_(maize)___Common_rust_,train/Corn rust leaf/57b2a7b3d1.jpg,train,Corn_(maize)___Common_rust_:102,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/6a50195732.jpg,test,Corn_(maize)___Northern_Leaf_Blight:0,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/68c3e2a968.jpg,test,Corn_(maize)___Northern_Leaf_Blight:1,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/e91785b05d.jpg,test,Corn_(maize)___Northern_Leaf_Blight:2,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/72745a5547.jpg,test,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/865d290bcb.jpg,test,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/14d7c46e5f.jpg,test,Corn_(maize)___Northern_Leaf_Blight:3,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/77492c7fb6.jpg,test,Corn_(maize)___Northern_Leaf_Blight:4,train
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/45a9ada24a.jpg,test,Corn_(maize)___Northern_Leaf_Blight:5,test
+Corn_(maize)___Northern_Leaf_Blight,test/Corn leaf blight/9cc1a87bac.jpg,test,Corn_(maize)___Northern_Leaf_Blight:6,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/dbdcda05d3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:7,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a9a1d9a4e3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:8,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/dbd05a66ad.jpg,train,Corn_(maize)___Northern_Leaf_Blight:9,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ed30812257.jpg,train,Corn_(maize)___Northern_Leaf_Blight:10,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/8fad2e6fbb.jpg,train,Corn_(maize)___Northern_Leaf_Blight:11,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/389b1bf19b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:12,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/7b014539a2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:13,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/25aed5c1fd.jpg,train,Corn_(maize)___Northern_Leaf_Blight:16,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2a18d3e3c7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:62,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/fa965f2b03.jpg,train,Corn_(maize)___Northern_Leaf_Blight:14,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/eac4e638ad.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ad647d57a6.jpg,train,Corn_(maize)___Northern_Leaf_Blight:15,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/1903d973df.jpg,train,Corn_(maize)___Northern_Leaf_Blight:16,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/9c5bfc076a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:20,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c2eece754a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:17,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5d82c42a04.jpg,train,Corn_(maize)___Northern_Leaf_Blight:18,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/bb160ac884.jpg,train,Corn_(maize)___Northern_Leaf_Blight:19,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/efd95c12a8.jpg,train,Corn_(maize)___Northern_Leaf_Blight:20,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a1136af49c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:21,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6008aa9f80.jpg,train,Corn_(maize)___Northern_Leaf_Blight:22,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/afeabd8b37.jpg,train,Corn_(maize)___Northern_Leaf_Blight:23,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/69cdb5fd3a.jpeg,train,Corn_(maize)___Northern_Leaf_Blight:24,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c548ea318e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:25,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/7cec9eff87.jpg,train,Corn_(maize)___Northern_Leaf_Blight:26,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ae19bc6645.jpg,train,Corn_(maize)___Northern_Leaf_Blight:27,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/43e415e111.jpg,train,Corn_(maize)___Northern_Leaf_Blight:28,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/3bf86fd9e4.jpg,train,Corn_(maize)___Northern_Leaf_Blight:28,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/99432f699d.jpg,train,Corn_(maize)___Northern_Leaf_Blight:29,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ec5d7106f4.jpg,train,Corn_(maize)___Northern_Leaf_Blight:30,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/e239d744f5.jpg,train,Corn_(maize)___Northern_Leaf_Blight:31,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0d1014f5d3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:32,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/e016e674ed.jpg,train,Corn_(maize)___Northern_Leaf_Blight:33,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/7eeb33503c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:34,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b9092b096d.jpg,train,Corn_(maize)___Northern_Leaf_Blight:35,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/325d76cfcb.jpg,train,Corn_(maize)___Northern_Leaf_Blight:36,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/fee555c73f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/1ed789c448.jpg,train,Corn_(maize)___Northern_Leaf_Blight:37,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5235f185db.jpg,train,Corn_(maize)___Northern_Leaf_Blight:38,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5f844c3d1b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:39,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f06b46e61d.jpg,train,Corn_(maize)___Northern_Leaf_Blight:40,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0364aedc9b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:109,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6eb410dfc1.jpg,train,Corn_(maize)___Northern_Leaf_Blight:41,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/60c55da92c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/317724fc72.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2d202d6e8a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:42,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c6498e6f6a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:43,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6e23810163.jpg,train,Corn_(maize)___Northern_Leaf_Blight:44,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/959fd8604a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/76358e0aef.jpg,train,Corn_(maize)___Northern_Leaf_Blight:45,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/baaca6ec0b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:46,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/3e2fbdfe3c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/8b58c651fe.jpg,train,Corn_(maize)___Northern_Leaf_Blight:47,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/4f049e5cbb.jpg,train,Corn_(maize)___Northern_Leaf_Blight:48,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0729f98c87.jpg,train,Corn_(maize)___Northern_Leaf_Blight:49,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/9ba7e79a71.jpg,train,Corn_(maize)___Northern_Leaf_Blight:50,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/d5629c43a9.jpg,train,Corn_(maize)___Northern_Leaf_Blight:51,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6e2c975301.jpg,train,Corn_(maize)___Northern_Leaf_Blight:52,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/10f0931a17.jpg,train,Corn_(maize)___Northern_Leaf_Blight:53,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/581e74dbe0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:54,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b8c5a7c0d2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:137,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/71d02545cb.jpg,train,Corn_(maize)___Northern_Leaf_Blight:55,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0aa865fa25.jpg,train,Corn_(maize)___Northern_Leaf_Blight:56,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0f40fc72e6.jpg,train,Corn_(maize)___Northern_Leaf_Blight:57,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/3a43d17665.jpg,train,Corn_(maize)___Northern_Leaf_Blight:58,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b2cef39369.jpg,train,Corn_(maize)___Northern_Leaf_Blight:59,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/76cc9fbfcb.jpg,train,Corn_(maize)___Northern_Leaf_Blight:60,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/55387c1044.jpg,train,Corn_(maize)___Northern_Leaf_Blight:61,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/330425853b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:128,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2d4f40370f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b7148419de.jpg,train,Corn_(maize)___Northern_Leaf_Blight:62,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/23c4ad3ac0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:63,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5a3882ec14.jpg,train,Corn_(maize)___Northern_Leaf_Blight:64,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0435af2900.jpg,train,Corn_(maize)___Northern_Leaf_Blight:81,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ad39a7cc6f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:65,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/49bb348ec6.jpg,train,Corn_(maize)___Northern_Leaf_Blight:66,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2a35c7684e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:67,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/00632e0d5c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:68,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0ddd02985c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:69,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/3c3cfe0a72.jpg,train,Corn_(maize)___Northern_Leaf_Blight:70,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f8c45d959b.jpg,train,Corn_(maize)___Northern_Leaf_Blight:71,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ba944df67c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:72,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2721d2e180.jpg,train,Corn_(maize)___Northern_Leaf_Blight:73,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/284ff63951.jpg,train,Corn_(maize)___Northern_Leaf_Blight:74,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/9b59526021.jpg,train,Corn_(maize)___Northern_Leaf_Blight:75,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/e580f9e3fa.jpg,train,Corn_(maize)___Northern_Leaf_Blight:76,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/df46b22db0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:77,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ba49a5fcd9.jpg,train,Corn_(maize)___Northern_Leaf_Blight:78,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/02c3b2a1d7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:79,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/52857c5ea7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:80,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/db85ce2076.jpg,train,Corn_(maize)___Northern_Leaf_Blight:81,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/394afb369f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:81,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/31876904d3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:82,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b7dfa09fd0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:93,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ccaa8ff0e0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:83,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/8a0cebe59c.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/222d3dffe2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:84,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/fec7ea8aa4.jpg,train,Corn_(maize)___Northern_Leaf_Blight:85,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/38a818bc73.jpg,train,Corn_(maize)___Northern_Leaf_Blight:86,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/313d749d66.jpg,train,Corn_(maize)___Northern_Leaf_Blight:87,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/d663c98ae1.jpg,train,Corn_(maize)___Northern_Leaf_Blight:88,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f19ccd80b1.jpg,train,Corn_(maize)___Northern_Leaf_Blight:89,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2cdd1b4e08.jpg,train,Corn_(maize)___Northern_Leaf_Blight:90,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/de954868c8.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5879ce3b15.jpg,train,Corn_(maize)___Northern_Leaf_Blight:91,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/27815e5e75.jpg,train,Corn_(maize)___Northern_Leaf_Blight:92,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c8aa8f8c65.jpg,train,Corn_(maize)___Northern_Leaf_Blight:93,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/1ad460abb8.jpg,train,Corn_(maize)___Northern_Leaf_Blight:105,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6debbe30c2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:94,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/d8d164a121.jpg,train,Corn_(maize)___Northern_Leaf_Blight:95,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6173931029.jpg,train,Corn_(maize)___Northern_Leaf_Blight:96,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b3a3b4bd13.jpg,train,Corn_(maize)___Northern_Leaf_Blight:97,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/e7bf796d84.jpg,train,Corn_(maize)___Northern_Leaf_Blight:98,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5a63f3061d.jpg,train,Corn_(maize)___Northern_Leaf_Blight:118,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a453e0aba0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:99,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a732b1d75a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:100,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/73a7a8dd3f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:101,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/26eff1ccfe.jpg,train,Corn_(maize)___Northern_Leaf_Blight:102,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c33c7d1c14.jpg,train,Corn_(maize)___Northern_Leaf_Blight:103,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/381b3108cc.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/63c1d081c0.jpg,train,Corn_(maize)___Northern_Leaf_Blight:104,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/00ef06f7ee.jpg,train,Corn_(maize)___Northern_Leaf_Blight:105,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/7dcee0e45f.jpeg,train,Corn_(maize)___Northern_Leaf_Blight:106,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c04a8da4cc.jpg,train,Corn_(maize)___Northern_Leaf_Blight:107,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f3c253de9a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:108,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/44a32d8a89.jpg,train,Corn_(maize)___Northern_Leaf_Blight:109,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ba20519ff2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:110,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a5f6b00c8e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:111,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/4fbc50a05a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:112,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/84b4c06250.jpg,train,Corn_(maize)___Northern_Leaf_Blight:140,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/e692c230ea.jpg,train,Corn_(maize)___Northern_Leaf_Blight:113,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/8ce73ba7a3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:114,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/cca9df359e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:115,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/406bd559c7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/662bb6318a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:116,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/38e8dcdc78.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a233398327.jpg,train,Corn_(maize)___Northern_Leaf_Blight:118,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/35cc9d6f18.jpg,train,Corn_(maize)___Northern_Leaf_Blight:118,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c2cd60825e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:119,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/1e573f79e2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:120,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b01b69b4c2.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6e2d9b7b9b.jpeg,train,Corn_(maize)___Northern_Leaf_Blight:121,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/c6a8695d65.jpeg,train,Corn_(maize)___Northern_Leaf_Blight:122,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6598e3a577.jpg,train,Corn_(maize)___Northern_Leaf_Blight:123,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f230bfac67.jpg,train,Corn_(maize)___Northern_Leaf_Blight:124,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a341b82952.jpg,train,Corn_(maize)___Northern_Leaf_Blight:125,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/f7ae48e179.jpg,train,Corn_(maize)___Northern_Leaf_Blight:126,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ef83987f79.jpg,train,Corn_(maize)___Northern_Leaf_Blight:127,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/0fdd39f216.jpg,train,Corn_(maize)___Northern_Leaf_Blight:128,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/44f64a89be.jpg,train,Corn_(maize)___Northern_Leaf_Blight:129,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/9627049a52.jpg,train,Corn_(maize)___Northern_Leaf_Blight:130,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/89dcd1f576.jpg,train,Corn_(maize)___Northern_Leaf_Blight:131,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/7ad96bc820.jpg,train,Corn_(maize)___Northern_Leaf_Blight:132,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/4f63860207.jpg,train,Corn_(maize)___Northern_Leaf_Blight:133,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/35ed2ff061.jpg,train,Corn_(maize)___Northern_Leaf_Blight:134,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/cd0e5bd8ba.jpg,train,Corn_(maize)___Northern_Leaf_Blight:135,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/96c4f3ef1f.jpg,train,Corn_(maize)___Northern_Leaf_Blight:136,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/65d59a25e7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:137,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/6a8f226986.jpg,train,Corn_(maize)___Northern_Leaf_Blight:138,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/d23a4b28e9.jpg,train,Corn_(maize)___Northern_Leaf_Blight:139,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/75d22edf32.jpg,train,Corn_(maize)___Northern_Leaf_Blight:140,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/b6a9e831e7.jpg,train,Corn_(maize)___Northern_Leaf_Blight:141,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a1bccad831.jpg,train,Corn_(maize)___Northern_Leaf_Blight:142,val
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/a9a8569b34.jpg,train,Corn_(maize)___Northern_Leaf_Blight:143,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/d924e178e3.jpg,train,Corn_(maize)___Northern_Leaf_Blight:144,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/ba79cba917.jpg,train,Corn_(maize)___Northern_Leaf_Blight:145,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/44fbce1d7a.jpg,train,Corn_(maize)___Northern_Leaf_Blight:146,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/87f3c0a222.jpg,train,Corn_(maize)___Northern_Leaf_Blight:145,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/2375f3b0e6.jpg,train,Corn_(maize)___Northern_Leaf_Blight:146,test
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/82338aa30e.jpg,train,Corn_(maize)___Northern_Leaf_Blight:147,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/60007162f9.jpg,train,Corn_(maize)___Northern_Leaf_Blight:147,train
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/5094f44b54.jpg,train,Corn_(maize)___Northern_Leaf_Blight:117,train
+Grape___Black_rot,test/grape leaf black rot/74aaa68ac0.jpg,test,Grape___Black_rot:0,val
+Grape___Black_rot,test/grape leaf black rot/488c4306f4.jpg,test,Grape___Black_rot:11,train
+Grape___Black_rot,test/grape leaf black rot/e06ce89ab4.jpg,test,Grape___Black_rot:1,train
+Grape___Black_rot,test/grape leaf black rot/d7c1c8dc84.jpg,test,Grape___Black_rot:11,train
+Grape___Black_rot,test/grape leaf black rot/8cec273d3a.jpg,test,Grape___Black_rot:11,train
+Grape___Black_rot,test/grape leaf black rot/872a2faeec.jpg,test,Grape___Black_rot:2,train
+Grape___Black_rot,test/grape leaf black rot/1220734494.jpg,test,Grape___Black_rot:3,test
+Grape___Black_rot,test/grape leaf black rot/fc972ea651.jpg,test,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/28fb75fea7.jpg,train,Grape___Black_rot:4,val
+Grape___Black_rot,train/grape leaf black rot/42b6371b17.jpg,train,Grape___Black_rot:5,train
+Grape___Black_rot,train/grape leaf black rot/a31bcb1b74.jpg,train,Grape___Black_rot:6,val
+Grape___Black_rot,train/grape leaf black rot/1182cde579.jpg,train,Grape___Black_rot:7,test
+Grape___Black_rot,train/grape leaf black rot/1e5d14ec68.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/2a10dd1458.jpg,train,Grape___Black_rot:8,train
+Grape___Black_rot,train/grape leaf black rot/a937453d2f.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/16ad5b0c2b.jpg,train,Grape___Black_rot:9,test
+Grape___Black_rot,train/grape leaf black rot/e80939bb08.jpg,train,Grape___Black_rot:10,test
+Grape___Black_rot,train/grape leaf black rot/afd2dc277f.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/8594c812ef.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/4711f7fccc.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/ecbc591ce8.jpg,train,Grape___Black_rot:12,val
+Grape___Black_rot,train/grape leaf black rot/7a3bdab578.jpg,train,Grape___Black_rot:13,val
+Grape___Black_rot,train/grape leaf black rot/76439513f0.jpg,train,Grape___Black_rot:31,test
+Grape___Black_rot,train/grape leaf black rot/f1dc68bc1d.jpg,train,Grape___Black_rot:14,test
+Grape___Black_rot,train/grape leaf black rot/32c08992b8.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/ccf930090b.jpg,train,Grape___Black_rot:15,test
+Grape___Black_rot,train/grape leaf black rot/59e375df8c.jpg,train,Grape___Black_rot:16,train
+Grape___Black_rot,train/grape leaf black rot/512a94810f.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/6af132ca2f.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/8a77037205.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/232714df21.jpg,train,Grape___Black_rot:17,train
+Grape___Black_rot,train/grape leaf black rot/951cacfd4e.jpg,train,Grape___Black_rot:18,val
+Grape___Black_rot,train/grape leaf black rot/26268ef6ff.jpg,train,Grape___Black_rot:19,val
+Grape___Black_rot,train/grape leaf black rot/c0dc36b18f.jpg,train,Grape___Black_rot:20,test
+Grape___Black_rot,train/grape leaf black rot/286a6da2ab.jpg,train,Grape___Black_rot:21,test
+Grape___Black_rot,train/grape leaf black rot/e11e7c42c7.jpg,train,Grape___Black_rot:22,train
+Grape___Black_rot,train/grape leaf black rot/4f9292a71d.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/be12702b48.jpg,train,Grape___Black_rot:23,train
+Grape___Black_rot,train/grape leaf black rot/ec70a1915b.jpg,train,Grape___Black_rot:24,train
+Grape___Black_rot,train/grape leaf black rot/11c7b8b688.jpg,train,Grape___Black_rot:25,test
+Grape___Black_rot,train/grape leaf black rot/d5073d5595.jpg,train,Grape___Black_rot:26,train
+Grape___Black_rot,train/grape leaf black rot/a00fca5bc8.jpg,train,Grape___Black_rot:27,val
+Grape___Black_rot,train/grape leaf black rot/4b3a24053d.jpg,train,Grape___Black_rot:28,val
+Grape___Black_rot,train/grape leaf black rot/546fb33d8f.jpg,train,Grape___Black_rot:29,train
+Grape___Black_rot,train/grape leaf black rot/7621c9b39d.jpg,train,Grape___Black_rot:11,train
+Grape___Black_rot,train/grape leaf black rot/56c7eb084a.jpg,train,Grape___Black_rot:30,train
+Grape___Black_rot,train/grape leaf black rot/304bba20d7.jpg,train,Grape___Black_rot:31,test
+Grape___Black_rot,train/grape leaf black rot/6e9b64791b.jpg,train,Grape___Black_rot:32,test
+Grape___Black_rot,train/grape leaf black rot/12741a627f.jpg,train,Grape___Black_rot:33,train
+Grape___Black_rot,train/grape leaf black rot/46ad11fa32.jpg,train,Grape___Black_rot:34,val
+Grape___Black_rot,train/grape leaf black rot/607e70b2b5.jpg,train,Grape___Black_rot:35,train
+Grape___Black_rot,train/grape leaf black rot/bb3d66a611.jpg,train,Grape___Black_rot:36,train
+Grape___Black_rot,train/grape leaf black rot/d1b8cd5642.jpg,train,Grape___Black_rot:37,train
+Grape___Black_rot,train/grape leaf black rot/2ca29e6acb.jpg,train,Grape___Black_rot:38,train
+Grape___Black_rot,train/grape leaf black rot/f8c2e1752b.jpg,train,Grape___Black_rot:39,train
+Grape___Black_rot,train/grape leaf black rot/3f2731c53b.jpg,train,Grape___Black_rot:40,train
+Grape___Black_rot,train/grape leaf black rot/0e309836bb.jpg,train,Grape___Black_rot:41,train
+Grape___Black_rot,train/grape leaf black rot/d045a8fe72.jpg,train,Grape___Black_rot:45,val
+Grape___Black_rot,train/grape leaf black rot/9d9f8684c0.jpeg,train,Grape___Black_rot:42,test
+Grape___Black_rot,train/grape leaf black rot/80be69a437.jpeg,train,Grape___Black_rot:43,val
+Grape___Black_rot,train/grape leaf black rot/a8f244518d.jpg,train,Grape___Black_rot:44,train
+Grape___Black_rot,train/grape leaf black rot/c6d5a9873e.jpg,train,Grape___Black_rot:45,val
+Grape___Black_rot,train/grape leaf black rot/428aef0e6e.jpg,train,Grape___Black_rot:46,train
+Grape___healthy,test/grape leaf/d6eda3075f.jpg,test,Grape___healthy:37,train
+Grape___healthy,test/grape leaf/d39b29db52.jpg,test,Grape___healthy:0,val
+Grape___healthy,test/grape leaf/fe2539a4f0.jpg,test,Grape___healthy:1,train
+Grape___healthy,test/grape leaf/42e4da313e.jpg,test,Grape___healthy:2,train
+Grape___healthy,test/grape leaf/b3a37afcbf.jpg,test,Grape___healthy:3,train
+Grape___healthy,test/grape leaf/8f94d53491.jpg,test,Grape___healthy:37,train
+Grape___healthy,test/grape leaf/ff4a561aea.jpg,test,Grape___healthy:37,train
+Grape___healthy,test/grape leaf/a3c2f72b29.jpg,test,Grape___healthy:4,test
+Grape___healthy,test/grape leaf/46768169c4.jpg,test,Grape___healthy:33,val
+Grape___healthy,test/grape leaf/93c3e91a0a.jpg,test,Grape___healthy:37,train
+Grape___healthy,test/grape leaf/4af3597132.jpg,test,Grape___healthy:37,train
+Grape___healthy,test/grape leaf/1c7c7973f0.jpg,test,Grape___healthy:13,test
+Grape___healthy,train/grape leaf/711cd425a9.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/670542c7d3.jpg,train,Grape___healthy:16,test
+Grape___healthy,train/grape leaf/f5fe144132.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/12313c734f.jpg,train,Grape___healthy:5,train
+Grape___healthy,train/grape leaf/778e74e9a6.jpg,train,Grape___healthy:6,train
+Grape___healthy,train/grape leaf/6b631e05ba.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/b645b878bf.jpg,train,Grape___healthy:7,val
+Grape___healthy,train/grape leaf/10cbf2a044.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/625d5dcd11.jpg,train,Grape___healthy:8,train
+Grape___healthy,train/grape leaf/472824effa.jpg,train,Grape___healthy:9,train
+Grape___healthy,train/grape leaf/2db9f17943.jpg,train,Grape___healthy:10,train
+Grape___healthy,train/grape leaf/18076a3160.jpg,train,Grape___healthy:11,test
+Grape___healthy,train/grape leaf/f409d295c6.jpg,train,Grape___healthy:12,train
+Grape___healthy,train/grape leaf/06bc2cee48.jpg,train,Grape___healthy:13,test
+Grape___healthy,train/grape leaf/f745f76b55.jpg,train,Grape___healthy:14,train
+Grape___healthy,train/grape leaf/6b47439bee.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/39fb4a0bae.jpg,train,Grape___healthy:15,train
+Grape___healthy,train/grape leaf/0e998091ae.jpg,train,Grape___healthy:16,test
+Grape___healthy,train/grape leaf/3336c37423.jpg,train,Grape___healthy:17,test
+Grape___healthy,train/grape leaf/1f82681a79.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/9b305423d3.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/2388834d3c.jpg,train,Grape___healthy:18,train
+Grape___healthy,train/grape leaf/6c93881cd0.jpg,train,Grape___healthy:19,test
+Grape___healthy,train/grape leaf/f004d0fe11.jpg,train,Grape___healthy:20,val
+Grape___healthy,train/grape leaf/7e54091349.jpg,train,Grape___healthy:21,train
+Grape___healthy,train/grape leaf/9d47657d53.jpg,train,Grape___healthy:22,train
+Grape___healthy,train/grape leaf/d57a01839c.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/d45cbd786e.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/50e1669995.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/f098e38005.jpg,train,Grape___healthy:23,test
+Grape___healthy,train/grape leaf/93727552aa.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/af4abd9709.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/fe8c9fe534.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/334c45ab04.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/d55bffbb43.jpg,train,Grape___healthy:24,train
+Grape___healthy,train/grape leaf/d6106aa649.jpg,train,Grape___healthy:25,test
+Grape___healthy,train/grape leaf/eb292b8530.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/d76c23c1de.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/b3cac164d9.jpg,train,Grape___healthy:26,train
+Grape___healthy,train/grape leaf/ed5eef1c15.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/3876fabc1f.jpg,train,Grape___healthy:27,test
+Grape___healthy,train/grape leaf/4973f70ddb.jpg,train,Grape___healthy:28,train
+Grape___healthy,train/grape leaf/0ac6b2ea43.jpg,train,Grape___healthy:29,train
+Grape___healthy,train/grape leaf/49d8e666c3.jpg,train,Grape___healthy:30,test
+Grape___healthy,train/grape leaf/d986d1eba8.jpg,train,Grape___healthy:31,train
+Grape___healthy,train/grape leaf/b936b93577.jpg,train,Grape___healthy:32,test
+Grape___healthy,train/grape leaf/9101d2795a.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/d37acc4b75.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/59ab3f9498.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/3466bd8296.jpg,train,Grape___healthy:34,train
+Grape___healthy,train/grape leaf/265409e291.jpg,train,Grape___healthy:33,val
+Grape___healthy,train/grape leaf/86763c0c2c.jpg,train,Grape___healthy:35,train
+Grape___healthy,train/grape leaf/58a8c4c1df.jpg,train,Grape___healthy:36,test
+Grape___healthy,train/grape leaf/c045ca6f7c.jpg,train,Grape___healthy:37,train
+Grape___healthy,train/grape leaf/c82e975fb2.jpg,train,Grape___healthy:37,train
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/cd3d430a01.jpg,test,"Pepper,_bell___Bacterial_spot:0",test
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/a54fbae180.jpg,test,"Pepper,_bell___Bacterial_spot:1",test
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/a7b9a9756f.jpg,test,"Pepper,_bell___Bacterial_spot:2",train
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/d982d7b6b1.jpg,test,"Pepper,_bell___Bacterial_spot:3",test
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/c0dd8cdc0a.jpg,test,"Pepper,_bell___Bacterial_spot:4",test
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/61ab19627f.jpg,test,"Pepper,_bell___Bacterial_spot:5",train
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/969dbdd6fb.jpg,test,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/e26a6d73bd.jpg,test,"Pepper,_bell___Bacterial_spot:6",train
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/46035eaf5d.jpg,test,"Pepper,_bell___Bacterial_spot:7",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/91754747c8.jpg,train,"Pepper,_bell___Bacterial_spot:8",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/e177fdd29c.jpg,train,"Pepper,_bell___Bacterial_spot:9",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/165960586c.jpg,train,"Pepper,_bell___Bacterial_spot:10",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/765b19fb55.jpg,train,"Pepper,_bell___Bacterial_spot:10",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/09be3be5f9.jpg,train,"Pepper,_bell___Bacterial_spot:18",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/34238d1fe3.jpg,train,"Pepper,_bell___Bacterial_spot:11",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/30ee8ab43d.jpg,train,"Pepper,_bell___Bacterial_spot:23",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/e2e546bd45.jpg,train,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/ca6d8708a4.jpg,train,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/3b545e95e3.jpg,train,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/49b053c265.jpg,train,"Pepper,_bell___Bacterial_spot:13",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/939ff1fa4a.jpg,train,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/5191b707b7.jpg,train,"Pepper,_bell___Bacterial_spot:12",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/21601f75f3.jpg,train,"Pepper,_bell___Bacterial_spot:14",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/8e56e3c09b.jpg,train,"Pepper,_bell___Bacterial_spot:15",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/a70e413955.jpg,train,"Pepper,_bell___Bacterial_spot:16",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/2e96310fd1.jpg,train,"Pepper,_bell___Bacterial_spot:27",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/a4f05734e2.jpg,train,"Pepper,_bell___Bacterial_spot:17",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/16c62683e3.jpg,train,"Pepper,_bell___Bacterial_spot:18",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/5f2c6fcd2f.jpg,train,"Pepper,_bell___Bacterial_spot:19",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/083495030d.jpg,train,"Pepper,_bell___Bacterial_spot:20",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/eb63897d0f.jpg,train,"Pepper,_bell___Bacterial_spot:21",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/64493ed5cb.jpg,train,"Pepper,_bell___Bacterial_spot:22",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/53d99921b8.jpg,train,"Pepper,_bell___Bacterial_spot:23",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/f4224638a0.jpg,train,"Pepper,_bell___Bacterial_spot:24",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/f4df4d6313.jpg,train,"Pepper,_bell___Bacterial_spot:25",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/f9ccc5b2dd.jpg,train,"Pepper,_bell___Bacterial_spot:25",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/5417762c48.jpg,train,"Pepper,_bell___Bacterial_spot:26",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/9138ad28e4.jpg,train,"Pepper,_bell___Bacterial_spot:27",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/8bffc06211.jpg,train,"Pepper,_bell___Bacterial_spot:28",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/43185d9899.jpg,train,"Pepper,_bell___Bacterial_spot:29",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/2cea7f69ab.jpg,train,"Pepper,_bell___Bacterial_spot:30",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/6dc41569a2.jpg,train,"Pepper,_bell___Bacterial_spot:31",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/c56ceecd3c.jpg,train,"Pepper,_bell___Bacterial_spot:32",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/ebe946115c.jpg,train,"Pepper,_bell___Bacterial_spot:33",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/4791ec90de.jpg,train,"Pepper,_bell___Bacterial_spot:34",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/05b231d1de.jpg,train,"Pepper,_bell___Bacterial_spot:34",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/988c72d931.jpg,train,"Pepper,_bell___Bacterial_spot:35",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/8dac8b139b.jpg,train,"Pepper,_bell___Bacterial_spot:36",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/ca54144ed8.jpg,train,"Pepper,_bell___Bacterial_spot:37",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/6f4187e0fc.jpg,train,"Pepper,_bell___Bacterial_spot:51",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/29a0d81806.jpeg,train,"Pepper,_bell___Bacterial_spot:38",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/64af3157ab.jpeg,train,"Pepper,_bell___Bacterial_spot:39",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/e7b76755e1.jpg,train,"Pepper,_bell___Bacterial_spot:40",val
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/bb30f25655.jpg,train,"Pepper,_bell___Bacterial_spot:41",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/cd22250ca6.jpg,train,"Pepper,_bell___Bacterial_spot:42",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/170af415b0.jpg,train,"Pepper,_bell___Bacterial_spot:43",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/f4c679fec2.jpg,train,"Pepper,_bell___Bacterial_spot:44",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/c50ecacd28.jpg,train,"Pepper,_bell___Bacterial_spot:45",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/e476967a54.jpg,train,"Pepper,_bell___Bacterial_spot:46",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/782c7b5e95.jpg,train,"Pepper,_bell___Bacterial_spot:47",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/9d62dd1818.jpg,train,"Pepper,_bell___Bacterial_spot:48",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/53633a68be.jpg,train,"Pepper,_bell___Bacterial_spot:49",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/b2ab23a0ce.jpg,train,"Pepper,_bell___Bacterial_spot:50",train
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/1d45a2bb75.jpg,train,"Pepper,_bell___Bacterial_spot:51",test
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/48195a7096.jpg,train,"Pepper,_bell___Bacterial_spot:52",val
+"Pepper,_bell___healthy",test/Bell_pepper leaf/7f829451b4.jpg,test,"Pepper,_bell___healthy:0",train
+"Pepper,_bell___healthy",test/Bell_pepper leaf/be239c8405.jpg,test,"Pepper,_bell___healthy:1",val
+"Pepper,_bell___healthy",test/Bell_pepper leaf/9ba19256f5.jpg,test,"Pepper,_bell___healthy:2",val
+"Pepper,_bell___healthy",test/Bell_pepper leaf/5f39ef9de9.jpg,test,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",test/Bell_pepper leaf/6f7132bf85.jpg,test,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",test/Bell_pepper leaf/5930bed95f.jpg,test,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",test/Bell_pepper leaf/60e2cf1913.jpg,test,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",test/Bell_pepper leaf/f805e6582b.jpg,test,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/c811f3da5c.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/2b0b4cefd9.jpg,train,"Pepper,_bell___healthy:3",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/7395281022.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/47e44e848f.jpg,train,"Pepper,_bell___healthy:5",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/083d18c16b.jpg,train,"Pepper,_bell___healthy:4",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/2fdfc7deb6.jpg,train,"Pepper,_bell___healthy:5",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/da9d88fdf0.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/87ba724275.jpg,train,"Pepper,_bell___healthy:6",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/4de9dbc90d.jpg,train,"Pepper,_bell___healthy:7",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/4a78d1e8eb.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/278350d743.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/4d54a5a975.jpg,train,"Pepper,_bell___healthy:24",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/400128282e.jpg,train,"Pepper,_bell___healthy:8",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/847d5459be.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/1dd73ab87d.jpg,train,"Pepper,_bell___healthy:9",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/4c15b39a11.jpg,train,"Pepper,_bell___healthy:10",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/3ea913c675.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/f6251ce897.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/4acbdc8912.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/e695efc044.jpg,train,"Pepper,_bell___healthy:11",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/6bc1fe7489.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/015bc4e6e8.jpg,train,"Pepper,_bell___healthy:12",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/7e20549c7f.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/feda083572.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/de4ae807b7.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/da5a86b1b9.jpg,train,"Pepper,_bell___healthy:13",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/7603f4f5f2.jpg,train,"Pepper,_bell___healthy:14",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/356cbf41ef.jpg,train,"Pepper,_bell___healthy:15",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/51dd59f396.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/f3a58a4316.jpg,train,"Pepper,_bell___healthy:16",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/ac8953c48b.jpg,train,"Pepper,_bell___healthy:20",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/f3c73d2bda.jpg,train,"Pepper,_bell___healthy:17",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/db68a98fcd.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/f6eba1c40e.jpeg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/90049c19bd.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/b6094a1122.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/6ceeb5ded2.jpg,train,"Pepper,_bell___healthy:18",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/b7abc3a907.jpg,train,"Pepper,_bell___healthy:20",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/d4fe988941.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/e04301526d.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/ad2875d09f.jpg,train,"Pepper,_bell___healthy:20",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/aae7ea46c0.jpg,train,"Pepper,_bell___healthy:21",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/ecf61c3c2b.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/1c26c2eed5.jpg,train,"Pepper,_bell___healthy:22",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/55af0cef84.jpg,train,"Pepper,_bell___healthy:23",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/5bf26317cd.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/ba5070a659.jpg,train,"Pepper,_bell___healthy:24",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/732b863d77.jpg,train,"Pepper,_bell___healthy:25",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/b1237c86e4.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/d5fe55e53e.jpg,train,"Pepper,_bell___healthy:26",test
+"Pepper,_bell___healthy",train/Bell_pepper leaf/271e31bc9b.jpg,train,"Pepper,_bell___healthy:19",train
+"Pepper,_bell___healthy",train/Bell_pepper leaf/6ef5a77bb8.jpg,train,"Pepper,_bell___healthy:27",val
+"Pepper,_bell___healthy",train/Bell_pepper leaf/f42cdf97fa.jpg,train,"Pepper,_bell___healthy:19",train
+Potato___Early_blight,test/Potato leaf early blight/8fb58ecbbd.jpg,test,Potato___Early_blight:0,test
+Potato___Early_blight,test/Potato leaf early blight/543deb73b0.jpg,test,Potato___Early_blight:1,val
+Potato___Early_blight,test/Potato leaf early blight/fb4b3f6fd1.jpg,test,Potato___Early_blight:2,train
+Potato___Early_blight,test/Potato leaf early blight/f6b938831e.jpg,test,Potato___Early_blight:3,val
+Potato___Early_blight,test/Potato leaf early blight/736094e82d.jpg,test,Potato___Early_blight:64,val
+Potato___Early_blight,test/Potato leaf early blight/227c4fc50f.jpg,test,Potato___Early_blight:4,train
+Potato___Early_blight,train/Potato leaf early blight/000b913efd.jpg,train,Potato___Early_blight:5,train
+Potato___Early_blight,train/Potato leaf early blight/80caf22ec0.jpg,train,Potato___Early_blight:6,val
+Potato___Early_blight,train/Potato leaf early blight/fce536045e.jpg,train,Potato___Early_blight:7,test
+Potato___Early_blight,train/Potato leaf early blight/4dd3cef18a.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/4f33766148.jpg,train,Potato___Early_blight:8,train
+Potato___Early_blight,train/Potato leaf early blight/08d2ca346c.jpg,train,Potato___Early_blight:29,val
+Potato___Early_blight,train/Potato leaf early blight/5666830fd0.jpg,train,Potato___Early_blight:9,test
+Potato___Early_blight,train/Potato leaf early blight/08326f06c0.jpg,train,Potato___Early_blight:10,train
+Potato___Early_blight,train/Potato leaf early blight/0b5c6f566e.jpg,train,Potato___Early_blight:37,train
+Potato___Early_blight,train/Potato leaf early blight/acb5379956.jpg,train,Potato___Early_blight:11,test
+Potato___Early_blight,train/Potato leaf early blight/8330337d96.jpg,train,Potato___Early_blight:51,test
+Potato___Early_blight,train/Potato leaf early blight/ee812a315b.jpg,train,Potato___Early_blight:16,train
+Potato___Early_blight,train/Potato leaf early blight/42024391f3.jpg,train,Potato___Early_blight:12,test
+Potato___Early_blight,train/Potato leaf early blight/ab40c5b5d2.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/f642a381c7.jpg,train,Potato___Early_blight:13,train
+Potato___Early_blight,train/Potato leaf early blight/323f91e617.jpg,train,Potato___Early_blight:14,train
+Potato___Early_blight,train/Potato leaf early blight/3d80eb04b6.jpg,train,Potato___Early_blight:15,train
+Potato___Early_blight,train/Potato leaf early blight/4dafa8cb71.jpg,train,Potato___Early_blight:62,val
+Potato___Early_blight,train/Potato leaf early blight/ac8c5dddee.jpg,train,Potato___Early_blight:16,train
+Potato___Early_blight,train/Potato leaf early blight/cb4a6339df.jpg,train,Potato___Early_blight:33,train
+Potato___Early_blight,train/Potato leaf early blight/75b3fbfabe.jpg,train,Potato___Early_blight:17,train
+Potato___Early_blight,train/Potato leaf early blight/9f8052076e.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/ba842a1d8f.jpg,train,Potato___Early_blight:18,val
+Potato___Early_blight,train/Potato leaf early blight/5cb4314025.jpg,train,Potato___Early_blight:51,test
+Potato___Early_blight,train/Potato leaf early blight/333137878f.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/2fd4eae95d.jpg,train,Potato___Early_blight:19,test
+Potato___Early_blight,train/Potato leaf early blight/d573ba980c.jpg,train,Potato___Early_blight:20,train
+Potato___Early_blight,train/Potato leaf early blight/b0756d2912.jpg,train,Potato___Early_blight:21,val
+Potato___Early_blight,train/Potato leaf early blight/00b949e89c.jpg,train,Potato___Early_blight:22,val
+Potato___Early_blight,train/Potato leaf early blight/1f9ede6bb0.jpg,train,Potato___Early_blight:23,val
+Potato___Early_blight,train/Potato leaf early blight/ef6ec7055f.jpg,train,Potato___Early_blight:24,train
+Potato___Early_blight,train/Potato leaf early blight/15dc17c40d.jpg,train,Potato___Early_blight:25,train
+Potato___Early_blight,train/Potato leaf early blight/5ef7ee1f13.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/c790e72d20.jpg,train,Potato___Early_blight:26,train
+Potato___Early_blight,train/Potato leaf early blight/d4f11ec6ff.jpg,train,Potato___Early_blight:27,train
+Potato___Early_blight,train/Potato leaf early blight/01b011fa1e.jpg,train,Potato___Early_blight:28,train
+Potato___Early_blight,train/Potato leaf early blight/35a94f3be1.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/4ccfba46cb.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/36d3037fb0.jpg,train,Potato___Early_blight:29,val
+Potato___Early_blight,train/Potato leaf early blight/0149905378.jpg,train,Potato___Early_blight:30,train
+Potato___Early_blight,train/Potato leaf early blight/cd9abb9aca.jpg,train,Potato___Early_blight:31,train
+Potato___Early_blight,train/Potato leaf early blight/a83e0a2889.jpg,train,Potato___Early_blight:32,test
+Potato___Early_blight,train/Potato leaf early blight/e76b604818.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/4636cc0d70.jpg,train,Potato___Early_blight:33,train
+Potato___Early_blight,train/Potato leaf early blight/108bfddfa3.jpg,train,Potato___Early_blight:34,val
+Potato___Early_blight,train/Potato leaf early blight/0f86bbf110.jpg,train,Potato___Early_blight:35,train
+Potato___Early_blight,train/Potato leaf early blight/0fd2fe1f99.jpg,train,Potato___Early_blight:36,train
+Potato___Early_blight,train/Potato leaf early blight/5ac15bda68.jpg,train,Potato___Early_blight:37,train
+Potato___Early_blight,train/Potato leaf early blight/b2ee46f342.jpg,train,Potato___Early_blight:38,train
+Potato___Early_blight,train/Potato leaf early blight/f078762ac6.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/7ba3c1c31a.jpg,train,Potato___Early_blight:39,val
+Potato___Early_blight,train/Potato leaf early blight/c462b62daa.jpg,train,Potato___Early_blight:40,train
+Potato___Early_blight,train/Potato leaf early blight/4d9058327d.jpg,train,Potato___Early_blight:41,train
+Potato___Early_blight,train/Potato leaf early blight/80c48a1c37.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/a81d02e538.jpg,train,Potato___Early_blight:42,train
+Potato___Early_blight,train/Potato leaf early blight/febaca3730.jpg,train,Potato___Early_blight:43,test
+Potato___Early_blight,train/Potato leaf early blight/732a0d75bd.jpg,train,Potato___Early_blight:44,train
+Potato___Early_blight,train/Potato leaf early blight/90b52780e2.jpg,train,Potato___Early_blight:45,test
+Potato___Early_blight,train/Potato leaf early blight/f39c21cab6.jpg,train,Potato___Early_blight:46,train
+Potato___Early_blight,train/Potato leaf early blight/65d71c54fb.jpg,train,Potato___Early_blight:47,train
+Potato___Early_blight,train/Potato leaf early blight/82a3e519b5.jpg,train,Potato___Early_blight:48,train
+Potato___Early_blight,train/Potato leaf early blight/8c5d593dff.jpg,train,Potato___Early_blight:49,train
+Potato___Early_blight,train/Potato leaf early blight/fb934e3b23.jpg,train,Potato___Early_blight:50,val
+Potato___Early_blight,train/Potato leaf early blight/505c53c142.jpg,train,Potato___Early_blight:51,test
+Potato___Early_blight,train/Potato leaf early blight/fd797730c5.jpg,train,Potato___Early_blight:52,train
+Potato___Early_blight,train/Potato leaf early blight/0e2397cfd3.jpg,train,Potato___Early_blight:53,test
+Potato___Early_blight,train/Potato leaf early blight/9eac7d1b1e.jpg,train,Potato___Early_blight:54,train
+Potato___Early_blight,train/Potato leaf early blight/20c163e839.jpg,train,Potato___Early_blight:55,train
+Potato___Early_blight,train/Potato leaf early blight/26e33f9e5e.jpg,train,Potato___Early_blight:56,test
+Potato___Early_blight,train/Potato leaf early blight/797108c70a.jpg,train,Potato___Early_blight:56,test
+Potato___Early_blight,train/Potato leaf early blight/f59a07c53d.jpg,train,Potato___Early_blight:57,test
+Potato___Early_blight,train/Potato leaf early blight/abb1994217.jpg,train,Potato___Early_blight:58,test
+Potato___Early_blight,train/Potato leaf early blight/318615db6d.jpg,train,Potato___Early_blight:59,test
+Potato___Early_blight,train/Potato leaf early blight/90a20a2aec.jpg,train,Potato___Early_blight:60,train
+Potato___Early_blight,train/Potato leaf early blight/0a683312e8.jpg,train,Potato___Early_blight:64,val
+Potato___Early_blight,train/Potato leaf early blight/70ad371583.jpg,train,Potato___Early_blight:61,train
+Potato___Early_blight,train/Potato leaf early blight/38ac89614a.jpg,train,Potato___Early_blight:62,val
+Potato___Early_blight,train/Potato leaf early blight/7643d4000f.jpg,train,Potato___Early_blight:63,train
+Potato___Early_blight,train/Potato leaf early blight/3243e972be.jpg,train,Potato___Early_blight:64,val
+Potato___Early_blight,train/Potato leaf early blight/90df2165e3.jpg,train,Potato___Early_blight:65,train
+Potato___Early_blight,train/Potato leaf early blight/a6571aeb43.jpg,train,Potato___Early_blight:66,train
+Potato___Early_blight,train/Potato leaf early blight/6948d9d5f2.jpg,train,Potato___Early_blight:67,test
+Potato___Early_blight,train/Potato leaf early blight/8734280e72.jpg,train,Potato___Early_blight:68,train
+Potato___Early_blight,train/Potato leaf early blight/62ab200c88.jpg,train,Potato___Early_blight:69,test
+Potato___Early_blight,train/Potato leaf early blight/b767629f8d.jpg,train,Potato___Early_blight:70,val
+Potato___Early_blight,train/Potato leaf early blight/400406a7e0.jpg,train,Potato___Early_blight:71,train
+Potato___Early_blight,train/Potato leaf early blight/c69f1c1bf1.jpg,train,Potato___Early_blight:72,train
+Potato___Early_blight,train/Potato leaf early blight/451b9c37fa.jpg,train,Potato___Early_blight:73,train
+Potato___Early_blight,train/Potato leaf early blight/1c3d8fbb3d.jpg,train,Potato___Early_blight:74,train
+Potato___Early_blight,train/Potato leaf early blight/772aadd1a2.jpg,train,Potato___Early_blight:75,val
+Potato___Early_blight,train/Potato leaf early blight/236c00035b.jpg,train,Potato___Early_blight:76,train
+Potato___Early_blight,train/Potato leaf early blight/5e0ff98e63.jpg,train,Potato___Early_blight:77,train
+Potato___Early_blight,train/Potato leaf early blight/a55aca7061.jpg,train,Potato___Early_blight:78,val
+Potato___Late_blight,test/Potato leaf late blight/013436d155.jpg,test,Potato___Late_blight:0,val
+Potato___Late_blight,test/Potato leaf late blight/8389c30f3b.jpg,test,Potato___Late_blight:55,train
+Potato___Late_blight,test/Potato leaf late blight/7c487ba549.jpg,test,Potato___Late_blight:1,test
+Potato___Late_blight,test/Potato leaf late blight/0b04b15c38.jpg,test,Potato___Late_blight:2,val
+Potato___Late_blight,test/Potato leaf late blight/e8674b0ad1.jpg,test,Potato___Late_blight:3,train
+Potato___Late_blight,train/Potato leaf late blight/127daab3ef.jpg,train,Potato___Late_blight:4,test
+Potato___Late_blight,train/Potato leaf late blight/ad586e393b.jpg,train,Potato___Late_blight:5,test
+Potato___Late_blight,train/Potato leaf late blight/2e70ab9756.jpg,train,Potato___Late_blight:6,train
+Potato___Late_blight,train/Potato leaf late blight/34c3b9551c.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/6c6c3020ef.jpg,train,Potato___Late_blight:7,test
+Potato___Late_blight,train/Potato leaf late blight/969a580858.jpg,train,Potato___Late_blight:8,val
+Potato___Late_blight,train/Potato leaf late blight/dabbfa78f6.jpg,train,Potato___Late_blight:9,train
+Potato___Late_blight,train/Potato leaf late blight/199548c6ae.jpg,train,Potato___Late_blight:10,test
+Potato___Late_blight,train/Potato leaf late blight/b6f7e3fcce.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/92d850ff8c.jpg,train,Potato___Late_blight:11,val
+Potato___Late_blight,train/Potato leaf late blight/35e8894aef.jpg,train,Potato___Late_blight:12,train
+Potato___Late_blight,train/Potato leaf late blight/9779aaeccc.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/b79d91062c.jpg,train,Potato___Late_blight:13,train
+Potato___Late_blight,train/Potato leaf late blight/98689a26fb.jpg,train,Potato___Late_blight:48,test
+Potato___Late_blight,train/Potato leaf late blight/8934789900.jpg,train,Potato___Late_blight:48,test
+Potato___Late_blight,train/Potato leaf late blight/dddd75dc16.jpg,train,Potato___Late_blight:14,train
+Potato___Late_blight,train/Potato leaf late blight/6647e75f3b.jpg,train,Potato___Late_blight:15,train
+Potato___Late_blight,train/Potato leaf late blight/2e1aa589f1.jpg,train,Potato___Late_blight:16,val
+Potato___Late_blight,train/Potato leaf late blight/7cb19d3c5e.jpg,train,Potato___Late_blight:17,val
+Potato___Late_blight,train/Potato leaf late blight/4fc365d54f.jpg,train,Potato___Late_blight:18,test
+Potato___Late_blight,train/Potato leaf late blight/e3e4b50b3c.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/1762c74202.jpg,train,Potato___Late_blight:19,val
+Potato___Late_blight,train/Potato leaf late blight/11f9b6caa9.jpg,train,Potato___Late_blight:20,test
+Potato___Late_blight,train/Potato leaf late blight/ab7e01940f.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/238c58e4eb.jpg,train,Potato___Late_blight:21,train
+Potato___Late_blight,train/Potato leaf late blight/d1cf957526.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/1f10b1a021.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/f5dcc7e2c8.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/b2e1cc5308.jpg,train,Potato___Late_blight:22,test
+Potato___Late_blight,train/Potato leaf late blight/23a5b58f00.jpg,train,Potato___Late_blight:46,val
+Potato___Late_blight,train/Potato leaf late blight/744e3a5523.jpg,train,Potato___Late_blight:23,train
+Potato___Late_blight,train/Potato leaf late blight/66c0000fe6.jpg,train,Potato___Late_blight:24,val
+Potato___Late_blight,train/Potato leaf late blight/0d5dc48874.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/03b7dfe713.jpg,train,Potato___Late_blight:25,train
+Potato___Late_blight,train/Potato leaf late blight/11ec776d7f.jpg,train,Potato___Late_blight:26,train
+Potato___Late_blight,train/Potato leaf late blight/d3ee13f566.jpg,train,Potato___Late_blight:27,train
+Potato___Late_blight,train/Potato leaf late blight/168de6c1b7.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/e158e92842.jpg,train,Potato___Late_blight:28,train
+Potato___Late_blight,train/Potato leaf late blight/2419d1b748.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/25b5ef1e9f.jpg,train,Potato___Late_blight:29,val
+Potato___Late_blight,train/Potato leaf late blight/311a114ce4.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/c923811083.jpg,train,Potato___Late_blight:30,train
+Potato___Late_blight,train/Potato leaf late blight/e4a5aec7e1.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/5c71537e7c.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/3786fbcdff.jpg,train,Potato___Late_blight:31,train
+Potato___Late_blight,train/Potato leaf late blight/cb54a3cf18.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/044797b8ed.jpg,train,Potato___Late_blight:32,test
+Potato___Late_blight,train/Potato leaf late blight/e0543e51b5.jpg,train,Potato___Late_blight:46,val
+Potato___Late_blight,train/Potato leaf late blight/5d253cf4d4.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/c62d416950.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/dfa963d91e.jpg,train,Potato___Late_blight:33,val
+Potato___Late_blight,train/Potato leaf late blight/c38a37a5dc.jpg,train,Potato___Late_blight:34,train
+Potato___Late_blight,train/Potato leaf late blight/6f03af0350.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/c83e960728.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/dfef78b80e.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/4c489d6248.jpg,train,Potato___Late_blight:35,train
+Potato___Late_blight,train/Potato leaf late blight/9fbccab523.jpg,train,Potato___Late_blight:46,val
+Potato___Late_blight,train/Potato leaf late blight/4fbcbd33cb.jpg,train,Potato___Late_blight:36,train
+Potato___Late_blight,train/Potato leaf late blight/a052e699a3.jpg,train,Potato___Late_blight:37,val
+Potato___Late_blight,train/Potato leaf late blight/27d48d6d1f.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/e1dbaf2b0e.jpg,train,Potato___Late_blight:38,train
+Potato___Late_blight,train/Potato leaf late blight/c836f980c0.jpg,train,Potato___Late_blight:39,train
+Potato___Late_blight,train/Potato leaf late blight/462499f484.jpg,train,Potato___Late_blight:40,test
+Potato___Late_blight,train/Potato leaf late blight/bfb63b73bb.jpg,train,Potato___Late_blight:41,test
+Potato___Late_blight,train/Potato leaf late blight/a16c8d222e.jpg,train,Potato___Late_blight:42,val
+Potato___Late_blight,train/Potato leaf late blight/a6bd4ecb4a.jpg,train,Potato___Late_blight:43,train
+Potato___Late_blight,train/Potato leaf late blight/585f8864c7.jpg,train,Potato___Late_blight:44,val
+Potato___Late_blight,train/Potato leaf late blight/a8809dbdf2.jpg,train,Potato___Late_blight:45,test
+Potato___Late_blight,train/Potato leaf late blight/989d0cabd1.jpg,train,Potato___Late_blight:45,test
+Potato___Late_blight,train/Potato leaf late blight/58adea0f78.jpg,train,Potato___Late_blight:46,val
+Potato___Late_blight,train/Potato leaf late blight/53e7676147.jpg,train,Potato___Late_blight:47,test
+Potato___Late_blight,train/Potato leaf late blight/3512852545.jpg,train,Potato___Late_blight:47,test
+Potato___Late_blight,train/Potato leaf late blight/ad48d365e6.jpg,train,Potato___Late_blight:48,test
+Potato___Late_blight,train/Potato leaf late blight/f98664a30e.jpg,train,Potato___Late_blight:49,train
+Potato___Late_blight,train/Potato leaf late blight/b789deebd4.jpg,train,Potato___Late_blight:50,train
+Potato___Late_blight,train/Potato leaf late blight/4ad3cfa9bf.jpg,train,Potato___Late_blight:51,test
+Potato___Late_blight,train/Potato leaf late blight/d943fb836d.jpg,train,Potato___Late_blight:52,train
+Potato___Late_blight,train/Potato leaf late blight/d911a394d8.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/caf22a36ce.jpg,train,Potato___Late_blight:53,train
+Potato___Late_blight,train/Potato leaf late blight/8e68ff9562.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/e242ef8472.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/ce41a72cc5.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/3363160d57.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/4deca95291.jpg,train,Potato___Late_blight:54,val
+Potato___Late_blight,train/Potato leaf late blight/7485de6aee.jpg,train,Potato___Late_blight:54,val
+Potato___Late_blight,train/Potato leaf late blight/2fd026e998.jpg,train,Potato___Late_blight:55,train
+Potato___Late_blight,train/Potato leaf late blight/79604bf264.jpg,train,Potato___Late_blight:56,train
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/bc55e52987.jpg,test,Tomato___Bacterial_spot:0,train
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/f187684fdc.jpg,test,Tomato___Bacterial_spot:1,val
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/0983eb9a56.jpg,test,Tomato___Bacterial_spot:2,val
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/be31bf3ebc.jpg,test,Tomato___Bacterial_spot:3,train
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/6aabb229b0.jpg,test,Tomato___Bacterial_spot:4,train
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/7cc7290404.jpg,test,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,test/Tomato leaf bacterial spot/f118e10d87.jpg,test,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/b9039c843e.jpg,train,Tomato___Bacterial_spot:5,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e55f647ab1.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/b80dad8011.jpg,train,Tomato___Bacterial_spot:6,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/ec2f38104f.jpg,train,Tomato___Bacterial_spot:7,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/fdc5b30fab.jpg,train,Tomato___Bacterial_spot:8,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/674a416dc1.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/a48f164856.jpg,train,Tomato___Bacterial_spot:9,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/12038bb03c.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/fb2caacec5.jpg,train,Tomato___Bacterial_spot:10,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/38ed3bf320.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/31ed2a1dd7.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/c6eb431416.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/fd01778d04.jpg,train,Tomato___Bacterial_spot:20,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/98b8880da3.jpg,train,Tomato___Bacterial_spot:11,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d8a070a05a.jpg,train,Tomato___Bacterial_spot:12,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f67b9a9983.jpg,train,Tomato___Bacterial_spot:13,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/9e5e84b981.jpg,train,Tomato___Bacterial_spot:14,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/2fd6cfce7f.jpg,train,Tomato___Bacterial_spot:15,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d6986b7ca2.jpg,train,Tomato___Bacterial_spot:15,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/ea7b47eb50.jpg,train,Tomato___Bacterial_spot:54,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/4c6a903d77.jpg,train,Tomato___Bacterial_spot:16,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/949e0e4491.jpg,train,Tomato___Bacterial_spot:17,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/b93babe806.jpg,train,Tomato___Bacterial_spot:38,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/4eea55cc9c.jpg,train,Tomato___Bacterial_spot:18,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/03bf910f25.jpg,train,Tomato___Bacterial_spot:19,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/cf31e75cef.jpg,train,Tomato___Bacterial_spot:20,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/82a771d013.jpg,train,Tomato___Bacterial_spot:21,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/dbdacdc38e.jpg,train,Tomato___Bacterial_spot:22,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/21d98c49ed.jpg,train,Tomato___Bacterial_spot:71,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/a5cd6bd38b.jpg,train,Tomato___Bacterial_spot:23,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/44dd4d3d41.jpg,train,Tomato___Bacterial_spot:24,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/abe6220aaa.jpg,train,Tomato___Bacterial_spot:25,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/6625fb8216.jpg,train,Tomato___Bacterial_spot:26,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/8dec56ed27.jpg,train,Tomato___Bacterial_spot:54,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e3fd88901f.jpg,train,Tomato___Bacterial_spot:71,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/5cfd2e7613.jpg,train,Tomato___Bacterial_spot:54,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/7f53ccba0b.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f3ac81f8c7.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f13de4450c.jpg,train,Tomato___Bacterial_spot:27,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/476f220c59.jpg,train,Tomato___Bacterial_spot:40,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/22d620ad61.jpg,train,Tomato___Bacterial_spot:28,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/6101297ef4.jpg,train,Tomato___Bacterial_spot:29,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/bd2a2cc2c3.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/ab793179f7.jpg,train,Tomato___Bacterial_spot:30,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/dc7aaaac0a.jpg,train,Tomato___Bacterial_spot:31,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/88da4cb8f8.jpg,train,Tomato___Bacterial_spot:32,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e0543969e6.jpg,train,Tomato___Bacterial_spot:33,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f25384b566.jpg,train,Tomato___Bacterial_spot:34,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d5177eb9bc.jpg,train,Tomato___Bacterial_spot:40,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/bfa871510d.jpg,train,Tomato___Bacterial_spot:35,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/8868780629.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/42b579d2d3.jpg,train,Tomato___Bacterial_spot:36,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d23cb28028.jpg,train,Tomato___Bacterial_spot:37,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/0125f8bf2f.jpg,train,Tomato___Bacterial_spot:38,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e5fdf8edf6.jpg,train,Tomato___Bacterial_spot:54,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/87a10ec857.jpg,train,Tomato___Bacterial_spot:39,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/6898d33bc3.jpg,train,Tomato___Bacterial_spot:40,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/7c4a3a140d.jpg,train,Tomato___Bacterial_spot:41,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/90711eb88d.jpg,train,Tomato___Bacterial_spot:42,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/87da962a25.jpg,train,Tomato___Bacterial_spot:71,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/796e79f4fe.jpg,train,Tomato___Bacterial_spot:43,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/85167ff2eb.jpg,train,Tomato___Bacterial_spot:44,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/da85194aa3.jpg,train,Tomato___Bacterial_spot:45,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/107bd1ad0e.jpg,train,Tomato___Bacterial_spot:46,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/0400e67184.jpg,train,Tomato___Bacterial_spot:47,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/df6d71042a.jpg,train,Tomato___Bacterial_spot:48,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/1c2533292d.jpg,train,Tomato___Bacterial_spot:49,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/b25748a6e4.jpg,train,Tomato___Bacterial_spot:50,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/8ebba32c0f.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/dc1283ee2d.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/9f89509094.jpg,train,Tomato___Bacterial_spot:51,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/abbe3c9448.jpg,train,Tomato___Bacterial_spot:52,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/272427dce8.jpg,train,Tomato___Bacterial_spot:52,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/67876549e5.jpg,train,Tomato___Bacterial_spot:53,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e60c6a3283.jpg,train,Tomato___Bacterial_spot:54,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/9a33c60edc.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/85fb91244f.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/97602805cb.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d6c3ecdd9d.jpg,train,Tomato___Bacterial_spot:55,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f405e3c753.jpg,train,Tomato___Bacterial_spot:56,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/95618596cc.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/ae1fd0bf7d.jpg,train,Tomato___Bacterial_spot:71,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/ca50b2f774.jpg,train,Tomato___Bacterial_spot:57,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/4d1c132fb9.jpg,train,Tomato___Bacterial_spot:58,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/42e2c8f77e.jpg,train,Tomato___Bacterial_spot:59,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/d068a2d625.jpg,train,Tomato___Bacterial_spot:60,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/f6b26dd138.jpg,train,Tomato___Bacterial_spot:61,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/94db330f6a.jpg,train,Tomato___Bacterial_spot:62,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/a0dc449a44.jpg,train,Tomato___Bacterial_spot:63,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e74ec3fc13.jpg,train,Tomato___Bacterial_spot:64,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/82bd6c7f7c.jpg,train,Tomato___Bacterial_spot:65,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e19b60a2f3.jpg,train,Tomato___Bacterial_spot:66,train
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/5059123bcc.jpg,train,Tomato___Bacterial_spot:67,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/179ef065cd.jpg,train,Tomato___Bacterial_spot:68,test
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/1bb718dd0b.jpg,train,Tomato___Bacterial_spot:69,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/e79383a772.jpg,train,Tomato___Bacterial_spot:70,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/71891692b2.jpg,train,Tomato___Bacterial_spot:71,val
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/5c8808e6c5.jpg,train,Tomato___Bacterial_spot:72,train
+Tomato___Early_blight,test/Tomato Early blight leaf/36e06bf329.jpg,test,Tomato___Early_blight:0,test
+Tomato___Early_blight,test/Tomato Early blight leaf/9fad53252f.jpg,test,Tomato___Early_blight:1,train
+Tomato___Early_blight,test/Tomato Early blight leaf/bb05e5238a.jpg,test,Tomato___Early_blight:2,train
+Tomato___Early_blight,test/Tomato Early blight leaf/a9f42c4257.jpg,test,Tomato___Early_blight:3,val
+Tomato___Early_blight,test/Tomato Early blight leaf/6e40776e2e.jpg,test,Tomato___Early_blight:4,train
+Tomato___Early_blight,test/Tomato Early blight leaf/a1014b817b.jpg,test,Tomato___Early_blight:5,test
+Tomato___Early_blight,test/Tomato Early blight leaf/002549d1bc.jpg,test,Tomato___Early_blight:6,val
+Tomato___Early_blight,test/Tomato Early blight leaf/67bdf47c40.jpg,test,Tomato___Early_blight:29,test
+Tomato___Early_blight,test/Tomato Early blight leaf/cd683f6ade.jpg,test,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/bd3be92445.jpg,train,Tomato___Early_blight:7,train
+Tomato___Early_blight,train/Tomato Early blight leaf/1fef1f829d.jpeg,train,Tomato___Early_blight:8,train
+Tomato___Early_blight,train/Tomato Early blight leaf/199506271d.jpg,train,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/a557ffbc33.jpg,train,Tomato___Early_blight:9,val
+Tomato___Early_blight,train/Tomato Early blight leaf/e98c588ec8.jpg,train,Tomato___Early_blight:10,test
+Tomato___Early_blight,train/Tomato Early blight leaf/a9618867fc.jpg,train,Tomato___Early_blight:11,train
+Tomato___Early_blight,train/Tomato Early blight leaf/cd71e39499.jpg,train,Tomato___Early_blight:12,train
+Tomato___Early_blight,train/Tomato Early blight leaf/c76b225931.jpg,train,Tomato___Early_blight:13,train
+Tomato___Early_blight,train/Tomato Early blight leaf/dd50b0b794.jpg,train,Tomato___Early_blight:43,train
+Tomato___Early_blight,train/Tomato Early blight leaf/4664479ba7.jpg,train,Tomato___Early_blight:14,val
+Tomato___Early_blight,train/Tomato Early blight leaf/8e0ab0f66b.jpg,train,Tomato___Early_blight:15,train
+Tomato___Early_blight,train/Tomato Early blight leaf/2b32c34a87.jpg,train,Tomato___Early_blight:16,train
+Tomato___Early_blight,train/Tomato Early blight leaf/b9a626521a.jpg,train,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/00c2e692a0.jpg,train,Tomato___Early_blight:17,val
+Tomato___Early_blight,train/Tomato Early blight leaf/5035555a29.jpg,train,Tomato___Early_blight:18,val
+Tomato___Early_blight,train/Tomato Early blight leaf/46ab2b3c9f.jpg,train,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/233f3d61bb.jpg,train,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/819829b2d2.jpg,train,Tomato___Early_blight:19,train
+Tomato___Early_blight,train/Tomato Early blight leaf/807c46890a.jpg,train,Tomato___Early_blight:20,train
+Tomato___Early_blight,train/Tomato Early blight leaf/0060e6dd59.jpg,train,Tomato___Early_blight:21,test
+Tomato___Early_blight,train/Tomato Early blight leaf/01fda4f39d.jpg,train,Tomato___Early_blight:22,train
+Tomato___Early_blight,train/Tomato Early blight leaf/eb25f1c4ac.jpg,train,Tomato___Early_blight:23,train
+Tomato___Early_blight,train/Tomato Early blight leaf/eb0b782039.jpg,train,Tomato___Early_blight:24,train
+Tomato___Early_blight,train/Tomato Early blight leaf/71deb2cdbe.jpg,train,Tomato___Early_blight:25,test
+Tomato___Early_blight,train/Tomato Early blight leaf/d6e6458465.jpg,train,Tomato___Early_blight:26,test
+Tomato___Early_blight,train/Tomato Early blight leaf/c8e512d9ea.jpg,train,Tomato___Early_blight:27,train
+Tomato___Early_blight,train/Tomato Early blight leaf/8f90869f28.jpg,train,Tomato___Early_blight:40,val
+Tomato___Early_blight,train/Tomato Early blight leaf/d3609cd11e.jpg,train,Tomato___Early_blight:28,val
+Tomato___Early_blight,train/Tomato Early blight leaf/86eb2eed89.jpg,train,Tomato___Early_blight:58,test
+Tomato___Early_blight,train/Tomato Early blight leaf/8027d80577.jpg,train,Tomato___Early_blight:29,test
+Tomato___Early_blight,train/Tomato Early blight leaf/ed38f2995e.jpg,train,Tomato___Early_blight:30,train
+Tomato___Early_blight,train/Tomato Early blight leaf/db36e54417.jpg,train,Tomato___Early_blight:31,train
+Tomato___Early_blight,train/Tomato Early blight leaf/5ac1389e24.jpg,train,Tomato___Early_blight:32,test
+Tomato___Early_blight,train/Tomato Early blight leaf/4cce37c20c.jpg,train,Tomato___Early_blight:33,train
+Tomato___Early_blight,train/Tomato Early blight leaf/9937d3250c.jpg,train,Tomato___Early_blight:34,train
+Tomato___Early_blight,train/Tomato Early blight leaf/049e63bc4c.jpg,train,Tomato___Early_blight:37,val
+Tomato___Early_blight,train/Tomato Early blight leaf/93ee56ef40.jpg,train,Tomato___Early_blight:35,train
+Tomato___Early_blight,train/Tomato Early blight leaf/2ece168fbe.jpg,train,Tomato___Early_blight:36,val
+Tomato___Early_blight,train/Tomato Early blight leaf/8155e7c13d.jpg,train,Tomato___Early_blight:37,val
+Tomato___Early_blight,train/Tomato Early blight leaf/1b5bb51ff6.jpg,train,Tomato___Early_blight:38,train
+Tomato___Early_blight,train/Tomato Early blight leaf/bbdd002a5f.jpg,train,Tomato___Early_blight:39,train
+Tomato___Early_blight,train/Tomato Early blight leaf/93489685c7.jpg,train,Tomato___Early_blight:40,val
+Tomato___Early_blight,train/Tomato Early blight leaf/b628fe26e9.jpg,train,Tomato___Early_blight:41,train
+Tomato___Early_blight,train/Tomato Early blight leaf/3e8195afab.jpg,train,Tomato___Early_blight:42,test
+Tomato___Early_blight,train/Tomato Early blight leaf/372d5c557b.jpg,train,Tomato___Early_blight:43,train
+Tomato___Early_blight,train/Tomato Early blight leaf/25a5135f3a.jpg,train,Tomato___Early_blight:44,test
+Tomato___Early_blight,train/Tomato Early blight leaf/06142e9be1.jpg,train,Tomato___Early_blight:45,train
+Tomato___Early_blight,train/Tomato Early blight leaf/53ca5bd454.jpg,train,Tomato___Early_blight:46,train
+Tomato___Early_blight,train/Tomato Early blight leaf/12ef238edc.jpg,train,Tomato___Early_blight:47,train
+Tomato___Early_blight,train/Tomato Early blight leaf/57162c87ca.jpg,train,Tomato___Early_blight:48,train
+Tomato___Early_blight,train/Tomato Early blight leaf/6a02fe7852.jpg,train,Tomato___Early_blight:49,train
+Tomato___Early_blight,train/Tomato Early blight leaf/cb50ad90a0.jpg,train,Tomato___Early_blight:50,test
+Tomato___Early_blight,train/Tomato Early blight leaf/6e5f80a213.jpg,train,Tomato___Early_blight:51,val
+Tomato___Early_blight,train/Tomato Early blight leaf/b059f4e3eb.jpg,train,Tomato___Early_blight:52,train
+Tomato___Early_blight,train/Tomato Early blight leaf/60631e6959.jpg,train,Tomato___Early_blight:55,train
+Tomato___Early_blight,train/Tomato Early blight leaf/34205ee970.jpg,train,Tomato___Early_blight:53,train
+Tomato___Early_blight,train/Tomato Early blight leaf/d101047ea9.jpg,train,Tomato___Early_blight:54,val
+Tomato___Early_blight,train/Tomato Early blight leaf/b16c792ef7.jpg,train,Tomato___Early_blight:55,train
+Tomato___Early_blight,train/Tomato Early blight leaf/42272c0546.jpg,train,Tomato___Early_blight:56,train
+Tomato___Early_blight,train/Tomato Early blight leaf/95731b243b.jpg,train,Tomato___Early_blight:57,train
+Tomato___Early_blight,train/Tomato Early blight leaf/1b30138f7b.jpg,train,Tomato___Early_blight:58,test
+Tomato___Early_blight,train/Tomato Early blight leaf/3da8d8e918.jpg,train,Tomato___Early_blight:59,test
+Tomato___Early_blight,train/Tomato Early blight leaf/e92d940a9f.jpg,train,Tomato___Early_blight:60,train
+Tomato___Early_blight,train/Tomato Early blight leaf/745b43cc76.jpg,train,Tomato___Early_blight:61,val
+Tomato___Early_blight,train/Tomato Early blight leaf/682f204303.jpg,train,Tomato___Early_blight:62,train
+Tomato___Early_blight,train/Tomato Early blight leaf/d6f0264021.jpg,train,Tomato___Early_blight:63,val
+Tomato___Early_blight,train/Tomato Early blight leaf/d22e90035c.jpg,train,Tomato___Early_blight:64,test
+Tomato___Early_blight,train/Tomato Early blight leaf/f8022a67d5.jpg,train,Tomato___Early_blight:65,train
+Tomato___Early_blight,train/Tomato Early blight leaf/9370d646ee.jpg,train,Tomato___Early_blight:66,train
+Tomato___Late_blight,test/Tomato leaf late blight/cddbd47c18.jpg,test,Tomato___Late_blight:0,train
+Tomato___Late_blight,test/Tomato leaf late blight/f0594915b9.jpg,test,Tomato___Late_blight:47,val
+Tomato___Late_blight,test/Tomato leaf late blight/8096cd5990.jpg,test,Tomato___Late_blight:1,train
+Tomato___Late_blight,test/Tomato leaf late blight/bc05bf895b.jpg,test,Tomato___Late_blight:85,train
+Tomato___Late_blight,test/Tomato leaf late blight/ed49ac6301.jpg,test,Tomato___Late_blight:2,val
+Tomato___Late_blight,test/Tomato leaf late blight/2e3626afbd.jpg,test,Tomato___Late_blight:3,val
+Tomato___Late_blight,test/Tomato leaf late blight/5f6e6cab95.jpg,test,Tomato___Late_blight:4,train
+Tomato___Late_blight,test/Tomato leaf late blight/f7accdfc7e.jpg,test,Tomato___Late_blight:5,train
+Tomato___Late_blight,test/Tomato leaf late blight/7777c06654.jpg,test,Tomato___Late_blight:6,train
+Tomato___Late_blight,test/Tomato leaf late blight/d3a60e43f7.jpg,test,Tomato___Late_blight:7,train
+Tomato___Late_blight,train/Tomato leaf late blight/d3ff924c13.jpg,train,Tomato___Late_blight:8,val
+Tomato___Late_blight,train/Tomato leaf late blight/86c805472f.jpg,train,Tomato___Late_blight:9,train
+Tomato___Late_blight,train/Tomato leaf late blight/b112e3afd4.jpg,train,Tomato___Late_blight:10,test
+Tomato___Late_blight,train/Tomato leaf late blight/ff021fba5e.jpg,train,Tomato___Late_blight:11,val
+Tomato___Late_blight,train/Tomato leaf late blight/ea8c64da74.jpg,train,Tomato___Late_blight:12,test
+Tomato___Late_blight,train/Tomato leaf late blight/58c0eebb14.jpg,train,Tomato___Late_blight:13,train
+Tomato___Late_blight,train/Tomato leaf late blight/7ead916414.jpg,train,Tomato___Late_blight:14,val
+Tomato___Late_blight,train/Tomato leaf late blight/b6c4ab1223.jpg,train,Tomato___Late_blight:15,train
+Tomato___Late_blight,train/Tomato leaf late blight/40a0d215d4.jpg,train,Tomato___Late_blight:16,train
+Tomato___Late_blight,train/Tomato leaf late blight/98004fc924.jpg,train,Tomato___Late_blight:69,train
+Tomato___Late_blight,train/Tomato leaf late blight/d6e5b7d5e7.jpg,train,Tomato___Late_blight:17,val
+Tomato___Late_blight,train/Tomato leaf late blight/48ef48c660.jpg,train,Tomato___Late_blight:18,val
+Tomato___Late_blight,train/Tomato leaf late blight/0a3e454c04.jpg,train,Tomato___Late_blight:19,train
+Tomato___Late_blight,train/Tomato leaf late blight/f8fa43dbc2.jpg,train,Tomato___Late_blight:20,train
+Tomato___Late_blight,train/Tomato leaf late blight/e41aa091c1.jpg,train,Tomato___Late_blight:21,train
+Tomato___Late_blight,train/Tomato leaf late blight/fd8a8f4b4d.jpg,train,Tomato___Late_blight:22,test
+Tomato___Late_blight,train/Tomato leaf late blight/94a92a4254.jpg,train,Tomato___Late_blight:23,train
+Tomato___Late_blight,train/Tomato leaf late blight/0946a636ad.jpg,train,Tomato___Late_blight:24,train
+Tomato___Late_blight,train/Tomato leaf late blight/3d3c56c2c5.jpg,train,Tomato___Late_blight:25,train
+Tomato___Late_blight,train/Tomato leaf late blight/92637de913.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/c064ec5cbb.jpg,train,Tomato___Late_blight:26,val
+Tomato___Late_blight,train/Tomato leaf late blight/5f04e9ead9.jpg,train,Tomato___Late_blight:27,train
+Tomato___Late_blight,train/Tomato leaf late blight/6dab3f69ed.jpg,train,Tomato___Late_blight:28,train
+Tomato___Late_blight,train/Tomato leaf late blight/0bd6bc15d8.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/1b64773a1a.jpg,train,Tomato___Late_blight:29,train
+Tomato___Late_blight,train/Tomato leaf late blight/f744c053c1.jpg,train,Tomato___Late_blight:30,test
+Tomato___Late_blight,train/Tomato leaf late blight/94ac4d19fa.jpg,train,Tomato___Late_blight:31,train
+Tomato___Late_blight,train/Tomato leaf late blight/103729d278.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/0659ed899c.jpg,train,Tomato___Late_blight:32,val
+Tomato___Late_blight,train/Tomato leaf late blight/d2d42ca96e.jpg,train,Tomato___Late_blight:33,train
+Tomato___Late_blight,train/Tomato leaf late blight/b5c90f0216.jpg,train,Tomato___Late_blight:34,train
+Tomato___Late_blight,train/Tomato leaf late blight/35b5a00f17.jpg,train,Tomato___Late_blight:35,train
+Tomato___Late_blight,train/Tomato leaf late blight/0e043f25c0.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/aee31fb74f.jpg,train,Tomato___Late_blight:36,train
+Tomato___Late_blight,train/Tomato leaf late blight/38b7b497b5.jpg,train,Tomato___Late_blight:71,val
+Tomato___Late_blight,train/Tomato leaf late blight/af7363303d.jpg,train,Tomato___Late_blight:37,train
+Tomato___Late_blight,train/Tomato leaf late blight/34b337d8c9.jpg,train,Tomato___Late_blight:38,train
+Tomato___Late_blight,train/Tomato leaf late blight/94d060ecf7.jpg,train,Tomato___Late_blight:39,train
+Tomato___Late_blight,train/Tomato leaf late blight/bb8e1376a3.jpg,train,Tomato___Late_blight:40,test
+Tomato___Late_blight,train/Tomato leaf late blight/f00480ed02.jpg,train,Tomato___Late_blight:40,test
+Tomato___Late_blight,train/Tomato leaf late blight/dbd7c465e3.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/c8d343b64d.jpg,train,Tomato___Late_blight:41,val
+Tomato___Late_blight,train/Tomato leaf late blight/461e3bb3ad.jpg,train,Tomato___Late_blight:42,val
+Tomato___Late_blight,train/Tomato leaf late blight/d769fcb5f1.jpg,train,Tomato___Late_blight:43,train
+Tomato___Late_blight,train/Tomato leaf late blight/f6e6118f6a.jpg,train,Tomato___Late_blight:44,train
+Tomato___Late_blight,train/Tomato leaf late blight/4a47954454.jpg,train,Tomato___Late_blight:45,train
+Tomato___Late_blight,train/Tomato leaf late blight/b15cc64a83.jpg,train,Tomato___Late_blight:46,train
+Tomato___Late_blight,train/Tomato leaf late blight/1b4effb94c.jpg,train,Tomato___Late_blight:47,val
+Tomato___Late_blight,train/Tomato leaf late blight/9b5cd16baf.jpg,train,Tomato___Late_blight:48,train
+Tomato___Late_blight,train/Tomato leaf late blight/07ebda3037.jpg,train,Tomato___Late_blight:49,test
+Tomato___Late_blight,train/Tomato leaf late blight/612aa1f343.jpg,train,Tomato___Late_blight:50,train
+Tomato___Late_blight,train/Tomato leaf late blight/7276466493.jpg,train,Tomato___Late_blight:51,train
+Tomato___Late_blight,train/Tomato leaf late blight/e74d6a4464.jpg,train,Tomato___Late_blight:52,train
+Tomato___Late_blight,train/Tomato leaf late blight/4587ec47c3.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/d28694690c.jpg,train,Tomato___Late_blight:53,train
+Tomato___Late_blight,train/Tomato leaf late blight/ac3e6fdfbd.jpg,train,Tomato___Late_blight:54,train
+Tomato___Late_blight,train/Tomato leaf late blight/3ecd68c5a4.jpg,train,Tomato___Late_blight:55,train
+Tomato___Late_blight,train/Tomato leaf late blight/367fad2b4d.jpg,train,Tomato___Late_blight:56,val
+Tomato___Late_blight,train/Tomato leaf late blight/658603d2a4.jpg,train,Tomato___Late_blight:57,test
+Tomato___Late_blight,train/Tomato leaf late blight/4b5da210b3.jpg,train,Tomato___Late_blight:58,val
+Tomato___Late_blight,train/Tomato leaf late blight/08809c7336.jpg,train,Tomato___Late_blight:59,test
+Tomato___Late_blight,train/Tomato leaf late blight/e64a1907a6.jpg,train,Tomato___Late_blight:60,test
+Tomato___Late_blight,train/Tomato leaf late blight/3e8ac16fad.jpg,train,Tomato___Late_blight:61,test
+Tomato___Late_blight,train/Tomato leaf late blight/6e6f099bef.jpg,train,Tomato___Late_blight:62,test
+Tomato___Late_blight,train/Tomato leaf late blight/91d7399262.jpg,train,Tomato___Late_blight:63,train
+Tomato___Late_blight,train/Tomato leaf late blight/0b7f507174.jpg,train,Tomato___Late_blight:64,train
+Tomato___Late_blight,train/Tomato leaf late blight/5c3786e0bf.jpg,train,Tomato___Late_blight:65,train
+Tomato___Late_blight,train/Tomato leaf late blight/35e28fdc04.jpg,train,Tomato___Late_blight:66,val
+Tomato___Late_blight,train/Tomato leaf late blight/58ff928d3d.jpg,train,Tomato___Late_blight:67,test
+Tomato___Late_blight,train/Tomato leaf late blight/e4d426e2ed.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/c4a0ddf6b8.jpg,train,Tomato___Late_blight:68,test
+Tomato___Late_blight,train/Tomato leaf late blight/e7337044bc.jpg,train,Tomato___Late_blight:69,train
+Tomato___Late_blight,train/Tomato leaf late blight/48c7ea0b72.jpg,train,Tomato___Late_blight:70,train
+Tomato___Late_blight,train/Tomato leaf late blight/f5462068d4.jpg,train,Tomato___Late_blight:71,val
+Tomato___Late_blight,train/Tomato leaf late blight/bf031265dc.jpg,train,Tomato___Late_blight:72,train
+Tomato___Late_blight,train/Tomato leaf late blight/9c4b9b8170.jpg,train,Tomato___Late_blight:73,test
+Tomato___Late_blight,train/Tomato leaf late blight/573b10e5d2.jpg,train,Tomato___Late_blight:74,test
+Tomato___Late_blight,train/Tomato leaf late blight/241ce66f68.jpg,train,Tomato___Late_blight:75,train
+Tomato___Late_blight,train/Tomato leaf late blight/424c98b01a.jpg,train,Tomato___Late_blight:76,train
+Tomato___Late_blight,train/Tomato leaf late blight/9912272f5b.jpg,train,Tomato___Late_blight:84,test
+Tomato___Late_blight,train/Tomato leaf late blight/36f96a7060.jpg,train,Tomato___Late_blight:77,val
+Tomato___Late_blight,train/Tomato leaf late blight/6ae3e7e251.jpg,train,Tomato___Late_blight:78,test
+Tomato___Late_blight,train/Tomato leaf late blight/6804ef98e9.jpg,train,Tomato___Late_blight:79,val
+Tomato___Late_blight,train/Tomato leaf late blight/102c150402.jpg,train,Tomato___Late_blight:80,test
+Tomato___Late_blight,train/Tomato leaf late blight/c8f97796b6.jpg,train,Tomato___Late_blight:81,train
+Tomato___Late_blight,train/Tomato leaf late blight/a5d35032c3.jpg,train,Tomato___Late_blight:82,val
+Tomato___Late_blight,train/Tomato leaf late blight/da0fd8d5d8.jpg,train,Tomato___Late_blight:83,train
+Tomato___Late_blight,train/Tomato leaf late blight/df4a0eb316.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/9fff716f02.jpg,train,Tomato___Late_blight:84,test
+Tomato___Late_blight,train/Tomato leaf late blight/2d2178356d.jpg,train,Tomato___Late_blight:85,train
+Tomato___Late_blight,train/Tomato leaf late blight/e3384e82e2.jpg,train,Tomato___Late_blight:86,train
+Tomato___Leaf_Mold,test/Tomato mold leaf/7ee5302c83.jpg,test,Tomato___Leaf_Mold:0,test
+Tomato___Leaf_Mold,test/Tomato mold leaf/8cee454534.jpg,test,Tomato___Leaf_Mold:0,test
+Tomato___Leaf_Mold,test/Tomato mold leaf/91dbe5437e.jpg,test,Tomato___Leaf_Mold:1,val
+Tomato___Leaf_Mold,test/Tomato mold leaf/620259d348.jpg,test,Tomato___Leaf_Mold:2,test
+Tomato___Leaf_Mold,test/Tomato mold leaf/de20270772.jpg,test,Tomato___Leaf_Mold:20,test
+Tomato___Leaf_Mold,test/Tomato mold leaf/f1bf419155.jpg,test,Tomato___Leaf_Mold:38,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/06b87356ab.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/92e3d8f9c4.jpg,train,Tomato___Leaf_Mold:3,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/3eebf6dac3.jpg,train,Tomato___Leaf_Mold:4,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/e0026388fc.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/8c0d0755d3.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/89bd2312cd.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/91438d5fdc.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/59283f3946.jpg,train,Tomato___Leaf_Mold:5,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/db333b9686.jpg,train,Tomato___Leaf_Mold:6,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/7a11bc146e.jpg,train,Tomato___Leaf_Mold:7,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/4a96a99471.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/bb39cecb43.jpg,train,Tomato___Leaf_Mold:8,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/5dc2a7c91c.jpg,train,Tomato___Leaf_Mold:9,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/54051342a1.jpg,train,Tomato___Leaf_Mold:10,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/9b92e18120.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/51af4ff865.jpg,train,Tomato___Leaf_Mold:11,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/16e0d301bf.jpg,train,Tomato___Leaf_Mold:12,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/fc19712adb.jpg,train,Tomato___Leaf_Mold:13,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/2fb72522e0.jpg,train,Tomato___Leaf_Mold:38,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/df81c78e4a.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/1ecd1a32f8.jpg,train,Tomato___Leaf_Mold:38,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/df1ee68687.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/7e987e897c.jpg,train,Tomato___Leaf_Mold:14,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/ac5df4770a.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/c566e7e6a3.jpg,train,Tomato___Leaf_Mold:15,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/3c537a3319.jpg,train,Tomato___Leaf_Mold:16,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/55807d5b9b.jpg,train,Tomato___Leaf_Mold:17,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/3aef3f81b8.jpg,train,Tomato___Leaf_Mold:18,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/f1d568dc7e.jpg,train,Tomato___Leaf_Mold:18,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/d635f6a0b6.jpg,train,Tomato___Leaf_Mold:19,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/d4a5514a95.jpg,train,Tomato___Leaf_Mold:20,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/5c7238de3d.jpg,train,Tomato___Leaf_Mold:28,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/edb68e4c6f.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/e560b2806d.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/c63493d0b6.jpg,train,Tomato___Leaf_Mold:21,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/5ce8da69e2.jpg,train,Tomato___Leaf_Mold:22,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/186e43c786.jpg,train,Tomato___Leaf_Mold:23,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/6e92dc0f05.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/d69e1fd881.jpg,train,Tomato___Leaf_Mold:24,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/a414ecbdab.jpg,train,Tomato___Leaf_Mold:25,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/0a97ef529e.jpg,train,Tomato___Leaf_Mold:26,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/06ac43abd3.jpg,train,Tomato___Leaf_Mold:27,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/94e82c8c95.jpg,train,Tomato___Leaf_Mold:28,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/97de6a7ff9.jpg,train,Tomato___Leaf_Mold:29,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/d273978594.jpg,train,Tomato___Leaf_Mold:30,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/053a3726fd.jpg,train,Tomato___Leaf_Mold:31,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/1ea83a6aba.jpg,train,Tomato___Leaf_Mold:32,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/8a1473bbbd.jpg,train,Tomato___Leaf_Mold:33,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/081b127e94.jpg,train,Tomato___Leaf_Mold:34,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/5a66a797b0.jpg,train,Tomato___Leaf_Mold:35,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/eef25a40f4.jpg,train,Tomato___Leaf_Mold:36,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/5f66d8c51a.jpg,train,Tomato___Leaf_Mold:37,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/deb1becf83.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/43dc941281.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/296fd7f854.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/bda064b059.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/bd54239840.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/51129c63e1.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/baa8bb383b.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/af1fbfcbdc.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/379598c660.jpg,train,Tomato___Leaf_Mold:38,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/79d98b98c3.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/699403ac80.jpg,train,Tomato___Leaf_Mold:39,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/ad143cba5a.jpg,train,Tomato___Leaf_Mold:52,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/a431ad1570.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/915aa3844e.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/50a0c3fbb3.jpg,train,Tomato___Leaf_Mold:40,test
+Tomato___Leaf_Mold,train/Tomato mold leaf/785a5903ac.jpg,train,Tomato___Leaf_Mold:41,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/cb738c9a47.jpg,train,Tomato___Leaf_Mold:41,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/f58ead3c61.jpg,train,Tomato___Leaf_Mold:42,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/9a3acb90b7.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/40ac3df5ac.jpg,train,Tomato___Leaf_Mold:43,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/6124a75d04.jpg,train,Tomato___Leaf_Mold:44,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/d00984e1ab.jpg,train,Tomato___Leaf_Mold:45,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/c73291e5a1.jpg,train,Tomato___Leaf_Mold:46,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/f4638d0383.jpg,train,Tomato___Leaf_Mold:47,val
+Tomato___Leaf_Mold,train/Tomato mold leaf/036eca723e.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/0fa19e93a3.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/d665b825ee.jpg,train,Tomato___Leaf_Mold:48,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/c126313d31.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/4a799ff5ec.jpg,train,Tomato___Leaf_Mold:49,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/404f1f7602.jpg,train,Tomato___Leaf_Mold:50,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/d8215f30d9.jpg,train,Tomato___Leaf_Mold:51,train
+Tomato___Leaf_Mold,train/Tomato mold leaf/a15885cd6e.jpg,train,Tomato___Leaf_Mold:52,test
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/c0162f3af8.jpg,test,Tomato___Septoria_leaf_spot:0,val
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/9b2e897c15.jpg,test,Tomato___Septoria_leaf_spot:1,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/f895ada210.jpg,test,Tomato___Septoria_leaf_spot:2,test
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/e98245bbb0.jpg,test,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/9d6ed52067.jpg,test,Tomato___Septoria_leaf_spot:3,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/5b3246319b.jpg,test,Tomato___Septoria_leaf_spot:4,test
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/64f8069093.jpg,test,Tomato___Septoria_leaf_spot:5,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/ea977e064f.jpg,test,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/c7a35ed218.jpg,test,Tomato___Septoria_leaf_spot:6,train
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/43c578d73f.jpg,test,Tomato___Septoria_leaf_spot:7,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b60ab52cb9.jpg,train,Tomato___Septoria_leaf_spot:8,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8f833f1635.jpg,train,Tomato___Septoria_leaf_spot:9,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/ab25882180.jpg,train,Tomato___Septoria_leaf_spot:10,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f93fe0f11a.jpg,train,Tomato___Septoria_leaf_spot:11,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/44779f8b43.jpg,train,Tomato___Septoria_leaf_spot:12,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/432c9dcbcc.jpg,train,Tomato___Septoria_leaf_spot:13,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f1064c9919.jpg,train,Tomato___Septoria_leaf_spot:14,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/4744b443b0.jpg,train,Tomato___Septoria_leaf_spot:15,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/e6f001ba2d.jpg,train,Tomato___Septoria_leaf_spot:16,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/a9810e86e9.jpg,train,Tomato___Septoria_leaf_spot:17,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/215ef6673a.jpg,train,Tomato___Septoria_leaf_spot:18,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/450db21f27.jpg,train,Tomato___Septoria_leaf_spot:19,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8053c45a5f.jpg,train,Tomato___Septoria_leaf_spot:20,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/3b450ff61a.jpg,train,Tomato___Septoria_leaf_spot:21,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/858ac4d839.jpg,train,Tomato___Septoria_leaf_spot:22,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8ab0f7869f.jpg,train,Tomato___Septoria_leaf_spot:23,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/9272fb7aa4.jpg,train,Tomato___Septoria_leaf_spot:24,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/c7e8120612.jpg,train,Tomato___Septoria_leaf_spot:25,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/21666906e3.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/48084a35a6.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/0c74b818f7.jpg,train,Tomato___Septoria_leaf_spot:26,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/854f919497.jpg,train,Tomato___Septoria_leaf_spot:27,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/4adb3110b2.jpg,train,Tomato___Septoria_leaf_spot:28,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/c397a96fcb.jpg,train,Tomato___Septoria_leaf_spot:29,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/bd0baffbeb.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/189f5bfd8e.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/34166b7730.jpg,train,Tomato___Septoria_leaf_spot:65,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/19e6bc18d0.jpg,train,Tomato___Septoria_leaf_spot:30,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/6c684cf8ff.jpg,train,Tomato___Septoria_leaf_spot:31,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/32b6d0e48c.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b3e023548d.jpg,train,Tomato___Septoria_leaf_spot:32,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/7f24917fbb.jpg,train,Tomato___Septoria_leaf_spot:33,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f11cd14c1d.jpg,train,Tomato___Septoria_leaf_spot:34,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/28bdcecd7d.jpg,train,Tomato___Septoria_leaf_spot:35,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/26cb7d883b.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2cc836ba4a.jpg,train,Tomato___Septoria_leaf_spot:36,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/a1a0e35fd8.jpg,train,Tomato___Septoria_leaf_spot:37,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/58446261e1.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/86843de91d.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/64d8660257.jpg,train,Tomato___Septoria_leaf_spot:38,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/bdf0258595.jpg,train,Tomato___Septoria_leaf_spot:39,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/e4851bbf3c.jpg,train,Tomato___Septoria_leaf_spot:40,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/7fe84d9745.jpg,train,Tomato___Septoria_leaf_spot:41,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b3e71be296.jpg,train,Tomato___Septoria_leaf_spot:42,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/71e60eec84.jpg,train,Tomato___Septoria_leaf_spot:43,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/e56203f336.jpg,train,Tomato___Septoria_leaf_spot:44,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/d0b4a7067c.jpg,train,Tomato___Septoria_leaf_spot:106,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/bd01b1aba7.jpg,train,Tomato___Septoria_leaf_spot:45,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/54bd3f0188.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b15f546f80.jpg,train,Tomato___Septoria_leaf_spot:46,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f4b12a4698.jpg,train,Tomato___Septoria_leaf_spot:47,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/93603e04a4.jpg,train,Tomato___Septoria_leaf_spot:48,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/5d66ddca03.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/6c11632e57.jpg,train,Tomato___Septoria_leaf_spot:49,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/13586f58f5.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/4fb0b7aff3.jpg,train,Tomato___Septoria_leaf_spot:50,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/4c336db62f.jpg,train,Tomato___Septoria_leaf_spot:51,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/c9db518ca4.jpg,train,Tomato___Septoria_leaf_spot:52,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/ca07d9584f.jpg,train,Tomato___Septoria_leaf_spot:53,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b8d00c82c6.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/1b3bfc6234.jpg,train,Tomato___Septoria_leaf_spot:54,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2de556fd12.jpg,train,Tomato___Septoria_leaf_spot:55,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/c9f1f4662b.jpg,train,Tomato___Septoria_leaf_spot:56,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/6913b2f769.jpg,train,Tomato___Septoria_leaf_spot:57,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/c9f93041f9.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2beff59ce1.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/675ff2cf7d.jpg,train,Tomato___Septoria_leaf_spot:59,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2e9474ebe7.jpg,train,Tomato___Septoria_leaf_spot:60,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/1f7f1658c6.jpg,train,Tomato___Septoria_leaf_spot:61,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/fd20f3be2f.jpg,train,Tomato___Septoria_leaf_spot:62,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/329538cb4c.jpg,train,Tomato___Septoria_leaf_spot:63,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/b9bb07a87c.jpg,train,Tomato___Septoria_leaf_spot:64,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/9f814756b1.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/89d85c1dac.jpg,train,Tomato___Septoria_leaf_spot:65,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f1cc5a6224.jpg,train,Tomato___Septoria_leaf_spot:66,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/3749c72eb8.jpg,train,Tomato___Septoria_leaf_spot:67,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/9e40c1f7eb.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/10b53ec025.jpg,train,Tomato___Septoria_leaf_spot:68,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/7ddfdded35.jpg,train,Tomato___Septoria_leaf_spot:94,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/db41400d06.jpg,train,Tomato___Septoria_leaf_spot:69,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/3afed5680e.jpg,train,Tomato___Septoria_leaf_spot:70,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/4ba6a33626.jpg,train,Tomato___Septoria_leaf_spot:71,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/855a3d62c5.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/6074cec1a3.jpg,train,Tomato___Septoria_leaf_spot:72,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/bd2bdf90bf.jpg,train,Tomato___Septoria_leaf_spot:73,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/946ae43631.jpg,train,Tomato___Septoria_leaf_spot:74,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/811b67e19b.jpg,train,Tomato___Septoria_leaf_spot:75,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/956031e0ee.jpg,train,Tomato___Septoria_leaf_spot:94,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/5971fe5627.jpg,train,Tomato___Septoria_leaf_spot:76,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/7d9d5e4da9.jpg,train,Tomato___Septoria_leaf_spot:77,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/987d0a9c15.jpg,train,Tomato___Septoria_leaf_spot:78,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/27b79b990c.jpg,train,Tomato___Septoria_leaf_spot:79,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/455a3030c1.jpg,train,Tomato___Septoria_leaf_spot:80,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f87e64ee5a.jpg,train,Tomato___Septoria_leaf_spot:81,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/7751b44162.jpg,train,Tomato___Septoria_leaf_spot:82,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/6985f62e77.jpg,train,Tomato___Septoria_leaf_spot:83,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/aa64b7303e.jpg,train,Tomato___Septoria_leaf_spot:84,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/28b9abcb02.jpg,train,Tomato___Septoria_leaf_spot:85,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8f767e0301.jpg,train,Tomato___Septoria_leaf_spot:86,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/47ede2167b.jpg,train,Tomato___Septoria_leaf_spot:87,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8df78ae699.jpg,train,Tomato___Septoria_leaf_spot:88,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/a49e35a76d.jpg,train,Tomato___Septoria_leaf_spot:89,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/aeb1701085.jpg,train,Tomato___Septoria_leaf_spot:90,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/545773c4c1.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f6041d20c4.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/f0fc240516.jpg,train,Tomato___Septoria_leaf_spot:92,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/adbf003dbf.jpg,train,Tomato___Septoria_leaf_spot:91,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8532d6064b.jpg,train,Tomato___Septoria_leaf_spot:93,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/3a48154837.jpg,train,Tomato___Septoria_leaf_spot:94,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/ba7dab9b90.jpg,train,Tomato___Septoria_leaf_spot:95,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/57daf5a8ab.jpg,train,Tomato___Septoria_leaf_spot:95,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/20a331cea6.jpg,train,Tomato___Septoria_leaf_spot:96,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/0be083bf40.jpg,train,Tomato___Septoria_leaf_spot:97,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/0cf82d7995.jpg,train,Tomato___Septoria_leaf_spot:98,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/38f9ba4956.jpg,train,Tomato___Septoria_leaf_spot:99,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/632cf2cf92.jpg,train,Tomato___Septoria_leaf_spot:99,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/8427380c44.jpg,train,Tomato___Septoria_leaf_spot:100,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2428f36e43.jpg,train,Tomato___Septoria_leaf_spot:101,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/5195db3c1b.jpg,train,Tomato___Septoria_leaf_spot:102,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/20a8bfa7a9.jpg,train,Tomato___Septoria_leaf_spot:103,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/9ca14479a1.jpg,train,Tomato___Septoria_leaf_spot:104,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2ce14fd4c3.jpg,train,Tomato___Septoria_leaf_spot:105,test
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/2dfe632312.png,train,Tomato___Septoria_leaf_spot:106,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/1efbda1152.jpg,train,Tomato___Septoria_leaf_spot:58,val
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/51acc99298.jpg,train,Tomato___Septoria_leaf_spot:107,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/d430b2b41d.jpg,train,Tomato___Septoria_leaf_spot:108,train
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/33e87368e8.jpg,train,Tomato___Septoria_leaf_spot:109,test
+Tomato___Spider_mites Two-spotted_spider_mite,train/Tomato two spotted spider mites leaf/9e29daf9a6.jpg,train,Tomato___Spider_mites Two-spotted_spider_mite:0,train
+Tomato___Spider_mites Two-spotted_spider_mite,train/Tomato two spotted spider mites leaf/d9f682ef55.jpg,train,Tomato___Spider_mites Two-spotted_spider_mite:0,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/3af4280ab0.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:0,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/fac10a3510.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:1,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/bcccfa5bab.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:2,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/f969eb7a90.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/02a7910618.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:3,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/6366c30659.jpg,test,Tomato___Tomato_Yellow_Leaf_Curl_Virus:4,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/3f831ea260.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:5,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/36069e2f77.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/69045cf818.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:6,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/9992e4ce5d.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:7,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/e2a572590a.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:8,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/902424c3ad.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:9,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/e927dd289e.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:51,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/832edc6919.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:10,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/3686fd4396.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:11,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/14610c047e.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:12,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/43480e79a9.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:13,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/a76d73a518.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:14,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/1f4d6db578.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:51,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/cc5ef50686.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:15,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/f9d9f69ab4.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:16,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/543b817fff.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:17,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/0d328a2392.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:18,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/3ce2cd8696.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:19,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/c403478e00.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:20,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/04bbe3c0a2.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:21,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/7101305cdd.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:22,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/91eebc2442.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:23,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/c39bdbbf3c.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:24,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/99992d3ee2.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:25,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/d0c8ba1a76.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:26,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/7638b369a7.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/c3f803966c.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:27,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/f2f45d0c55.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:28,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/b35248f884.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:29,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/684b89f40d.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/2fe64e1a32.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/85f5d36159.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/47a6093056.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:30,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/ca657b9b6e.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:31,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/afa7164197.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:44,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/55fda10d44.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/5006f3e3f2.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:32,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/c4cd49d1b2.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/4145a21423.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:33,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/fd7b52412b.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/4d7f7c91f4.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:34,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/dca1dadf83.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:35,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/e9be03f143.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:36,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/71ac34d54d.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:37,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/0cc878e51c.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:38,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/fabd8a75f0.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:39,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/346bf96abd.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:40,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/401d22f451.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:41,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/b8e094b9c0.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:42,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/7a3d4c4b18.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:43,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/7bd24425d3.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:44,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/ad0d653aea.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:45,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/53683d8888.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:46,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/70e3df9f27.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:50,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/010dc46823.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:47,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/b6e7f84afc.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:48,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/435f51a3bb.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:49,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/084b23aa9c.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:50,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/497004f537.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/94850a65ad.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/ff74a0c95a.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:51,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/abb17011ac.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:52,val
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/cc6ec3c831.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:53,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/c8b50ec7ca.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:54,train
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/e2b2da149d.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:55,test
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/75bfeaf8c1.jpg,train,Tomato___Tomato_Yellow_Leaf_Curl_Virus:56,train
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/c4df309d62.jpg,test,Tomato___Tomato_mosaic_virus:0,val
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/23dd406b6c.jpg,test,Tomato___Tomato_mosaic_virus:1,test
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/ad03405815.jpg,test,Tomato___Tomato_mosaic_virus:2,train
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/9fe49e71c7.jpg,test,Tomato___Tomato_mosaic_virus:3,test
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/4372785e03.jpg,test,Tomato___Tomato_mosaic_virus:4,val
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/e5c347d0a4.jpg,test,Tomato___Tomato_mosaic_virus:5,train
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/f2cf4c4a3c.jpg,test,Tomato___Tomato_mosaic_virus:6,train
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/5d71326dac.jpg,test,Tomato___Tomato_mosaic_virus:7,test
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/b9f02b108b.jpg,test,Tomato___Tomato_mosaic_virus:8,train
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/9f62b551d3.jpg,test,Tomato___Tomato_mosaic_virus:9,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/2f194c6419.jpg,train,Tomato___Tomato_mosaic_virus:25,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/b083505e9e.jpg,train,Tomato___Tomato_mosaic_virus:10,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/bffc1707b1.jpg,train,Tomato___Tomato_mosaic_virus:11,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/fb65a12736.jpg,train,Tomato___Tomato_mosaic_virus:12,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/66cef9a403.jpg,train,Tomato___Tomato_mosaic_virus:13,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/91cd495393.jpg,train,Tomato___Tomato_mosaic_virus:14,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/fe96782aff.jpg,train,Tomato___Tomato_mosaic_virus:15,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/3ce743c415.jpg,train,Tomato___Tomato_mosaic_virus:16,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/6d8d984992.jpg,train,Tomato___Tomato_mosaic_virus:17,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/9a10c170de.jpg,train,Tomato___Tomato_mosaic_virus:18,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/9f05748eb1.jpg,train,Tomato___Tomato_mosaic_virus:19,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/713b5acd3b.jpg,train,Tomato___Tomato_mosaic_virus:20,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/3e1dd4f3b3.jpg,train,Tomato___Tomato_mosaic_virus:21,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/3ba0de160d.jpg,train,Tomato___Tomato_mosaic_virus:22,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/f5f9fe776b.jpg,train,Tomato___Tomato_mosaic_virus:23,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/f6efaa218c.jpg,train,Tomato___Tomato_mosaic_virus:24,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/5e85c804b9.jpg,train,Tomato___Tomato_mosaic_virus:25,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/08679bef2b.jpg,train,Tomato___Tomato_mosaic_virus:25,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/2d556c170c.jpg,train,Tomato___Tomato_mosaic_virus:25,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/0d62bf1e81.jpg,train,Tomato___Tomato_mosaic_virus:26,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/77e99dbe1e.jpg,train,Tomato___Tomato_mosaic_virus:27,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/20cc8049d6.jpg,train,Tomato___Tomato_mosaic_virus:28,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/80e8f8b296.jpg,train,Tomato___Tomato_mosaic_virus:29,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/940d620a59.jpg,train,Tomato___Tomato_mosaic_virus:30,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/e5c39e113a.jpg,train,Tomato___Tomato_mosaic_virus:31,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/43f8b682ac.jpg,train,Tomato___Tomato_mosaic_virus:32,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/6e06d61c40.jpg,train,Tomato___Tomato_mosaic_virus:33,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/6fc53e2117.jpg,train,Tomato___Tomato_mosaic_virus:34,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/86137f13e7.jpg,train,Tomato___Tomato_mosaic_virus:43,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/66add94c06.jpg,train,Tomato___Tomato_mosaic_virus:35,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/bc5688ab0c.jpg,train,Tomato___Tomato_mosaic_virus:36,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/4645223dd8.jpg,train,Tomato___Tomato_mosaic_virus:37,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/274bcc8005.jpg,train,Tomato___Tomato_mosaic_virus:38,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/5345549114.jpg,train,Tomato___Tomato_mosaic_virus:38,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/51a6b2148c.jpg,train,Tomato___Tomato_mosaic_virus:38,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/46c7d9f39c.jpg,train,Tomato___Tomato_mosaic_virus:39,val
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/13e076698a.jpg,train,Tomato___Tomato_mosaic_virus:40,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/2785313771.jpg,train,Tomato___Tomato_mosaic_virus:41,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/62eac078d5.jpg,train,Tomato___Tomato_mosaic_virus:42,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/238376533b.jpg,train,Tomato___Tomato_mosaic_virus:43,test
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/266baafb4a.jpg,train,Tomato___Tomato_mosaic_virus:44,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/484e458292.jpg,train,Tomato___Tomato_mosaic_virus:45,train
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/c55fc25ebb.jpg,train,Tomato___Tomato_mosaic_virus:46,test
+Tomato___healthy,test/Tomato leaf/180225bd8b.jpg,test,Tomato___healthy:0,test
+Tomato___healthy,test/Tomato leaf/dd72a3ce03.jpg,test,Tomato___healthy:1,val
+Tomato___healthy,test/Tomato leaf/e02dccae22.jpg,test,Tomato___healthy:2,train
+Tomato___healthy,test/Tomato leaf/15395f4fc5.jpg,test,Tomato___healthy:3,train
+Tomato___healthy,test/Tomato leaf/004f5906ed.jpg,test,Tomato___healthy:4,val
+Tomato___healthy,test/Tomato leaf/ac477f907f.jpg,test,Tomato___healthy:5,train
+Tomato___healthy,test/Tomato leaf/19e46b41af.jpg,test,Tomato___healthy:43,val
+Tomato___healthy,test/Tomato leaf/18532d2336.jpg,test,Tomato___healthy:28,test
+Tomato___healthy,train/Tomato leaf/77cb7e754f.jpg,train,Tomato___healthy:6,train
+Tomato___healthy,train/Tomato leaf/6cfd67e842.jpg,train,Tomato___healthy:7,val
+Tomato___healthy,train/Tomato leaf/38d42db744.jpg,train,Tomato___healthy:8,train
+Tomato___healthy,train/Tomato leaf/f143cf9eb6.jpg,train,Tomato___healthy:9,train
+Tomato___healthy,train/Tomato leaf/d2ba8e5e3f.jpg,train,Tomato___healthy:10,test
+Tomato___healthy,train/Tomato leaf/e19f0a2b96.jpg,train,Tomato___healthy:11,train
+Tomato___healthy,train/Tomato leaf/ab7d2aa22c.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/4c7d3352a6.jpg,train,Tomato___healthy:12,train
+Tomato___healthy,train/Tomato leaf/9af552eee7.jpg,train,Tomato___healthy:12,train
+Tomato___healthy,train/Tomato leaf/15d414d97c.jpg,train,Tomato___healthy:13,train
+Tomato___healthy,train/Tomato leaf/4f4375a587.jpg,train,Tomato___healthy:14,train
+Tomato___healthy,train/Tomato leaf/923e354fa1.jpg,train,Tomato___healthy:15,test
+Tomato___healthy,train/Tomato leaf/fa5100bf7e.jpg,train,Tomato___healthy:16,train
+Tomato___healthy,train/Tomato leaf/ac4724d273.jpg,train,Tomato___healthy:17,test
+Tomato___healthy,train/Tomato leaf/b0e998a4c1.jpg,train,Tomato___healthy:18,train
+Tomato___healthy,train/Tomato leaf/a8b52a9d9c.jpg,train,Tomato___healthy:19,test
+Tomato___healthy,train/Tomato leaf/559e9601d8.jpg,train,Tomato___healthy:20,val
+Tomato___healthy,train/Tomato leaf/31a977cc2f.jpg,train,Tomato___healthy:21,train
+Tomato___healthy,train/Tomato leaf/8c204774ba.jpg,train,Tomato___healthy:22,train
+Tomato___healthy,train/Tomato leaf/5206b47be1.jpg,train,Tomato___healthy:34,train
+Tomato___healthy,train/Tomato leaf/2a64ff2b6f.jpg,train,Tomato___healthy:23,test
+Tomato___healthy,train/Tomato leaf/1579e0763b.jpg,train,Tomato___healthy:24,train
+Tomato___healthy,train/Tomato leaf/d0c4d9164d.jpg,train,Tomato___healthy:25,val
+Tomato___healthy,train/Tomato leaf/28131beab5.jpg,train,Tomato___healthy:43,val
+Tomato___healthy,train/Tomato leaf/3bc74a4908.jpg,train,Tomato___healthy:26,train
+Tomato___healthy,train/Tomato leaf/d93cb82dc4.jpg,train,Tomato___healthy:43,val
+Tomato___healthy,train/Tomato leaf/c59c685368.jpg,train,Tomato___healthy:27,val
+Tomato___healthy,train/Tomato leaf/d42e7a2504.jpg,train,Tomato___healthy:28,test
+Tomato___healthy,train/Tomato leaf/65367cc2ad.jpg,train,Tomato___healthy:28,test
+Tomato___healthy,train/Tomato leaf/15488fd294.jpg,train,Tomato___healthy:28,test
+Tomato___healthy,train/Tomato leaf/5fdc5d2a96.jpg,train,Tomato___healthy:29,train
+Tomato___healthy,train/Tomato leaf/7e7e59b0f6.jpg,train,Tomato___healthy:30,train
+Tomato___healthy,train/Tomato leaf/7268f48155.jpg,train,Tomato___healthy:31,test
+Tomato___healthy,train/Tomato leaf/b78ce3690b.jpg,train,Tomato___healthy:32,train
+Tomato___healthy,train/Tomato leaf/5c2a3dec84.jpg,train,Tomato___healthy:33,train
+Tomato___healthy,train/Tomato leaf/83ea0c4f6e.jpg,train,Tomato___healthy:34,train
+Tomato___healthy,train/Tomato leaf/311ec938f6.jpg,train,Tomato___healthy:35,val
+Tomato___healthy,train/Tomato leaf/b34ded7390.jpg,train,Tomato___healthy:36,train
+Tomato___healthy,train/Tomato leaf/ca68fc44c6.jpg,train,Tomato___healthy:37,train
+Tomato___healthy,train/Tomato leaf/e77ef931af.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/1149346a06.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/00b08b0929.jpg,train,Tomato___healthy:38,train
+Tomato___healthy,train/Tomato leaf/00384c4f11.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/bd0a42138f.jpg,train,Tomato___healthy:39,test
+Tomato___healthy,train/Tomato leaf/3950765cc3.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/c5b08a6a32.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/16b816e6c4.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/866f18fb9e.jpg,train,Tomato___healthy:40,train
+Tomato___healthy,train/Tomato leaf/4b5a1b80c4.jpg,train,Tomato___healthy:43,val
+Tomato___healthy,train/Tomato leaf/79ec6aee46.jpg,train,Tomato___healthy:41,test
+Tomato___healthy,train/Tomato leaf/f80e779888.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/555629cf4e.jpg,train,Tomato___healthy:42,train
+Tomato___healthy,train/Tomato leaf/646072a7bf.jpg,train,Tomato___healthy:43,val
+Tomato___healthy,train/Tomato leaf/f776547c47.jpg,train,Tomato___healthy:44,val

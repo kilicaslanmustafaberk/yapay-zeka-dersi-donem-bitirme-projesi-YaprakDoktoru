@@ -6,6 +6,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATASET_DIR = PROJECT_ROOT / "data" / "PlantVillage-Dataset"
 COLOR_DIR = DATASET_DIR / "raw" / "color"
+SEGMENTED_DIR = DATASET_DIR / "raw" / "segmented"  # same leaves, background removed (black)
 LEAF_MAP_PATH = DATASET_DIR / "leaf_grouping" / "leaf-map.json"
 RESULTS_DIR = PROJECT_ROOT / "results"
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
@@ -53,3 +54,32 @@ def leaf_id(class_name: str, file_name: str, leaf_map: dict) -> str | None:
         if class_name in s:
             return s
     return None
+
+
+def _photo_key(file_name: str) -> str:
+    """The part of a PlantVillage file name after '___' (if any), without
+    '_final_masked' and the extension: 'abc___RS_Late.B 4946.JPG' -> 'RS_Late.B 4946'."""
+    name = Path(file_name).stem.replace("_final_masked", "")
+    return name.split("___")[-1]
+
+
+def segmented_paths(class_name: str) -> dict[str, Path]:
+    """Colour file name -> its segmented (background removed) file, for one class.
+
+    The segmented file is the colour file's name without extension + '_final_masked.jpg'.
+    Only Corn common rust colour files lack the 'abc___' start; they are matched by the
+    part after '___', which is unique in that class. (Matching every class only by that
+    part would be wrong: in 3 classes up to 8 different photos share it.)
+    Colour photos without a segmented version are left out."""
+    files = list((SEGMENTED_DIR / class_name).iterdir())
+    by_stem = {p.stem.replace("_final_masked", ""): p for p in files}
+    by_key = {}
+    for p in files:
+        by_key.setdefault(_photo_key(p.name), []).append(p)
+    out = {}
+    for p in list_images(class_name):
+        if p.stem in by_stem:
+            out[p.name] = by_stem[p.stem]
+        elif "___" not in p.stem and len(by_key.get(p.stem, [])) == 1:
+            out[p.name] = by_key[p.stem][0]
+    return out

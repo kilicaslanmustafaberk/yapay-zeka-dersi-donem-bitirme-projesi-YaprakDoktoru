@@ -1,0 +1,22 @@
+class,stage,photos,groups,train,val,test,closest_test_train
+Apple___Apple_scab,B,91,89,55,18,18,0.8472
+Apple___Cedar_apple_rust,B,88,80,52,18,18,0.849
+Apple___healthy,B,88,43,52,18,18,0.8459
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,B,63,60,37,13,13,0.8303
+Corn_(maize)___Common_rust_,B,116,103,69,24,23,0.8416
+Corn_(maize)___Northern_Leaf_Blight,B,180,148,108,36,36,0.8479
+Grape___Black_rot,B,63,47,37,13,13,0.841
+Grape___healthy,B,67,38,39,14,14,0.8471
+"Pepper,_bell___Bacterial_spot",A,65,53,39,13,13,0.8475
+"Pepper,_bell___healthy",A,61,28,36,13,12,0.8225
+Potato___Early_blight,A,99,79,59,20,20,0.8393
+Potato___Late_blight,A,92,57,54,19,19,0.8466
+Tomato___Bacterial_spot,A,105,73,63,21,21,0.8287
+Tomato___Early_blight,A,78,67,46,16,16,0.8279
+Tomato___Late_blight,A,101,87,60,21,20,0.8447
+Tomato___Leaf_Mold,A,90,53,54,18,18,0.8354
+Tomato___Septoria_leaf_spot,A,137,110,81,28,28,0.8398
+Tomato___Spider_mites Two-spotted_spider_mite,A,2,1,2,0,0,
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,A,72,57,42,15,15,0.8474
+Tomato___Tomato_mosaic_virus,A,53,47,31,11,11,0.8144
+Tomato___healthy,A,62,45,36,13,13,0.8499

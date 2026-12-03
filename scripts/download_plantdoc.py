@@ -19,10 +19,16 @@ them. Instead:
 Downloaded files are untrusted: they are only read as bytes and written as
 photos; nothing in them is run.
 
+Step 4B.2 adds the folders of 7 plants we do not classify (blueberry, cherry,
+peach, raspberry, soybean, squash, strawberry). Their field photos are used only
+as BACKGROUNDS: PlantVillage leaves are pasted onto them during training.
+
 Outputs:
-    data/plantdoc/images/<train|test>/<PlantDoc folder>/<id>.<ext>   (not committed)
+    data/plantdoc/images/<train|test>/<PlantDoc folder>/<id>.<ext>        (not committed)
+    data/plantdoc/backgrounds/<train|test>/<PlantDoc folder>/<id>.<ext>   (not committed)
     results/tables/plantdoc_index.csv   one row per photo: PlantDoc set, folder,
                                         original name, saved name, size, our class
+    results/tables/plantdoc_backgrounds_index.csv   the same for the background photos
 """
 
 import csv
@@ -38,8 +44,12 @@ COMMIT = "5467f6012d78d1c446145d5f582da6096f852ae8"  # master on 3 Dec 2026 (las
 ROOT = PROJECT_ROOT / "data" / "plantdoc"
 REPO = ROOT / "PlantDoc-Dataset"
 IMAGES = ROOT / "images"
+BACKGROUNDS = ROOT / "backgrounds"
 MAPPING = PROJECT_ROOT / "src" / "plantdoc_classes.csv"
 INDEX = RESULTS_DIR / "tables" / "plantdoc_index.csv"
+BACKGROUND_INDEX = RESULTS_DIR / "tables" / "plantdoc_backgrounds_index.csv"
+BACKGROUND_FOLDERS = ("Blueberry leaf", "Cherry leaf", "Peach leaf", "Raspberry leaf", "Soyabean leaf",
+                      "Squash Powdery mildew leaf", "Strawberry leaf")
 
 
 def git(*args: str, stdin: str | None = None) -> str:
@@ -60,9 +70,10 @@ def main() -> None:
     for line in filter(None, tree):
         meta, path = line.split("\t", 1)
         parts = path.split("/")
-        if len(parts) == 3 and parts[0] in ("train", "test") and parts[1] in our_class:
+        if len(parts) == 3 and parts[0] in ("train", "test") and (
+                parts[1] in our_class or parts[1] in BACKGROUND_FOLDERS):
             files.append((meta.split()[2], parts[0], parts[1], parts[2]))
-    print(f"{len(files)} photos in {len(our_class)} matching folders")
+    print(f"{len(files)} photos: {len(our_class)} matching folders + {len(BACKGROUND_FOLDERS)} background folders")
 
     # 2. Download the missing photos in one request
     have = git("cat-file", "--batch-check=%(objectname) %(objecttype)",
@@ -75,27 +86,28 @@ def main() -> None:
             stdin="\n".join(missing) + "\n")
 
     # 3. Write with safe names
-    rows = []
+    rows = {INDEX: [], BACKGROUND_INDEX: []}
     for oid, split, folder, name in sorted(files, key=lambda x: (x[1], x[2], x[3])):
         ext = Path(name.split("?")[0]).suffix.lower()
         ext = ext if ext in (".jpg", ".jpeg", ".png") else ".jpg"
-        saved = IMAGES / split / folder / f"{oid[:10]}{ext}"
+        base, index = (IMAGES, INDEX) if folder in our_class else (BACKGROUNDS, BACKGROUND_INDEX)
+        saved = base / split / folder / f"{oid[:10]}{ext}"
         if not saved.exists():
             data = subprocess.run(["git", "-C", str(REPO), "cat-file", "blob", oid],
                                   capture_output=True, check=True).stdout
             saved.parent.mkdir(parents=True, exist_ok=True)
             saved.write_bytes(data)
-        rows.append({"plantdoc_set": split, "plantdoc_folder": folder, "original_name": name,
-                     "file": saved.relative_to(IMAGES).as_posix(), "bytes": saved.stat().st_size,
-                     "class": our_class[folder]})
+        rows[index].append({"plantdoc_set": split, "plantdoc_folder": folder, "original_name": name,
+                            "file": saved.relative_to(base).as_posix(), "bytes": saved.stat().st_size,
+                            "class": our_class.get(folder, "")})
 
-    INDEX.parent.mkdir(parents=True, exist_ok=True)
-    with INDEX.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
-        w.writeheader()
-        w.writerows(rows)
-    print(f"saved {len(rows)} photos under {IMAGES.relative_to(PROJECT_ROOT)}; "
-          f"index: {INDEX.relative_to(PROJECT_ROOT)}")
+    for index, index_rows in rows.items():
+        index.parent.mkdir(parents=True, exist_ok=True)
+        with index.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(index_rows[0]))
+            w.writeheader()
+            w.writerows(index_rows)
+        print(f"saved {len(index_rows)} photos; index: {index.relative_to(PROJECT_ROOT)}")
 
 
 if __name__ == "__main__":

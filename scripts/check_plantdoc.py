@@ -19,8 +19,11 @@ The similarity is the one of steps 1.3 and 1.5 (ResNet-50 feature vector,
 average of 8 rotated / mirrored views, cosine similarity); the PlantVillage
 vectors are read from data/cache/embeddings_resnet50.npz.
 
-Output: results/tables/plantdoc_check.csv, one row per photo, with
-'use' (True / False) and the reason.
+Outputs:
+    results/tables/plantdoc_check.csv   one row per photo, with 'use' (True / False) and the reason
+    data/cache/embeddings_plantdoc.npz  the feature vectors of the readable photos (not
+                                        committed; used by split_plantdoc.py and
+                                        prepare_backgrounds.py)
 """
 
 import argparse
@@ -44,6 +47,7 @@ from src.plantvillage import PROJECT_ROOT, RESULTS_DIR  # noqa: E402
 IMAGES = PROJECT_ROOT / "data" / "plantdoc" / "images"
 TABLES = RESULTS_DIR / "tables"
 PV_EMBEDDINGS = PROJECT_ROOT / "data" / "cache" / "embeddings_resnet50.npz"
+PD_EMBEDDINGS = PROJECT_ROOT / "data" / "cache" / "embeddings_plantdoc.npz"
 
 
 def parse_args() -> argparse.Namespace:
@@ -109,6 +113,7 @@ def main() -> None:
 
     # 2. Copies inside PlantDoc (same bytes, or similarity >= --same) -> groups
     emb = embed([r["file"] for r in ok])
+    np.savez_compressed(PD_EMBEDDINGS, keys=np.array([r["file"] for r in ok]), tta=emb.astype(np.float16))
     parent = list(range(len(ok)))
 
     def find(i):

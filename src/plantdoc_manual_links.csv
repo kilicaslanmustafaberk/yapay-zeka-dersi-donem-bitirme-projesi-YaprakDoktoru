@@ -1,0 +1,3 @@
+file_a,file_b,similarity,reason
+train/Potato leaf early blight/4dafa8cb71.jpg,train/Potato leaf early blight/38ac89614a.jpg,0.847,mirror image of the same photo (different crop and watermark)
+train/Potato leaf late blight/4deca95291.jpg,train/Potato leaf late blight/7485de6aee.jpg,0.838,same photo series (same blue background); probably the same plants
