@@ -1,0 +1,26 @@
+{
+  "model": "efficientnet_b0",
+  "stage": "A",
+  "seed": 42,
+  "best_epoch": 14,
+  "val": {
+    "photos": 3430,
+    "accuracy": 0.99329,
+    "macro_precision": 0.98972,
+    "macro_recall": 0.99167,
+    "macro_f1": 0.99062,
+    "weighted_precision": 0.99333,
+    "weighted_recall": 0.99329,
+    "weighted_f1": 0.99327
+  },
+  "test": {
+    "photos": 3428,
+    "accuracy": 0.99183,
+    "macro_precision": 0.99156,
+    "macro_recall": 0.99253,
+    "macro_f1": 0.99201,
+    "weighted_precision": 0.99192,
+    "weighted_recall": 0.99183,
+    "weighted_f1": 0.99185
+  }
+}

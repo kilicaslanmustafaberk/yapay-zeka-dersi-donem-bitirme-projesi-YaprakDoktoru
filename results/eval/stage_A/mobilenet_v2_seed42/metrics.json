@@ -1,0 +1,26 @@
+{
+  "model": "mobilenet_v2",
+  "stage": "A",
+  "seed": 42,
+  "best_epoch": 30,
+  "val": {
+    "photos": 3430,
+    "accuracy": 0.993,
+    "macro_precision": 0.99084,
+    "macro_recall": 0.99249,
+    "macro_f1": 0.99163,
+    "weighted_precision": 0.99302,
+    "weighted_recall": 0.993,
+    "weighted_f1": 0.993
+  },
+  "test": {
+    "photos": 3428,
+    "accuracy": 0.99183,
+    "macro_precision": 0.99288,
+    "macro_recall": 0.99158,
+    "macro_f1": 0.99218,
+    "weighted_precision": 0.99195,
+    "weighted_recall": 0.99183,
+    "weighted_f1": 0.99185
+  }
+}

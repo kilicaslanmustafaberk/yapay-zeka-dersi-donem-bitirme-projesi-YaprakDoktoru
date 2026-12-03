@@ -1,0 +1,26 @@
+{
+  "model": "simple_cnn",
+  "stage": "A",
+  "seed": 42,
+  "best_epoch": 29,
+  "val": {
+    "photos": 3430,
+    "accuracy": 0.9758,
+    "macro_precision": 0.96046,
+    "macro_recall": 0.976,
+    "macro_f1": 0.96728,
+    "weighted_precision": 0.97686,
+    "weighted_recall": 0.9758,
+    "weighted_f1": 0.97605
+  },
+  "test": {
+    "photos": 3428,
+    "accuracy": 0.97841,
+    "macro_precision": 0.96611,
+    "macro_recall": 0.9769,
+    "macro_f1": 0.97111,
+    "weighted_precision": 0.97893,
+    "weighted_recall": 0.97841,
+    "weighted_f1": 0.97848
+  }
+}

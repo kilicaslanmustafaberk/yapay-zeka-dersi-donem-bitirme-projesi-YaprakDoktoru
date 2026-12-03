@@ -1,0 +1,28 @@
+class,name_tr,short_tr
+Apple___Apple_scab,Elma – Karaleke,E: Karaleke
+Apple___Black_rot,Elma – Siyah çürüklük,E: Siyah çürüklük
+Apple___Cedar_apple_rust,Elma – Sedir pası,E: Sedir pası
+Apple___healthy,Elma – Sağlıklı,E: Sağlıklı
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Mısır – Gri yaprak lekesi (Cercospora),M: Gri yaprak lekesi
+Corn_(maize)___Common_rust_,Mısır – Pas,M: Pas
+Corn_(maize)___Northern_Leaf_Blight,Mısır – Kuzey yaprak yanıklığı,M: Kuzey yaprak yanıklığı
+Corn_(maize)___healthy,Mısır – Sağlıklı,M: Sağlıklı
+Grape___Black_rot,Üzüm – Siyah çürüklük,Ü: Siyah çürüklük
+Grape___Esca_(Black_Measles),Üzüm – Esca (Kav hastalığı),Ü: Esca
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Üzüm – Yaprak yanıklığı (Isariopsis),Ü: Yaprak yanıklığı
+Grape___healthy,Üzüm – Sağlıklı,Ü: Sağlıklı
+"Pepper,_bell___Bacterial_spot",Biber – Bakteriyel leke,B: Bakteriyel leke
+"Pepper,_bell___healthy",Biber – Sağlıklı,B: Sağlıklı
+Potato___Early_blight,Patates – Erken yanıklık,P: Erken yanıklık
+Potato___Late_blight,Patates – Mildiyö (geç yanıklık),P: Mildiyö
+Potato___healthy,Patates – Sağlıklı,P: Sağlıklı
+Tomato___Bacterial_spot,Domates – Bakteriyel leke,D: Bakteriyel leke
+Tomato___Early_blight,Domates – Erken yanıklık,D: Erken yanıklık
+Tomato___Late_blight,Domates – Mildiyö (geç yanıklık),D: Mildiyö
+Tomato___Leaf_Mold,Domates – Yaprak küfü,D: Yaprak küfü
+Tomato___Septoria_leaf_spot,Domates – Septorya yaprak lekesi,D: Septorya
+Tomato___Spider_mites Two-spotted_spider_mite,Domates – Kırmızı örümcek (iki noktalı),D: Kırmızı örümcek
+Tomato___Target_Spot,Domates – Hedef leke,D: Hedef leke
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Domates – Sarı yaprak kıvırcıklık virüsü,D: Sarı yaprak kıvırcıklık
+Tomato___Tomato_mosaic_virus,Domates – Mozaik virüsü,D: Mozaik virüsü
+Tomato___healthy,Domates – Sağlıklı,D: Sağlıklı

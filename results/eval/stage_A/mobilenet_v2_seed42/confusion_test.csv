@@ -1,0 +1,16 @@
+true \ predicted,B: Bakteriyel leke,B: Sağlıklı,P: Erken yanıklık,P: Mildiyö,P: Sağlıklı,D: Bakteriyel leke,D: Erken yanıklık,D: Mildiyö,D: Yaprak küfü,D: Septorya,D: Kırmızı örümcek,D: Hedef leke,D: Sarı yaprak kıvırcıklık,D: Mozaik virüsü,D: Sağlıklı
+B: Bakteriyel leke,148,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+B: Sağlıklı,1,220,0,0,0,0,0,1,0,0,0,0,0,0,0
+P: Erken yanıklık,0,0,152,0,0,0,0,0,0,0,0,0,0,0,0
+P: Mildiyö,0,0,0,152,0,0,0,0,0,0,0,0,0,0,0
+P: Sağlıklı,0,1,0,0,23,0,0,0,0,0,0,0,0,0,0
+D: Bakteriyel leke,0,0,0,0,0,317,0,3,0,0,0,0,0,0,0
+D: Erken yanıklık,0,0,0,0,0,1,149,2,0,0,0,0,0,0,0
+D: Mildiyö,0,0,0,0,0,0,0,282,2,0,0,0,1,0,0
+D: Yaprak küfü,0,0,0,0,0,0,0,0,144,0,0,0,0,0,0
+D: Septorya,0,0,0,0,0,0,1,0,0,265,0,0,0,0,0
+D: Kırmızı örümcek,0,0,0,0,0,0,0,0,0,1,251,0,0,0,0
+D: Hedef leke,0,0,0,0,0,0,0,0,0,0,0,211,0,0,0
+D: Sarı yaprak kıvırcıklık,0,0,0,0,0,11,0,0,0,0,1,0,792,0,0
+D: Mozaik virüsü,0,0,0,0,0,0,0,0,0,0,0,0,0,56,0
+D: Sağlıklı,0,0,0,0,0,0,0,0,0,0,0,0,0,0,238

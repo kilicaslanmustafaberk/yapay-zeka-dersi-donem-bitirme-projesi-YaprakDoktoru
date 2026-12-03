@@ -52,3 +52,6 @@ desktop.ini
 # Large result tables that scripts/check_images.py regenerates in about a minute
 results/tables/image_index.csv
 results/tables/near_duplicates.csv
+
+# Per-photo predictions (about 1 MB each); scripts/evaluate.py regenerates them from the models
+results/eval/**/predictions_*.csv
