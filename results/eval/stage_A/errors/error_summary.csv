@@ -1,0 +1,4 @@
+model,mistakes,leaf_groups,largest_group_mistakes,true_class_second,mistakes_with_twin,accuracy_with_twin,accuracy_without_twin
+simple_cnn,74,44,5,59,0,1.0,0.97784
+mobilenet_v2,28,14,10,26,0,1.0,0.99162
+efficientnet_b0,28,16,5,23,0,1.0,0.99162
