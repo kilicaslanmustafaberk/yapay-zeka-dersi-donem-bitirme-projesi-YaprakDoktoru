@@ -9,7 +9,10 @@ photos). This script runs the model on the two validation sets used in training:
     real           real-life validation photos: PlantDoc val + potato val (310)
 Photos are prepared exactly as in the app (whole photo, resized to 224 x 224).
 
-Outputs, results/eval/stage_A_4B/<run>/<model>_seed42/:
+Stage B (27 classes, step 5.4):
+    .venv\\Scripts\\python.exe scripts\\predict_val_4B.py --stage B --models efficientnet_b0 --seed 43
+
+Outputs, results/eval/stage_A_4B/<run>/<model>_seed42/  (stage B: results/eval/stage_B_4B2/<model>_seed<seed>/):
     predictions_val_plantvillage.csv, predictions_val_real.csv
     (same columns as the test predictions: file, true_class, pred_class, confidence, p0..p14)
 """
@@ -33,7 +36,7 @@ from evaluate import confusion_matrix  # noqa: E402
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Save validation predictions of a step 4B model.")
-    p.add_argument("--stage", default="A", choices=("A",))
+    p.add_argument("--stage", default="A", choices=("A", "B"))
     p.add_argument("--run", default="4B2", choices=[r for r in RUNS if r != "old"])
     p.add_argument("--models", nargs="+", default=["mobilenet_v2"], choices=MODEL_NAMES)
     p.add_argument("--seed", type=int, default=42)
@@ -52,7 +55,10 @@ def main() -> None:
     sets = {"val_plantvillage": read_split(args.stage, "val"),
             "val_real": read_real_split(args.stage, "val", ("plantdoc", "potato"))}
     for name in args.models:
-        out = args.out_dir / f"stage_{args.stage}_4B" / args.run / f"{name}_seed{args.seed}"
+        if args.stage == "A":
+            out = args.out_dir / "stage_A_4B" / args.run / f"{name}_seed{args.seed}"
+        else:  # same folder as the stage B test results (scripts/evaluate_B.py)
+            out = args.out_dir / f"stage_B_{args.run}" / f"{name}_seed{args.seed}"
         out.mkdir(parents=True, exist_ok=True)
         model, epoch = load_model(name, args.stage + RUNS[args.run], args.seed, classes,
                                   args.checkpoints_dir, device)
