@@ -1,0 +1,16 @@
+class,name_tr,photos,precision,recall,f1
+"Pepper,_bell___Bacterial_spot",B: Bakteriyel leke,150,0.9930,0.9467,0.9693
+"Pepper,_bell___healthy",B: Sağlıklı,222,0.9909,0.9775,0.9841
+Potato___Early_blight,P: Erken yanıklık,152,1.0000,1.0000,1.0000
+Potato___Late_blight,P: Mildiyö,152,0.9560,1.0000,0.9775
+Potato___healthy,P: Sağlıklı,24,0.8846,0.9583,0.9200
+Tomato___Bacterial_spot,D: Bakteriyel leke,320,0.9876,0.9938,0.9907
+Tomato___Early_blight,D: Erken yanıklık,152,0.9062,0.9539,0.9295
+Tomato___Late_blight,D: Mildiyö,285,0.9781,0.9404,0.9589
+Tomato___Leaf_Mold,D: Yaprak küfü,144,0.9474,1.0000,0.9730
+Tomato___Septoria_leaf_spot,D: Septorya,266,0.9848,0.9774,0.9811
+Tomato___Spider_mites Two-spotted_spider_mite,D: Kırmızı örümcek,252,0.9494,0.9683,0.9587
+Tomato___Target_Spot,D: Hedef leke,211,0.9853,0.9526,0.9687
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,D: Sarı yaprak kıvırcıklık,804,0.9950,0.9888,0.9919
+Tomato___Tomato_mosaic_virus,D: Mozaik virüsü,56,0.9333,1.0000,0.9655
+Tomato___healthy,D: Sağlıklı,238,1.0000,0.9958,0.9979
