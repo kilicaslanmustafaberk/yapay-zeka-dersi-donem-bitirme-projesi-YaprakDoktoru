@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "classes": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust",
+    "Apple___healthy",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "Grape___healthy",
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "input": {
+    "name": "image",
+    "dtype": "uint8",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "layout": "NHWC RGB",
+    "resize": "Pillow BILINEAR to 224x224, whole photo"
+  },
+  "output": {
+    "name": "probs",
+    "shape": [
+      1,
+      27
+    ]
+  },
+  "models": {
+    "efficientnet_b0": {
+      "title": "EfficientNet-B0",
+      "file": "efficientnet_b0.onnx",
+      "sha256": "7fec58a42fd7b0e0c91053ebf0fe9e457529a25d53faf6525c4fcd721aa6461d",
+      "bytes": 16922660,
+      "seed": 43,
+      "best_epoch": 28,
+      "threshold": 0.944753,
+      "default": true,
+      "opset": 18,
+      "license": "CC BY-SA 3.0 (trained on PlantVillage)"
+    },
+    "mobilenet_v2": {
+      "title": "MobileNetV2",
+      "file": "mobilenet_v2.onnx",
+      "sha256": "5228727eb64a80514a64b8e02bc4efe6aecbb1f5fdee909685a35e7233b4c94d",
+      "bytes": 9262901,
+      "seed": 44,
+      "best_epoch": 25,
+      "threshold": 0.867949,
+      "default": false,
+      "opset": 18,
+      "license": "CC BY-SA 3.0 (trained on PlantVillage)"
+    },
+    "simple_cnn": {
+      "title": "Basit CNN",
+      "file": "simple_cnn.onnx",
+      "sha256": "f894ba5297e3cf9464a8505fc670266dd0dbaa9808bf32f19697258c54cb0e47",
+      "bytes": 1619135,
+      "seed": 43,
+      "best_epoch": 44,
+      "threshold": 0.691186,
+      "default": false,
+      "opset": 18,
+      "license": "CC BY-SA 3.0 (trained on PlantVillage)"
+    }
+  }
+}

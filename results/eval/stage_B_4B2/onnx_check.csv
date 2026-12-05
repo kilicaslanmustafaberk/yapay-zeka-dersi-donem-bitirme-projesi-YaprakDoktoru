@@ -1,0 +1,4 @@
+model,seed,photos,same_answer,different_answers,max_prob_difference,accuracy_pytorch,accuracy_onnx_app,ms_per_photo_with_loading
+efficientnet_b0,43,5566,1.0,0,0.0445,0.96137,0.96137,5.59
+mobilenet_v2,44,5566,0.99982,1,0.03006,0.95437,0.95419,3.09
+simple_cnn,43,5566,0.99982,1,0.0151,0.91071,0.91089,3.39

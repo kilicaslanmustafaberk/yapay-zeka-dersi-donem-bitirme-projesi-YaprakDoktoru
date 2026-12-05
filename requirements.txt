@@ -11,20 +11,29 @@ torch==2.15.0+cu132
 torchvision==0.29.1+cu132
 matplotlib==3.11.2
 
+# ONNX export and check (step 7.1)
+onnx==1.23.2
+onnxscript==0.7.2
+onnxruntime==1.32.0
+
 # Installed automatically as dependencies (pinned for reproducibility)
 contourpy==1.4.0
 cycler==0.12.1
 filelock==4.2.4
+flatbuffers==25.12.19
 fonttools==4.69.1
 fsspec==2026.9.0
 Jinja2==3.1.6
 kiwisolver==1.5.1
 MarkupSafe==3.0.3
+ml_dtypes==0.7.0
 mpmath==1.3.0
 networkx==3.7
 numpy==2.5.4
+onnx_ir==1.1.0
 packaging==26.4
 pillow==13.0.0
+protobuf==7.36.2
 pyparsing==3.3.3
 python-dateutil==4.0.0
 setuptools==78.1.0
