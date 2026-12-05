@@ -5,7 +5,8 @@ specimen; the result on the right reads like its determination label
 (Turkish name large, Latin name in italics as botanists write it).
 """
 
-from PySide6.QtGui import QFont, QFontDatabase
+from PySide6.QtCore import Qt
+from PySide6.QtGui import QColor, QFont, QFontDatabase, QPalette
 
 PAPER = "#EDF1EE"      # window background: cool, pale sage
 SHEET = "#FBFCFA"      # mounting sheet / label
@@ -16,6 +17,27 @@ LEAF = "#2E6A4C"       # accent: confident result, buttons, focus
 LEAF_SOFT = "#DCE9E1"
 AMBER = "#8A5208"      # "not recognised"
 AMBER_SOFT = "#F4E6CD"
+
+
+def apply_light(app) -> None:
+    """Always the light look: Windows dark mode must not turn the text or the
+    lists dark on our light background (Qt follows the system theme by default)."""
+    try:
+        app.styleHints().setColorScheme(Qt.ColorScheme.Light)
+    except AttributeError:  # older Qt
+        pass
+    pal = QPalette()
+    for role, colour in ((QPalette.ColorRole.Window, PAPER), (QPalette.ColorRole.Base, SHEET),
+                         (QPalette.ColorRole.AlternateBase, PAPER), (QPalette.ColorRole.Text, INK),
+                         (QPalette.ColorRole.WindowText, INK), (QPalette.ColorRole.ButtonText, INK),
+                         (QPalette.ColorRole.Button, SHEET), (QPalette.ColorRole.ToolTipBase, INK),
+                         (QPalette.ColorRole.ToolTipText, "#FFFFFF"), (QPalette.ColorRole.PlaceholderText, MUTED),
+                         (QPalette.ColorRole.Highlight, LEAF_SOFT), (QPalette.ColorRole.HighlightedText, INK),
+                         (QPalette.ColorRole.Link, LEAF)):
+        pal.setColor(role, QColor(colour))
+    pal.setColor(QPalette.ColorGroup.Disabled, QPalette.ColorRole.Text, QColor(MUTED))
+    pal.setColor(QPalette.ColorGroup.Disabled, QPalette.ColorRole.WindowText, QColor(MUTED))
+    app.setPalette(pal)
 
 
 def _first(*families: str) -> str:
@@ -72,13 +94,21 @@ QPushButton#Quiet:focus {{ border: 1px solid {LEAF}; padding: 3px 7px; }}
 
 QComboBox {{
     background: {SHEET}; border: 1px solid {RULE}; border-radius: 3px;
-    padding: 4px 28px 4px 8px; min-width: 150px;
+    padding: 5px 34px 5px 10px; min-width: 170px;
 }}
-QComboBox:focus {{ border: 2px solid {LEAF}; padding: 3px 27px 3px 7px; }}
+QComboBox:hover {{ border-color: #AFC0B8; }}
+QComboBox:focus {{ border: 1px solid {LEAF}; }}
+QComboBox::drop-down {{ border: none; width: 30px; background: transparent; }}
+QComboBox::down-arrow {{ image: none; width: 0; height: 0; }}
 QComboBox QAbstractItemView {{
-    background: {SHEET}; border: 1px solid {RULE};
-    selection-background-color: {LEAF_SOFT}; selection-color: {INK};
+    background: {SHEET}; color: {INK}; border: 1px solid {RULE}; padding: 4px; outline: none;
 }}
+QComboBox QAbstractItemView::item {{ min-height: 30px; padding: 0 10px; border-radius: 2px; }}
+QComboBox QAbstractItemView::item:hover {{ background: {PAPER}; }}
+QComboBox QAbstractItemView::item:selected {{ background: {LEAF_SOFT}; color: {INK}; }}
+QMessageBox {{ background: {SHEET}; }}
+QMessageBox QLabel {{ color: {INK}; }}
+QMessageBox QPushButton {{ min-width: 80px; }}
 QScrollArea {{ background: transparent; border: none; }}
 QScrollArea > QWidget > QWidget {{ background: transparent; }}
 QScrollBar:vertical {{ background: transparent; width: 10px; margin: 2px; }}

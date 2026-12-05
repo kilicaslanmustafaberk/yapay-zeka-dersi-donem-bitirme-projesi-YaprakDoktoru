@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PySide6.QtCore import QObject, QThread, Qt, Signal, Slot
 from PySide6.QtGui import QImage, QKeySequence, QShortcut
-from PySide6.QtWidgets import (QComboBox, QFileDialog, QFrame, QHBoxLayout, QLabel, QMainWindow,
+from PySide6.QtWidgets import (QFileDialog, QFrame, QHBoxLayout, QLabel, QMainWindow,
                                QMessageBox, QPushButton, QScrollArea, QSizePolicy, QVBoxLayout, QWidget)
 
 from .. import APP_NAME, __version__
@@ -14,7 +14,7 @@ from ..image_guard import FILE_FILTER, ImageRejected, load_checked
 from ..model_store import Catalog, ModelError
 from ..predictor import Predictor, Result
 from . import theme
-from .widgets import ConfidenceBar, PhotoMount, Section, rule, text_label
+from .widgets import ConfidenceBar, ModelBox, PhotoMount, Section, rule, text_label
 
 PREVIEW_SIDE = 1400
 
@@ -209,6 +209,7 @@ class MainWindow(QMainWindow):
         self.setWindowTitle(APP_NAME)
         self.resize(1180, 760)
         self.setMinimumSize(900, 600)
+        self.setAcceptDrops(True)  # a photo can be dropped anywhere on the window
 
         root = QWidget()
         root.setObjectName("Root")
@@ -226,7 +227,7 @@ class MainWindow(QMainWindow):
         th.addStretch(1)
         model_label = text_label("Model", self.fonts["body"], "Muted", wrap=False)
         th.addWidget(model_label)
-        self.model_box = QComboBox()
+        self.model_box = ModelBox()
         for key, m in catalog.models.items():
             self.model_box.addItem(m.title + (" (önerilen)" if m.default else ""), key)
         self.model_box.setCurrentIndex(list(catalog.models).index(catalog.default_key))
@@ -289,6 +290,20 @@ class MainWindow(QMainWindow):
         self.request_preload.emit(self.current_model())
         self.open_button.setFocus()
 
+    # drag and drop on the whole window (the photo area has its own highlight)
+    def dragEnterEvent(self, event):
+        urls = event.mimeData().urls() if event.mimeData().hasUrls() else []
+        if len(urls) == 1 and urls[0].isLocalFile():
+            event.acceptProposedAction()
+
+    def dropEvent(self, event):
+        urls = event.mimeData().urls() if event.mimeData().hasUrls() else []
+        if len(urls) == 1 and urls[0].isLocalFile():
+            event.acceptProposedAction()
+            self.analyse_file(urls[0].toLocalFile())
+        elif len(urls) > 1:
+            self.label.show_status("Aynı anda tek fotoğraf bırakın.", error=True)
+
     def current_model(self) -> str:
         return self.model_box.currentData()
 
@@ -335,6 +350,7 @@ class MainWindow(QMainWindow):
     def show_about(self) -> None:
         box = QMessageBox(self)
         box.setWindowTitle(f"{APP_NAME} hakkında")
+        box.setIconPixmap(self.windowIcon().pixmap(64, 64))
         box.setTextFormat(Qt.TextFormat.PlainText)
         box.setText(f"{APP_NAME} {__version__}")
         box.setInformativeText(
@@ -345,6 +361,8 @@ class MainWindow(QMainWindow):
             "Ek eğitim verisi: PlantDoc (CC BY 4.0), Endonezya patates yaprağı veri seti (CC BY 4.0).\n\n"
             "Uygulama internete bağlanmaz; fotoğraflar bilgisayarınızdan çıkmaz.\n"
             + WARNING)
+        box.setStandardButtons(QMessageBox.StandardButton.Ok)
+        box.button(QMessageBox.StandardButton.Ok).setText("Tamam")
         box.exec()
 
     def closeEvent(self, event) -> None:

@@ -19,3 +19,4 @@ def resource_root() -> Path:
 MODELS_DIR = resource_root() / "models"
 INFO_DIR = resource_root() / "info"
 MANIFEST = MODELS_DIR / "models.json"
+ICON = resource_root() / "assets" / "icon.ico"

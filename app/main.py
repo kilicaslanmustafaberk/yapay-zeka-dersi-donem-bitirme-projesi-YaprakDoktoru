@@ -21,19 +21,49 @@ def harden_windows() -> None:
         pass
 
 
+def self_test() -> int:
+    """`YaprakDoktoru.exe --selftest`: opens every model (fingerprint check included)
+    and predicts one generated photo, without a window. Exit code 0 = everything works."""
+    try:
+        from PIL import Image
+
+        from yaprak_doktoru.disease_info import load_diseases
+        from yaprak_doktoru.model_store import read_catalog
+        from yaprak_doktoru.paths import ICON
+        from yaprak_doktoru.predictor import Predictor
+        catalog = read_catalog()
+        load_diseases(catalog.classes)
+        predictor = Predictor(catalog)
+        photo = Image.new("RGB", (640, 480), (70, 130, 60))
+        for key in catalog.models:
+            result = predictor.predict(key, photo)
+            if not (0.0 <= result.top[0].probability <= 1.0):
+                return 2
+        return 0 if ICON.exists() else 3
+    except Exception:
+        return 1
+
+
 def main() -> int:
     harden_windows()
+    if sys.argv[1:] == ["--selftest"]:
+        return self_test()
+    from PySide6.QtGui import QIcon
     from PySide6.QtWidgets import QApplication, QMessageBox
 
     from yaprak_doktoru import APP_NAME
     from yaprak_doktoru.disease_info import load_diseases
     from yaprak_doktoru.model_store import ModelError, read_catalog
+    from yaprak_doktoru.paths import ICON
     from yaprak_doktoru.ui import theme
     from yaprak_doktoru.ui.main_window import MainWindow
 
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
     app.setStyle("Fusion")  # same look on every Windows version
+    theme.apply_light(app)
+    if ICON.exists():
+        app.setWindowIcon(QIcon(str(ICON)))
     fonts = theme.fonts()
     app.setFont(fonts["body"])
     app.setStyleSheet(theme.STYLE)

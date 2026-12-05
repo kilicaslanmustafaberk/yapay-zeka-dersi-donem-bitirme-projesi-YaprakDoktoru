@@ -1,8 +1,8 @@
 """Small building blocks of the window."""
 
-from PySide6.QtCore import QRectF, QSize, Qt, Signal
-from PySide6.QtGui import QColor, QImage, QPainter, QPen, QPixmap
-from PySide6.QtWidgets import QFrame, QLabel, QSizePolicy, QVBoxLayout, QWidget
+from PySide6.QtCore import QPointF, QRectF, QSize, Qt, Signal
+from PySide6.QtGui import QColor, QImage, QPainter, QPainterPath, QPen, QPixmap
+from PySide6.QtWidgets import QComboBox, QFrame, QLabel, QListView, QSizePolicy, QVBoxLayout, QWidget
 
 from . import theme
 
@@ -20,6 +20,37 @@ def text_label(text: str = "", font=None, name: str | None = None, wrap: bool = 
     if name:
         label.setObjectName(name)
     return label
+
+
+class ModelBox(QComboBox):
+    """Combo box with a thin chevron drawn by us (the style's arrow looked out of place)
+    and a list view so every item gets the same height and padding."""
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setView(QListView())
+        self.view().window().setWindowFlag(Qt.WindowType.NoDropShadowWindowHint, True)
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
+
+    def paintEvent(self, event):
+        super().paintEvent(event)
+        p = QPainter(self)
+        p.setRenderHint(QPainter.RenderHint.Antialiasing)
+        p.setPen(QPen(QColor(theme.INK if self.hasFocus() or self.underMouse() else theme.MUTED), 1.6,
+                      Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap, Qt.PenJoinStyle.RoundJoin))
+        cx, cy = self.width() - 17.0, self.height() / 2.0
+        chevron = QPainterPath(QPointF(cx - 4.5, cy - 2.0))
+        chevron.lineTo(QPointF(cx, cy + 2.5))
+        chevron.lineTo(QPointF(cx + 4.5, cy - 2.0))
+        p.drawPath(chevron)
+
+    def enterEvent(self, event):
+        self.update()
+        super().enterEvent(event)
+
+    def leaveEvent(self, event):
+        self.update()
+        super().leaveEvent(event)
 
 
 def rule() -> QFrame:
