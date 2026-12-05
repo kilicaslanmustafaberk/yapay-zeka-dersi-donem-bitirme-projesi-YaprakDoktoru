@@ -34,6 +34,7 @@ datas = [
     (str(APP / "models" / "mobilenet_v2.onnx"), "models"),
     (str(APP / "models" / "simple_cnn.onnx"), "models"),
     (str(APP / "info" / "disease_info.csv"), "info"),
+    (str(APP / "info" / "disease_info_en.csv"), "info"),
     (str(APP / "info" / "disease_sources.csv"), "info"),
     (str(APP / "assets" / "icon.ico"), "assets"),
     # license texts travel with the program (code: MIT; Qt, Python, ONNX Runtime ...:

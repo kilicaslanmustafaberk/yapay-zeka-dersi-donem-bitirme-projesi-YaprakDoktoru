@@ -4,6 +4,7 @@ from PySide6.QtCore import QPointF, QRectF, QSize, Qt, Signal
 from PySide6.QtGui import QColor, QImage, QPainter, QPainterPath, QPen, QPixmap
 from PySide6.QtWidgets import QComboBox, QFrame, QLabel, QListView, QSizePolicy, QVBoxLayout, QWidget
 
+from ..i18n import t
 from . import theme
 
 
@@ -73,7 +74,7 @@ class PhotoMount(QFrame):
         self._pixmap: QPixmap | None = None
         self._hover = False
         self._fonts = fonts
-        self.setAccessibleName("Fotoğraf alanı")
+        self.setAccessibleName(t("photo_area"))
 
     def set_image(self, image: QImage | None) -> None:
         self._pixmap = QPixmap.fromImage(image) if image is not None else None
@@ -119,7 +120,7 @@ class PhotoMount(QFrame):
             p.setPen(QColor(theme.MUTED))
             p.setFont(self._fonts["empty"])
             p.drawText(area.adjusted(24, 0, -24, -70), Qt.AlignmentFlag.AlignCenter | Qt.TextFlag.TextWordWrap,
-                       "Yaprak fotoğrafını buraya bırakın")
+                       t("drop_here"))
             return
         # mounted specimen: photo on a white mat with a thin shadow line
         size = self._pixmap.size().scaled(area.size().toSize() - QSize(24, 24), Qt.AspectRatioMode.KeepAspectRatio)
@@ -148,7 +149,7 @@ class ConfidenceBar(QWidget):
 
     def set(self, value: float, threshold: float, unsure: bool) -> None:
         self.value, self.threshold, self.unsure = value, threshold, unsure
-        self.setToolTip(f"Kesin sonuç için gereken olasılık: %{threshold * 100:.0f}")
+        self.setToolTip(t("needed_tooltip", t=f"{threshold * 100:.0f}"))
         self.update()
 
     def paintEvent(self, event):

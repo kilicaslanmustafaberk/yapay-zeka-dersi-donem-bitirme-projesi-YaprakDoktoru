@@ -1,0 +1,16 @@
+﻿Yaprak Doktoru estimates the disease of a plant from a photo of one of its leaves.
+
+Plants it knows: tomato, potato, pepper, apple, grape and corn (27 disease and healthy classes).
+
+When the model is not sure, it gives no result and says that it could not recognise the leaf. It is right about 98% of the time on laboratory photos and about 57% of the time on photos taken in fields and gardens.
+
+This result is a prediction. For a definite diagnosis, consult an agricultural engineer.
+
+The app does not connect to the internet; your photos never leave your computer. No administrator rights are needed: the app is installed for your user account only and can be removed from Settings > Apps.
+
+The app uses the language you choose for this installation (Turkish or English).
+
+Licenses: code MIT; trained models CC BY-SA 3.0 (trained with the PlantVillage dataset). The licenses of the other components are in THIRD_PARTY_NOTICES.txt in the installation folder.
+
+Mustafa Berk Kılıçaslan, Efe Bafralı
+Term project, Artificial Intelligence course

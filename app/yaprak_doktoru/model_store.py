@@ -18,6 +18,7 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
+from .i18n import model_title, t
 from .paths import MANIFEST, MODELS_DIR
 
 MAX_MODEL_BYTES = 64 * 1024 * 1024
@@ -53,7 +54,7 @@ class Catalog:
 def read_catalog(path: Path = MANIFEST) -> Catalog:
     try:
         if path.stat().st_size > MAX_MANIFEST_BYTES:
-            raise ModelError("Model listesi beklenenden büyük.")
+            raise ModelError(t("list_too_big"))
         raw = json.loads(path.read_text(encoding="utf-8"))
         classes = [str(c) for c in raw["classes"]]
         shape = raw["input"]["shape"]
@@ -61,23 +62,23 @@ def read_catalog(path: Path = MANIFEST) -> Catalog:
         for key, m in raw["models"].items():
             name = str(m["file"])
             if Path(name).name != name or name in ("", ".", "..") or not name.endswith(".onnx"):
-                raise ModelError("Model listesinde geçersiz dosya adı var.")
+                raise ModelError(t("list_bad_name"))
             digest = str(m["sha256"]).lower()
             if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest):
-                raise ModelError("Model listesinde geçersiz parmak izi var.")
+                raise ModelError(t("list_bad_hash"))
             threshold = float(m["threshold"])
             if not 0.0 <= threshold <= 1.0:
-                raise ModelError("Model listesinde geçersiz eşik değeri var.")
+                raise ModelError(t("list_bad_threshold"))
             models[str(key)] = ModelInfo(key=str(key), title=str(m["title"]), file=name, sha256=digest,
                                          threshold=threshold, default=bool(m.get("default")),
                                          bytes=int(m["bytes"]))
         if not models or len(classes) < 2 or shape[1] != shape[2]:
-            raise ModelError("Model listesi eksik.")
+            raise ModelError(t("list_incomplete"))
         return Catalog(classes=classes, image_size=int(shape[1]), models=models)
     except ModelError:
         raise
     except (OSError, ValueError, KeyError, TypeError, IndexError):
-        raise ModelError("Model listesi okunamadı. Uygulamayı yeniden kurun.") from None
+        raise ModelError(t("list_unreadable")) from None
 
 
 def _threads() -> int:
@@ -89,9 +90,8 @@ def _missing_hint() -> str:
     """What to do when a model file is missing: the .exe carries its models inside,
     a copy run from source needs them downloaded (they are not in the Git repository)."""
     if getattr(sys, "frozen", False):
-        return "Uygulamayı yeniden indirin."
-    return ("Model dosyalarını projenin GitHub Releases sayfasından indirip "
-            "app/models klasörüne koyun (bkz. README).")
+        return t("hint_frozen")
+    return t("hint_source")
 
 
 def open_session(info: ModelInfo, catalog: Catalog):
@@ -99,14 +99,15 @@ def open_session(info: ModelInfo, catalog: Catalog):
     import onnxruntime as ort  # imported here: the window opens before this heavy import
 
     path = MODELS_DIR / info.file
+    title = model_title(info.key, info.title)
     try:
         if path.stat().st_size > MAX_MODEL_BYTES:
-            raise ModelError(f"{info.title} model dosyası beklenenden büyük.")
+            raise ModelError(t("model_too_big", model=title))
         data = path.read_bytes()
     except OSError:
-        raise ModelError(f"{info.title} model dosyası bulunamadı. {_missing_hint()}") from None
+        raise ModelError(t("model_missing", model=title, hint=_missing_hint())) from None
     if not hmac.compare_digest(hashlib.sha256(data).hexdigest(), info.sha256):
-        raise ModelError(f"{info.title} model dosyası değiştirilmiş ya da bozuk; güvenlik için açılmadı.")
+        raise ModelError(t("model_changed", model=title))
 
     so = ort.SessionOptions()
     so.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
@@ -116,11 +117,11 @@ def open_session(info: ModelInfo, catalog: Catalog):
     try:
         session = ort.InferenceSession(data, sess_options=so, providers=["CPUExecutionProvider"])
     except Exception:
-        raise ModelError(f"{info.title} modeli açılamadı.") from None
+        raise ModelError(t("model_open_failed", model=title)) from None
 
     inp, out = session.get_inputs()[0], session.get_outputs()[0]
     size = catalog.image_size
     if inp.name != "image" or inp.type != "tensor(uint8)" or list(inp.shape) != [1, size, size, 3] \
             or out.shape[-1] != len(catalog.classes):
-        raise ModelError(f"{info.title} modeli beklenen biçimde değil.")
+        raise ModelError(t("model_bad_shape", model=title))
     return session

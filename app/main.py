@@ -1,7 +1,8 @@
 """Yaprak Doktoru - start the desktop app.
 
 From source (app environment):
-    .venv-app\\Scripts\\python.exe app\\main.py
+    .venv-app\\Scripts\\python.exe app\\main.py              (language of the computer)
+    .venv-app\\Scripts\\python.exe app\\main.py --lang en    (English; --lang tr: Turkish)
 """
 
 import sys
@@ -23,16 +24,21 @@ def harden_windows() -> None:
 
 def self_test() -> int:
     """`YaprakDoktoru.exe --selftest`: opens every model (fingerprint check included)
-    and predicts one generated photo, without a window. Exit code 0 = everything works."""
+    and predicts one generated photo, without a window; checks that both languages
+    have every text and every disease. Exit code 0 = everything works."""
     try:
         from PIL import Image
 
+        from yaprak_doktoru import i18n
         from yaprak_doktoru.disease_info import load_diseases
         from yaprak_doktoru.model_store import read_catalog
         from yaprak_doktoru.paths import ICON
         from yaprak_doktoru.predictor import Predictor
         catalog = read_catalog()
-        load_diseases(catalog.classes)
+        if i18n.missing_keys():
+            return 4
+        for language in i18n.LANGUAGES:
+            load_diseases(catalog.classes, language)
         predictor = Predictor(catalog)
         photo = Image.new("RGB", (640, 480), (70, 130, 60))
         for key in catalog.models:
@@ -46,12 +52,14 @@ def self_test() -> int:
 
 def main() -> int:
     harden_windows()
-    if sys.argv[1:] == ["--selftest"]:
+    args = sys.argv[1:]
+    if "--selftest" in args:
         return self_test()
+    from PySide6.QtCore import QLocale
     from PySide6.QtGui import QIcon
     from PySide6.QtWidgets import QApplication, QMessageBox
 
-    from yaprak_doktoru import APP_NAME
+    from yaprak_doktoru import APP_NAME, i18n
     from yaprak_doktoru.disease_info import load_diseases
     from yaprak_doktoru.model_store import ModelError, read_catalog
     from yaprak_doktoru.paths import ICON
@@ -60,6 +68,8 @@ def main() -> int:
 
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
+    # command line, then the installer's choice (YaprakDoktoru.ini), then the computer's language
+    i18n.set_language(i18n.choose(args, i18n.program_folder(), QLocale.system().uiLanguages()))
     app.setStyle("Fusion")  # same look on every Windows version
     theme.apply_light(app)
     if ICON.exists():
@@ -73,7 +83,7 @@ def main() -> int:
         table = load_diseases(catalog.classes)
     except (ModelError, OSError, ValueError, KeyError) as e:
         QMessageBox.critical(None, APP_NAME, str(e) if isinstance(e, ModelError)
-                             else "Uygulama dosyaları eksik ya da bozuk. Uygulamayı yeniden kurun.")
+                             else i18n.t("files_broken"))
         return 1
 
     window = MainWindow(catalog, table)

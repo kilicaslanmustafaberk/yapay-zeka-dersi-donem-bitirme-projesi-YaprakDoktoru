@@ -1,14 +1,16 @@
-﻿Yaprak Doktoru, bir yaprak fotoğrafından bitki hastalığını tahmin eder.
-
-Tanıdığı bitkiler: domates, patates, biber, elma, üzüm ve mısır (27 hastalık ve sağlıklı sınıf).
-
-Model emin değilse sonuç vermez, "tanıyamadım" der. Laboratuvar fotoğraflarında başarı yaklaşık %98, tarla ve bahçe fotoğraflarında yaklaşık %57'dir.
-
-Bu sonuç tahmindir, kesin teşhis için ziraat mühendisine danışın.
-
-Uygulama internete bağlanmaz; fotoğraflarınız bilgisayarınızdan çıkmaz. Yönetici izni gerekmez; kurulum yalnızca sizin kullanıcı hesabınıza yapılır ve Ayarlar > Uygulamalar bölümünden kaldırılabilir.
-
-Lisanslar: kod MIT; eğitilmiş modeller CC BY-SA 3.0 (PlantVillage veri setiyle eğitildi). Diğer bileşenlerin lisansları kurulum klasöründeki THIRD_PARTY_NOTICES.txt dosyasındadır.
-
-Mustafa Berk Kılıçaslan, Efe Bafralı
-Yapay Zekâ dersi dönem projesi
+﻿Yaprak Doktoru, bir yaprak fotoğrafından bitki hastalığını tahmin eder.
+
+Tanıdığı bitkiler: domates, patates, biber, elma, üzüm ve mısır (27 hastalık ve sağlıklı sınıf).
+
+Model emin değilse sonuç vermez, "tanıyamadım" der. Laboratuvar fotoğraflarında başarı yaklaşık %98, tarla ve bahçe fotoğraflarında yaklaşık %57'dir.
+
+Bu sonuç tahmindir, kesin teşhis için ziraat mühendisine danışın.
+
+Uygulama internete bağlanmaz; fotoğraflarınız bilgisayarınızdan çıkmaz. Yönetici izni gerekmez; kurulum yalnızca sizin kullanıcı hesabınıza yapılır ve Ayarlar > Uygulamalar bölümünden kaldırılabilir.
+
+Uygulama, bu kurulumda seçtiğiniz dili (Türkçe ya da İngilizce) kullanır.
+
+Lisanslar: kod MIT; eğitilmiş modeller CC BY-SA 3.0 (PlantVillage veri setiyle eğitildi). Diğer bileşenlerin lisansları kurulum klasöründeki THIRD_PARTY_NOTICES.txt dosyasındadır.
+
+Mustafa Berk Kılıçaslan, Efe Bafralı
+Yapay Zekâ dersi dönem projesi

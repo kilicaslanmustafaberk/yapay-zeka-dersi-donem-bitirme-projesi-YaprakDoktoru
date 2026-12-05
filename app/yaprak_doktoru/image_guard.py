@@ -24,6 +24,8 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+from .i18n import t
+
 MAX_BYTES = 25 * 1024 * 1024        # 25 MB: larger than any normal phone photo
 MIN_BYTES = 64
 MAX_SIDE = 12_000                   # pixels on one side
@@ -34,7 +36,6 @@ MIN_SIDE = 32
 ALLOWED = {".jpg": {"JPEG", "MPO"}, ".jpeg": {"JPEG", "MPO"}, ".png": {"PNG"},
            ".webp": {"WEBP"}, ".bmp": {"BMP"}}
 DECODERS = sorted({f for fs in ALLOWED.values() for f in fs} - {"MPO"}) + ["MPO"]
-FILE_FILTER = "Fotoğraflar (*.jpg *.jpeg *.png *.webp *.bmp)"
 
 # global Pillow limit as a second line of defence (step 7 does the precise check)
 Image.MAX_IMAGE_PIXELS = MAX_PIXELS
@@ -78,32 +79,32 @@ def _is_remote_or_device(path: Path) -> bool:
 def load_checked(path_like: str | os.PathLike) -> CheckedImage:
     path = Path(path_like)
     if _is_remote_or_device(path):
-        raise ImageRejected("Ağ klasöründeki dosyalar açılmıyor. Fotoğrafı önce bilgisayara kopyalayın.")
+        raise ImageRejected(t("img_network"))
     ext = path.suffix.lower()
     if ext not in ALLOWED:
-        raise ImageRejected("Bu dosya türü desteklenmiyor. JPG, PNG, WEBP veya BMP fotoğraf seçin.")
+        raise ImageRejected(t("img_type"))
     try:
         st = path.stat()
     except OSError:
-        raise ImageRejected("Dosya bulunamadı ya da okunamıyor.") from None
+        raise ImageRejected(t("img_missing")) from None
     if not path.is_file():
-        raise ImageRejected("Seçilen şey bir dosya değil.")
+        raise ImageRejected(t("img_not_file"))
     if st.st_size > MAX_BYTES:
-        raise ImageRejected("Dosya çok büyük (en fazla 25 MB). Daha küçük bir fotoğraf seçin.")
+        raise ImageRejected(t("img_too_big"))
     if st.st_size < MIN_BYTES:
-        raise ImageRejected("Dosya boş ya da bozuk.")
+        raise ImageRejected(t("img_empty"))
     try:
         with path.open("rb") as f:
             data = f.read(MAX_BYTES + 1)
     except OSError:
-        raise ImageRejected("Dosya okunamadı.") from None
+        raise ImageRejected(t("img_unreadable")) from None
     if len(data) > MAX_BYTES:  # the file grew after the size check
-        raise ImageRejected("Dosya çok büyük (en fazla 25 MB). Daha küçük bir fotoğraf seçin.")
+        raise ImageRejected(t("img_too_big"))
 
     magic = _magic_format(data[:16])
     allowed = ALLOWED[ext]
     if magic is None or (magic not in allowed and not (magic == "JPEG" and "MPO" in allowed)):
-        raise ImageRejected("Dosyanın içeriği uzantısıyla uyuşmuyor ya da bir fotoğraf değil.")
+        raise ImageRejected(t("img_mismatch"))
 
     with warnings.catch_warnings():
         warnings.simplefilter("error", Image.DecompressionBombWarning)
@@ -112,11 +113,11 @@ def load_checked(path_like: str | os.PathLike) -> CheckedImage:
                 fmt = probe.format or ""
                 w, h = probe.size
                 if fmt not in allowed:
-                    raise ImageRejected("Dosyanın içeriği uzantısıyla uyuşmuyor.")
+                    raise ImageRejected(t("img_mismatch_short"))
                 if w < MIN_SIDE or h < MIN_SIDE:
-                    raise ImageRejected("Fotoğraf çok küçük. En az 32 × 32 piksel olmalı.")
+                    raise ImageRejected(t("img_too_small"))
                 if w > MAX_SIDE or h > MAX_SIDE or w * h > MAX_PIXELS:
-                    raise ImageRejected("Fotoğrafın çözünürlüğü çok yüksek (en fazla 50 megapiksel).")
+                    raise ImageRejected(t("img_too_many_pixels"))
                 probe.verify()  # structure check; the object cannot be used after this
             with Image.open(io.BytesIO(data), formats=DECODERS) as im:
                 if fmt in ("JPEG", "MPO"):
@@ -133,7 +134,7 @@ def load_checked(path_like: str | os.PathLike) -> CheckedImage:
         except ImageRejected:
             raise
         except (Image.DecompressionBombError, Image.DecompressionBombWarning):
-            raise ImageRejected("Fotoğrafın çözünürlüğü çok yüksek (en fazla 50 megapiksel).") from None
+            raise ImageRejected(t("img_too_many_pixels")) from None
         except Exception:  # any decoder error: corrupt or crafted file
-            raise ImageRejected("Fotoğraf açılamadı; dosya bozuk olabilir.") from None
+            raise ImageRejected(t("img_corrupt")) from None
     return CheckedImage(image=rgb, name=path.name, format=fmt, original_size=(w, h))

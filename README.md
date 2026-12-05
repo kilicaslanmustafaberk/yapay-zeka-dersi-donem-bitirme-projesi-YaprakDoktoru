@@ -12,7 +12,7 @@ This is the term project of the Artificial Intelligence course (Yapay Zekâ, ins
 
 > The result is a prediction, not a diagnosis. For a definite diagnosis, consult an agricultural engineer.
 
-![The app after analysing a tomato leaf photo](docs/screenshots/app_result.png)
+![The app after analysing a tomato leaf photo](docs/screenshots/app_result_en.png)
 
 ## Contents
 
@@ -53,17 +53,19 @@ The [Releases](https://github.com/kilicaslanmustafaberk/yapay-zeka-dersi-donem-b
 
 | File | What it is |
 |---|---|
-| `YaprakDoktoru-1.0.0-Setup.exe` (recommended) | Installer: click **Next** until it is installed. It puts the app in your own user folder (no administrator rights needed), adds it to the Start menu and, if you leave the box ticked, to the desktop. Remove it from *Settings → Apps*. The app opens in under a second. |
+| `YaprakDoktoru-1.1.0-Setup.exe` (recommended) | Installer: click **Next** until it is installed. It puts the app in your own user folder (no administrator rights needed), adds it to the Start menu and, if you leave the box ticked, to the desktop. Remove it from *Settings → Apps*. The app opens in under a second. |
 | `YaprakDoktoru.exe` | Portable single file: nothing is installed, just double-click it. It unpacks itself at every start, so it opens more slowly (about 2–5 seconds). |
 
-`SHA256SUMS.txt` on the same page lists the SHA-256 checksum of every file. To check a download, run `Get-FileHash .\YaprakDoktoru-1.0.0-Setup.exe` in PowerShell and compare the result with the list.
+`SHA256SUMS.txt` on the same page lists the SHA-256 checksum of every file. To check a download, run `Get-FileHash .\YaprakDoktoru-1.1.0-Setup.exe` in PowerShell and compare the result with the list.
 
-Open the app, then drag a leaf photo onto the window or click **Fotoğraf seç** (Choose photo; `Ctrl+O`). JPEG, PNG, WebP and BMP files up to 25 MB are accepted. Good photos show one leaf, close up, sharp and evenly lit, with a plain background if possible.
+**Language.** The app speaks Turkish and English. The installed app uses the language chosen on the installer's first page; the portable .exe and the source version follow the display language of the computer (Turkish for Turkish Windows, English otherwise). `--lang en` or `--lang tr` on the command line overrides both.
+
+Open the app, then drag a leaf photo onto the window or click **Choose photo** (`Ctrl+O`). JPEG, PNG, WebP and BMP files up to 25 MB are accepted. Good photos show one leaf, close up, sharp and evenly lit, with a plain background if possible.
 
 **Windows warnings.** The programs are not code-signed (a certificate costs money that a student project does not have). Because of that:
 
 - *Microsoft Defender SmartScreen* may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-- *Smart App Control* (Windows 11) blocks unsigned programs that it does not know yet, and offers no way to run them. On our own test laptop it blocked the installer and the portable .exe but allowed the installed app. If it blocks Yaprak Doktoru on your computer, do not turn Smart App Control off; run the app from source instead (next section).
+- *Smart App Control* (Windows 11) blocks unsigned programs that it does not know yet, and offers no way to run them. On our own test laptop it blocked the installer and the portable .exe; it allowed the app folder of version 1.0.0 but not that of 1.1.0, because every new build is judged again. If it blocks Yaprak Doktoru on your computer, do not turn Smart App Control off; run the app from source instead (next section).
 
 ## Run from source (Windows, macOS, Linux)
 
@@ -95,9 +97,9 @@ Notes for macOS and Linux:
 - **Python 3.13:** on macOS from [python.org](https://www.python.org/downloads/) or Homebrew (`brew install python@3.13`); on Linux from your distribution's packages or a tool such as pyenv.
 - **Linux:** if Qt reports that it *could not load the Qt platform plugin "xcb"*, install the missing system library, on Debian or Ubuntu with `sudo apt install libxcb-cursor0`.
 - If pip cannot find one of the pinned versions for your system, install the newest versions instead: `.venv-app/bin/python -m pip install onnxruntime PySide6-Essentials numpy pillow`.
-- `app/main.py --selftest` checks the models without opening a window; exit code 0 means everything works.
+- `app/main.py --selftest` checks the models and both languages without opening a window; exit code 0 means everything works.
 
-Security tests (18 tests), on any system:
+Tests (31: 18 security tests and 13 language tests), on any system:
 
 ```powershell
 cd app
@@ -113,10 +115,10 @@ On macOS and Linux the last line is `../.venv-app/bin/python -m unittest discove
 .venv-app\Scripts\python.exe -X utf8 scripts\third_party_notices.py
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build packaging\yaprak_doktoru.spec
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\onedir packaging\yaprak_doktoru.spec -- --onedir
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.0.0 packaging\installer.iss
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.1.0 packaging\installer.iss
 ```
 
-The lines make, in order: the license notices, the portable `dist\YaprakDoktoru.exe`, the app folder `dist\YaprakDoktoru\`, and the installer `dist\YaprakDoktoru-1.0.0-Setup.exe` (needs [Inno Setup 6](https://jrsoftware.org/isinfo.php)). A macOS or Linux package could be built with PyInstaller on that system; we have not done or tested this.
+The lines make, in order: the license notices, the portable `dist\YaprakDoktoru.exe`, the app folder `dist\YaprakDoktoru\`, and the installer `dist\YaprakDoktoru-1.1.0-Setup.exe` (needs [Inno Setup 6](https://jrsoftware.org/isinfo.php)). A macOS or Linux package could be built with PyInstaller on that system; we have not done or tested this.
 
 ## Reproduce the training
 
@@ -154,20 +156,21 @@ All random operations use fixed seeds. The split lists, tables and figures are s
 
 **Training.** The final models learn from PlantVillage and from real photos at the same time: PlantDoc training photos and Indonesian potato field photos make up about 30 % of each batch, and 65 % of PlantVillage leaves are cut out and pasted onto real field backgrounds. Training photos are also randomly turned, mirrored, cropped, tilted, recoloured and blurred. The best epoch is chosen by the average of the laboratory and real-photo validation scores. MobileNetV2 and EfficientNet-B0 start from ImageNet weights (transfer learning); the simple CNN starts from random weights.
 
-**App.** The trained models are converted to ONNX. Image normalisation and softmax are inside the ONNX graph, so the app only resizes the photo to 224 × 224 pixels and runs it with ONNX Runtime on the CPU. The PyTorch and ONNX versions give the same answer on 5,566 validation photos for EfficientNet-B0 (one difference in 5,566 for each of the other two). The app (PySide6) shows the top result with its probability, the threshold line, the next two guesses and the disease information from `app/info/disease_info.csv`. That table contains no pesticide names or doses; every row lists its sources (`app/info/disease_sources.csv`).
+**App.** The trained models are converted to ONNX. Image normalisation and softmax are inside the ONNX graph, so the app only resizes the photo to 224 × 224 pixels and runs it with ONNX Runtime on the CPU. The PyTorch and ONNX versions give the same answer on 5,566 validation photos for EfficientNet-B0 (one difference in 5,566 for each of the other two). The app (PySide6) shows the top result with its probability, the threshold line, the next two guesses and the disease information from `app/info/disease_info.csv` (English: `disease_info_en.csv`, a row-by-row translation). The table contains no pesticide names or doses; every row lists its sources (`app/info/disease_sources.csv`).
 
 ```
 app/
-  main.py                  start the app (--selftest: check models without a window)
+  main.py                  start the app (--selftest: check models without a window; --lang en|tr)
   yaprak_doktoru/
     image_guard.py         opens a photo safely or rejects it
     model_store.py         reads models.json, checks fingerprints, opens ONNX models
     predictor.py           photo -> top 3 guesses + "recognised or not"
+    i18n.py                interface texts in Turkish and English, language choice
     disease_info.py        disease descriptions and sources
     ui/                    window, widgets, colours
   models/models.json       class list, model files, SHA-256, thresholds
-  info/                    disease table and sources (Turkish)
-  tests/test_security.py
+  info/                    disease table (Turkish and English) and sources
+  tests/                   security and language tests
 scripts/                   data preparation, training, testing, export
 src/                       shared training code (datasets, models)
 results/                   tables, figures and test results

@@ -53,17 +53,19 @@ Uygulama varsayılan olarak EfficientNet-B0'ı kullanır; diğer iki model menü
 
 | Dosya | Nedir |
 |---|---|
-| `YaprakDoktoru-1.0.0-Setup.exe` (önerilen) | Kurulum sihirbazı: kurulum bitene kadar **İleri**'ye basın. Uygulamayı kendi kullanıcı klasörünüze kurar (yönetici izni gerekmez), Başlat menüsüne ve kutucuk işaretli kalırsa masaüstüne ekler. *Ayarlar → Uygulamalar*'dan kaldırılabilir. Uygulama bir saniyeden kısa sürede açılır. |
+| `YaprakDoktoru-1.1.0-Setup.exe` (önerilen) | Kurulum sihirbazı: kurulum bitene kadar **İleri**'ye basın. Uygulamayı kendi kullanıcı klasörünüze kurar (yönetici izni gerekmez), Başlat menüsüne ve kutucuk işaretli kalırsa masaüstüne ekler. *Ayarlar → Uygulamalar*'dan kaldırılabilir. Uygulama bir saniyeden kısa sürede açılır. |
 | `YaprakDoktoru.exe` | Taşınabilir tek dosya: kurulum yok, çift tıklamak yeter. Her açılışta kendini geçici bir klasöre açtığı için daha yavaş açılır (yaklaşık 2-5 saniye). |
 
-Aynı sayfadaki `SHA256SUMS.txt`, her dosyanın SHA-256 özetini listeler. İndirdiğiniz dosyayı denetlemek için PowerShell'de `Get-FileHash .\YaprakDoktoru-1.0.0-Setup.exe` çalıştırın ve sonucu listeyle karşılaştırın.
+Aynı sayfadaki `SHA256SUMS.txt`, her dosyanın SHA-256 özetini listeler. İndirdiğiniz dosyayı denetlemek için PowerShell'de `Get-FileHash .\YaprakDoktoru-1.1.0-Setup.exe` çalıştırın ve sonucu listeyle karşılaştırın.
+
+**Dil.** Uygulama Türkçe ve İngilizce kullanılabilir. Kurulan uygulama, kurulumun ilk ekranında seçilen dili kullanır; taşınabilir .exe ve kaynak koddan çalışan sürüm bilgisayarın görüntü dilini izler (Windows Türkçeyse Türkçe, değilse İngilizce). Komut satırında `--lang tr` ya da `--lang en` verilirse bu seçim geçerli olur.
 
 Uygulamayı açın, yaprak fotoğrafını pencereye sürükleyip bırakın ya da **Fotoğraf seç** düğmesine basın (`Ctrl+O`). 25 MB'a kadar JPEG, PNG, WebP ve BMP dosyaları kabul edilir. İyi fotoğraf: tek yaprak, yakından, net ve eşit ışıkla; mümkünse sade bir arka planla.
 
 **Windows uyarıları.** Programlar dijital olarak imzalı değil (imza sertifikası ücretli, öğrenci projesinin bütçesi yok). Bu yüzden:
 
 - *Microsoft Defender SmartScreen* "Windows bilgisayarınızı korudu" uyarısı gösterebilir. **Ek bilgi**, ardından **Yine de çalıştır**'a basın.
-- *Akıllı Uygulama Denetimi* (Windows 11) henüz tanımadığı imzasız programları engeller ve çalıştırma seçeneği sunmaz. Bizim deneme bilgisayarımızda kurulum dosyasını ve taşınabilir .exe'yi engelledi, kurulmuş uygulamaya izin verdi. Sizin bilgisayarınızda Yaprak Doktoru'nu engellerse Akıllı Uygulama Denetimi'ni kapatmayın; uygulamayı kaynak koddan çalıştırın (sonraki bölüm).
+- *Akıllı Uygulama Denetimi* (Windows 11) henüz tanımadığı imzasız programları engeller ve çalıştırma seçeneği sunmaz. Bizim deneme bilgisayarımızda kurulum dosyasını ve taşınabilir .exe'yi engelledi; 1.0.0 sürümünün uygulama klasörüne izin verdi, 1.1.0'ınkine vermedi, çünkü her yeni derlemeyi yeniden değerlendiriyor. Sizin bilgisayarınızda Yaprak Doktoru'nu engellerse Akıllı Uygulama Denetimi'ni kapatmayın; uygulamayı kaynak koddan çalıştırın (sonraki bölüm).
 
 ## Kaynak koddan çalıştırma (Windows, macOS, Linux)
 
@@ -95,9 +97,9 @@ macOS ve Linux için notlar:
 - **Python 3.13:** macOS'ta [python.org](https://www.python.org/downloads/) ya da Homebrew'dan (`brew install python@3.13`); Linux'ta dağıtımın paketlerinden ya da pyenv gibi bir araçla.
 - **Linux:** Qt *could not load the Qt platform plugin "xcb"* hatası verirse eksik sistem kütüphanesini kurun; Debian ve Ubuntu'da `sudo apt install libxcb-cursor0`.
 - pip sabitlenmiş sürümlerden birini sisteminiz için bulamazsa en yeni sürümleri kurun: `.venv-app/bin/python -m pip install onnxruntime PySide6-Essentials numpy pillow`.
-- `app/main.py --selftest` pencere açmadan modelleri sınar; çıkış kodu 0 ise her şey çalışıyor demektir.
+- `app/main.py --selftest` pencere açmadan modelleri ve iki dili sınar; çıkış kodu 0 ise her şey çalışıyor demektir.
 
-Güvenlik testleri (18 test), her sistemde:
+Testler (31 test: 18 güvenlik, 13 dil testi), her sistemde:
 
 ```powershell
 cd app
@@ -113,10 +115,10 @@ macOS ve Linux'ta son satır `../.venv-app/bin/python -m unittest discover -s te
 .venv-app\Scripts\python.exe -X utf8 scripts\third_party_notices.py
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build packaging\yaprak_doktoru.spec
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\onedir packaging\yaprak_doktoru.spec -- --onedir
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.0.0 packaging\installer.iss
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.1.0 packaging\installer.iss
 ```
 
-Satırlar sırasıyla şunları üretir: lisans bildirimleri, taşınabilir `dist\YaprakDoktoru.exe`, uygulama klasörü `dist\YaprakDoktoru\` ve kurulum dosyası `dist\YaprakDoktoru-1.0.0-Setup.exe` ([Inno Setup 6](https://jrsoftware.org/isinfo.php) gerekir). macOS ya da Linux paketi o sistemin üzerinde PyInstaller ile oluşturulabilir; bunu yapmadık ve denemedik.
+Satırlar sırasıyla şunları üretir: lisans bildirimleri, taşınabilir `dist\YaprakDoktoru.exe`, uygulama klasörü `dist\YaprakDoktoru\` ve kurulum dosyası `dist\YaprakDoktoru-1.1.0-Setup.exe` ([Inno Setup 6](https://jrsoftware.org/isinfo.php) gerekir). macOS ya da Linux paketi o sistemin üzerinde PyInstaller ile oluşturulabilir; bunu yapmadık ve denemedik.
 
 ## Eğitimi yeniden üretme
 
@@ -154,20 +156,21 @@ Tüm rastgele işlemler sabit seed kullanır. Bölme listeleri, tablolar ve graf
 
 **Eğitim.** Son modeller laboratuvar ve gerçek fotoğraflardan aynı anda öğreniyor: PlantDoc eğitim fotoğrafları ve Endonezya tarla patates fotoğrafları her yığının (batch) ortalama %30'unu oluşturuyor; PlantVillage yapraklarının %65'i arka planından ayrılıp gerçek tarla görüntülerinin üstüne yapıştırılıyor. Eğitim fotoğrafları ayrıca rastgele döndürülüyor, aynalanıyor, kırpılıyor, eğiliyor, renkleri değiştiriliyor ve bulanıklaştırılıyor. En iyi tur, laboratuvar ve gerçek fotoğraf doğrulama skorlarının ortalamasına göre seçiliyor. MobileNetV2 ve EfficientNet-B0 ImageNet ağırlıklarıyla başlıyor (transfer öğrenme, yani başka bir veri setinde öğrenilmiş bilgiyi kullanma); basit CNN rastgele ağırlıklarla başlıyor.
 
-**Uygulama.** Eğitilen modeller ONNX biçimine çevrildi. Görüntü normalleştirme ve softmax (puanları olasılığa çevirme) ONNX dosyasının içinde; uygulama fotoğrafı yalnızca 224 × 224 piksele küçültüp ONNX Runtime ile işlemcide çalıştırıyor. PyTorch ve ONNX sürümleri EfficientNet-B0'da 5.566 doğrulama fotoğrafının hepsinde aynı cevabı veriyor (diğer iki modelde 5.566'da birer fark var). Uygulama (PySide6) en olası sonucu olasılığıyla, eşik çizgisini, sonraki iki tahmini ve `app/info/disease_info.csv` tablosundaki hastalık bilgisini gösteriyor. Bu tabloda ilaç adı ya da doz yok; her satırın kaynağı `app/info/disease_sources.csv` dosyasında.
+**Uygulama.** Eğitilen modeller ONNX biçimine çevrildi. Görüntü normalleştirme ve softmax (puanları olasılığa çevirme) ONNX dosyasının içinde; uygulama fotoğrafı yalnızca 224 × 224 piksele küçültüp ONNX Runtime ile işlemcide çalıştırıyor. PyTorch ve ONNX sürümleri EfficientNet-B0'da 5.566 doğrulama fotoğrafının hepsinde aynı cevabı veriyor (diğer iki modelde 5.566'da birer fark var). Uygulama (PySide6) en olası sonucu olasılığıyla, eşik çizgisini, sonraki iki tahmini ve `app/info/disease_info.csv` tablosundaki hastalık bilgisini gösteriyor (İngilizcesi `disease_info_en.csv`, satır satır çeviri). Bu tabloda ilaç adı ya da doz yok; her satırın kaynağı `app/info/disease_sources.csv` dosyasında.
 
 ```
 app/
-  main.py                  uygulamayı başlatır (--selftest: pencere açmadan modelleri sınar)
+  main.py                  uygulamayı başlatır (--selftest: pencere açmadan modelleri sınar; --lang tr|en)
   yaprak_doktoru/
     image_guard.py         fotoğrafı güvenli biçimde açar ya da reddeder
     model_store.py         models.json'ı okur, parmak izlerini denetler, ONNX modellerini açar
     predictor.py           fotoğraf -> ilk 3 tahmin + "tanındı mı"
+    i18n.py                Türkçe ve İngilizce arayüz metinleri, dil seçimi
     disease_info.py        hastalık açıklamaları ve kaynakları
     ui/                    pencere, bileşenler, renkler
   models/models.json       sınıf listesi, model dosyaları, SHA-256, eşikler
-  info/                    hastalık tablosu ve kaynaklar
-  tests/test_security.py
+  info/                    hastalık tablosu (Türkçe ve İngilizce) ve kaynaklar
+  tests/                   güvenlik ve dil testleri
 scripts/                   veri hazırlama, eğitim, test, dışa aktarma
 src/                       ortak eğitim kodu (veri setleri, modeller)
 results/                   tablolar, grafikler ve test sonuçları
