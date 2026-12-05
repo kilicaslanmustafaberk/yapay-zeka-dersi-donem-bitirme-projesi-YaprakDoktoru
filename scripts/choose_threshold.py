@@ -44,7 +44,7 @@ import numpy as np  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.models import MODEL_NAMES  # noqa: E402
-from src.plantvillage import RESULTS_DIR  # noqa: E402
+from src.plantvillage import PROJECT_ROOT, RESULTS_DIR  # noqa: E402
 
 SCORES = ("max_prob", "margin", "certainty")
 SCORE_TR = {"max_prob": "En yüksek olasılık", "margin": "İlk iki tahmin farkı", "certainty": "Entropiye göre kesinlik"}
@@ -129,6 +129,15 @@ def at(score: np.ndarray, right: np.ndarray, threshold: float | None) -> dict:
             "accuracy": round(float(right[accepted].mean()), 4) if accepted.any() else None}
 
 
+def shown(path: Path) -> str:
+    """Path as written in thresholds.json: relative to the project folder when possible,
+    so the file holds no personal folder names and reads the same on every computer."""
+    try:
+        return str(path.resolve().relative_to(PROJECT_ROOT))
+    except ValueError:
+        return str(path)
+
+
 def main() -> None:
     args = parse_args()
     stage_dir = args.out_dir / f"stage_{args.stage}"
@@ -141,9 +150,9 @@ def main() -> None:
         val_s = scores(val_probs)
         chk_s = scores(chk_probs) if checks else None
 
-        result = {"model": name, "validation_files": [str(fill(t)) for t in args.val],
+        result = {"model": name, "validation_files": [shown(fill(t)) for t in args.val],
                   "validation_photos": len(val_right), "validation_accuracy": round(float(val_right.mean()), 4),
-                  "check_files": [str(c) for c in checks], "scores": {}}
+                  "check_files": [shown(c) for c in checks], "scores": {}}
         for sc in SCORES:
             entry = {"auroc_validation": round(auroc(val_s[sc], val_right), 4), "targets": {}}
             if checks:

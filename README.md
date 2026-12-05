@@ -17,8 +17,8 @@ This is the term project of the Artificial Intelligence course (Yapay Zekâ, ins
 ## Contents
 
 - [Results](#results)
-- [Download and run](#download-and-run)
-- [Run from source](#run-from-source)
+- [Download and run (Windows)](#download-and-run-windows)
+- [Run from source (Windows, macOS, Linux)](#run-from-source-windows-macos-linux)
 - [Reproduce the training](#reproduce-the-training)
 - [How it works](#how-it-works)
 - [Security](#security)
@@ -47,48 +47,76 @@ What the numbers mean:
 
 The app uses EfficientNet-B0 by default; the other two models can be chosen from a menu.
 
-## Download and run
+## Download and run (Windows)
 
-The Windows app (`YaprakDoktoru.exe`, one file, about 78 MB) and the three ONNX models are published on the [Releases](https://github.com/kilicaslanmustafaberk/yapay-zeka-dersi-donem-bitirme-projesi-YaprakDoktoru/releases) page with their SHA-256 checksums. Nothing has to be installed. The app works offline and never connects to the internet.
+The [Releases](https://github.com/kilicaslanmustafaberk/yapay-zeka-dersi-donem-bitirme-projesi-YaprakDoktoru/releases) page has two downloads for 64-bit Windows 10 and 11. Both contain the three models; nothing else is needed, and the app never connects to the internet.
 
-Open the app, then drag a leaf photo onto the window or click **Fotoğraf seç** (Choose photo; `Ctrl+O`). JPEG, PNG, WebP and BMP files up to 25 MB are accepted.
+| File | What it is |
+|---|---|
+| `YaprakDoktoru-1.0.0-Setup.exe` (recommended) | Installer: click **Next** until it is installed. It puts the app in your own user folder (no administrator rights needed), adds it to the Start menu and, if you leave the box ticked, to the desktop. Remove it from *Settings → Apps*. The app opens in under a second. |
+| `YaprakDoktoru.exe` | Portable single file: nothing is installed, just double-click it. It unpacks itself at every start, so it opens more slowly (about 2–5 seconds). |
 
-**Windows warnings.** The .exe is not code-signed (a certificate costs money that a student project does not have). Because of that:
+`SHA256SUMS.txt` on the same page lists the SHA-256 checksum of every file. To check a download, run `Get-FileHash .\YaprakDoktoru-1.0.0-Setup.exe` in PowerShell and compare the result with the list.
+
+Open the app, then drag a leaf photo onto the window or click **Fotoğraf seç** (Choose photo; `Ctrl+O`). JPEG, PNG, WebP and BMP files up to 25 MB are accepted. Good photos show one leaf, close up, sharp and evenly lit, with a plain background if possible.
+
+**Windows warnings.** The programs are not code-signed (a certificate costs money that a student project does not have). Because of that:
 
 - *Microsoft Defender SmartScreen* may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-- On computers where *Smart App Control* is on, Windows blocks unsigned programs and offers no way to run them. Do not turn Smart App Control off for this app; run it from source instead (next section).
+- *Smart App Control* (Windows 11) blocks unsigned programs that it does not know yet, and offers no way to run them. On our own test laptop it blocked the installer and the portable .exe but allowed the installed app. If it blocks Yaprak Doktoru on your computer, do not turn Smart App Control off; run the app from source instead (next section).
 
-Good photos: one leaf, close up, sharp and evenly lit, with a plain background if possible.
+## Run from source (Windows, macOS, Linux)
 
-## Run from source
+**There is no ready-made package for macOS or Linux.** The installer and the .exe are Windows programs, and PyInstaller can only build a package for the system it runs on. On macOS and Linux, run the app from source. You need Python 3.13 and about 300 MB of free disk space.
 
-Requirements: Windows (tested on Windows 11), Python 3.13.
+1. Get the code: **Code → Download ZIP** on GitHub, or `git clone` the repository.
+2. Download `efficientnet_b0.onnx`, `mobilenet_v2.onnx` and `simple_cnn.onnx` from the Releases page into `app/models/` (next to `models.json`). The models are not in the Git repository because of their size. The app checks every model file against the SHA-256 fingerprint in `models.json` and refuses a file that does not match.
+3. Create an environment, install the packages and start the app.
+
+Windows (PowerShell):
 
 ```powershell
 py -3.13 -m venv .venv-app
 .venv-app\Scripts\python.exe -m pip install -r requirements-app.txt
-```
-
-Download the three `.onnx` files from the Releases page into `app\models\` (next to `models.json`). The app checks every model file against the SHA-256 fingerprint in `models.json` and refuses a file that does not match.
-
-```powershell
 .venv-app\Scripts\python.exe app\main.py
 ```
 
-Security tests (18 tests):
+macOS and Linux (Terminal):
+
+```bash
+python3.13 -m venv .venv-app
+.venv-app/bin/python -m pip install -r requirements-app.txt
+.venv-app/bin/python app/main.py
+```
+
+Notes for macOS and Linux:
+
+- **Not tested.** We tested the app on Windows 11 only. Qt (PySide6), ONNX Runtime, NumPy and Pillow all support macOS and Linux, and the few Windows-only lines of the app (DLL search hardening, taskbar grouping) are skipped on other systems, so it should work. If it does not, please open an issue.
+- **Python 3.13:** on macOS from [python.org](https://www.python.org/downloads/) or Homebrew (`brew install python@3.13`); on Linux from your distribution's packages or a tool such as pyenv.
+- **Linux:** if Qt reports that it *could not load the Qt platform plugin "xcb"*, install the missing system library, on Debian or Ubuntu with `sudo apt install libxcb-cursor0`.
+- If pip cannot find one of the pinned versions for your system, install the newest versions instead: `.venv-app/bin/python -m pip install onnxruntime PySide6-Essentials numpy pillow`.
+- `app/main.py --selftest` checks the models without opening a window; exit code 0 means everything works.
+
+Security tests (18 tests), on any system:
 
 ```powershell
 cd app
 ..\.venv-app\Scripts\python.exe -m unittest discover -s tests
 ```
 
-Build the .exe yourself:
+On macOS and Linux the last line is `../.venv-app/bin/python -m unittest discover -s tests`.
+
+### Build the Windows packages yourself
 
 ```powershell
+.venv-app\Scripts\python.exe -m pip install -r requirements-build.txt
+.venv-app\Scripts\python.exe -X utf8 scripts\third_party_notices.py
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build packaging\yaprak_doktoru.spec
+.venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\onedir packaging\yaprak_doktoru.spec -- --onedir
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.0.0 packaging\installer.iss
 ```
 
-**Other operating systems.** The app is written in Python with Qt (PySide6) and ONNX Runtime, which all run on macOS and Linux, and the Windows-specific code is skipped on other systems. Running from source there should work but has not been tested. The .exe is Windows-only; a macOS or Linux package would have to be built on that system.
+The lines make, in order: the license notices, the portable `dist\YaprakDoktoru.exe`, the app folder `dist\YaprakDoktoru\`, and the installer `dist\YaprakDoktoru-1.0.0-Setup.exe` (needs [Inno Setup 6](https://jrsoftware.org/isinfo.php)). A macOS or Linux package could be built with PyInstaller on that system; we have not done or tested this.
 
 ## Reproduce the training
 
@@ -104,7 +132,7 @@ The datasets are not stored in this repository. Scripts download them into `data
 
 | Script | What it does |
 |---|---|
-| `scripts/download_plantvillage.py` | PlantVillage colour images of the 27 classes (about 520 MB, needs Git; pinned to one commit) |
+| `scripts/download_plantvillage.py` | PlantVillage photos of the 27 classes, in colour and with the background removed (about 1 GB, needs Git; pinned to one commit) |
 | `scripts/download_plantdoc.py` | PlantDoc photos of the matching classes |
 | `scripts/prepare_external.py --download` | Indonesian potato and Bangladeshi tomato datasets (Mendeley Data) |
 
@@ -118,7 +146,7 @@ Then the steps, in order (each script explains its options at the top of the fil
 6. **Final test, once:** `evaluate_B.py`, then `error_analysis.py --stage B`
 7. **Export for the app:** `export_onnx.py` (writes the ONNX files and `models.json`)
 
-All random operations use fixed seeds. The split lists, tables and figures are saved under `results/` and are part of the repository.
+All random operations use fixed seeds. The split lists, tables and figures are saved under `results/` and are part of the repository. The training curves and settings of every run are in `results/runs/<run>/<model>_seed<seed>/` (`curves.png`, `history.csv`, `config.json`). The training scripts were written for and run on Windows.
 
 ## How it works
 
@@ -143,7 +171,7 @@ app/
 scripts/                   data preparation, training, testing, export
 src/                       shared training code (datasets, models)
 results/                   tables, figures and test results
-packaging/                 PyInstaller recipe and file version info
+packaging/                 PyInstaller and installer recipes, license notices
 ```
 
 ## Security
@@ -165,7 +193,7 @@ The tests in `app/tests/test_security.py` check these rules.
 - Some leaves in PlantVillage may carry wrong labels. One tomato leaf group labelled "yellow leaf curl virus" is predicted as "bacterial spot" by all three models; this was not confirmed and the photos were not removed.
 - About 2 % of the PlantVillage test photos still have a very similar photo in the training set. On those photos EfficientNet-B0 is correct 100 % of the time, against 98.6 % on the rest, so the effect on the overall score is small.
 - The potato test score (99 %) is high because the potato test photos come from the same source as the potato training photos; it is not a general result.
-- The .exe is unsigned (see [Download and run](#download-and-run)).
+- The .exe is unsigned (see [Download and run](#download-and-run-windows)).
 
 ## Licenses
 
@@ -178,6 +206,7 @@ The tests in `app/tests/test_security.py` check these rules.
   - High-resolution tomato leaf images from Bangladesh, Mendeley Data, v1, 2025, doi:10.17632/74zvtzx9pr.1. CC BY 4.0.
 - **Pretrained weights:** MobileNetV2 and EfficientNet-B0 start from the ImageNet weights shipped with torchvision (BSD-3-Clause). The torchvision documentation notes that pretrained weights may carry terms of the dataset they were trained on.
 - **Screenshots** in `docs/screenshots/` show photos from the PlantDoc test set (CC BY 4.0).
+- **Third-party software inside the Windows programs:** Python, Qt / PySide6, ONNX Runtime, NumPy and Pillow, each under its own license. All license texts are in [packaging/THIRD_PARTY_NOTICES.txt](packaging/THIRD_PARTY_NOTICES.txt), which is also installed next to the app.
 - **Libraries:** PyTorch and torchvision (BSD-3-Clause), ONNX Runtime (MIT), PySide6 / Qt (LGPL-3.0), Pillow (MIT-CMU), NumPy (BSD-3-Clause), PyInstaller (GPL-2.0 with an exception that allows distributing the built programs).
 
 ## Team

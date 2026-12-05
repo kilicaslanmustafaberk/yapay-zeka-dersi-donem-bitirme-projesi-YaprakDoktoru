@@ -1,12 +1,12 @@
 {
   "model": "efficientnet_b0",
   "validation_files": [
-    "C:\\Users\\Berk\\Desktop\\yaprak-doktoru\\results\\eval\\stage_A\\efficientnet_b0_seed42\\predictions_val.csv"
+    "results\\eval\\stage_A\\efficientnet_b0_seed42\\predictions_val.csv"
   ],
   "validation_photos": 3430,
   "validation_accuracy": 0.9933,
   "check_files": [
-    "C:\\Users\\Berk\\Desktop\\yaprak-doktoru\\results\\eval\\stage_A\\plantdoc\\efficientnet_b0_seed42\\predictions.csv"
+    "results\\eval\\stage_A\\plantdoc\\efficientnet_b0_seed42\\predictions.csv"
   ],
   "scores": {
     "max_prob": {

@@ -256,7 +256,9 @@ def main() -> None:
     ckpt_dir = args.checkpoints_dir / stage_dir / name
     run_dir.mkdir(parents=True, exist_ok=True)
     ckpt_dir.mkdir(parents=True, exist_ok=True)
-    config = {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()}
+    # folders relative to the project folder: no personal folder names in results/runs
+    config = {k: (v.resolve().relative_to(PROJECT_ROOT).as_posix() if v.resolve().is_relative_to(PROJECT_ROOT)
+                  else str(v)) if isinstance(v, Path) else v for k, v in vars(args).items()}
     config.update(classes=classes, train_images=len(pv_items), val_images=len(val_samples),
                   real_train_images=len(pd_items), real_val_images=len(pd_val_samples),
                   best_epoch_chosen_by=(("real-life validation macro F1" if args.select_by == "real" else

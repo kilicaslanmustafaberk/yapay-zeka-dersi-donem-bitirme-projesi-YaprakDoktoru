@@ -24,6 +24,8 @@ while IFS= read -r -d '' path; do
             echo "BLOCKED: dataset folder: $path" >&2; echo x ;;
         .venv/*|venv/*|env/*)
             echo "BLOCKED: virtual environment: $path" >&2; echo x ;;
+        results/runs/*/history.csv|results/runs/*/curves.png|results/runs/*/config.json)
+            ;;  # training curves and settings: allowed (team decision, 5 Dec 2026)
         checkpoints/*|*/checkpoints/*|runs/*|*/runs/*)
             echo "BLOCKED: training output: $path" >&2; echo x ;;
         *.pt|*.pth|*.ckpt|*.onnx)

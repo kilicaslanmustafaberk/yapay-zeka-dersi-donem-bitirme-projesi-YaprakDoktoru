@@ -1,15 +1,29 @@
 # PyInstaller recipe for the Windows .exe (step 8.1).
 #
 # Build (app environment, from the project folder):
-#     .venv-app\Scripts\pyinstaller.exe --noconfirm --clean packaging\yaprak_doktoru.spec
+#     .venv-app\Scripts\python.exe -m pip install -r requirements-build.txt
+#     .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build packaging\yaprak_doktoru.spec
+# ("python -m PyInstaller" rather than pyinstaller.exe: Smart App Control blocks the
+#  unsigned pyinstaller.exe launcher; python.exe is signed.)
 # Result: dist\YaprakDoktoru.exe (one file; the logo is inside the .exe)
+#
+# For the installer (step 8.3) the same recipe makes a folder instead of one file:
+#     .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\onedir packaging\yaprak_doktoru.spec -- --onedir
+# Result: dist\YaprakDoktoru\YaprakDoktoru.exe + dist\YaprakDoktoru\_internal\
+# (starts faster: nothing has to be unpacked at every start). packaging\installer.iss
+# turns this folder into YaprakDoktoru-<version>-Setup.exe.
 #
 # What goes in: the app code, the three ONNX models and their list (models.json),
 # the disease tables, the logo. Not in: PyTorch, training data, anything from ozel/.
 # UPX compression is off on purpose: compressed .exe files are flagged by
 # antivirus programs more often.
 
+import argparse
 from pathlib import Path
+
+_options = argparse.ArgumentParser()
+_options.add_argument("--onedir", action="store_true", help="a folder for the installer instead of one .exe")
+ONEDIR = _options.parse_args().onedir
 
 ROOT = Path(SPECPATH).parent
 APP = ROOT / "app"
@@ -22,6 +36,10 @@ datas = [
     (str(APP / "info" / "disease_info.csv"), "info"),
     (str(APP / "info" / "disease_sources.csv"), "info"),
     (str(APP / "assets" / "icon.ico"), "assets"),
+    # license texts travel with the program (code: MIT; Qt, Python, ONNX Runtime ...:
+    # their own licenses, collected by scripts/third_party_notices.py)
+    (str(ROOT / "LICENSE"), "licenses"),
+    (str(ROOT / "packaging" / "THIRD_PARTY_NOTICES.txt"), "licenses"),
 ]
 
 # parts of Qt and Python the app never uses (smaller .exe, less to attack)
@@ -61,12 +79,7 @@ a.binaries = [b for b in a.binaries if needed(b)]
 a.datas = [d for d in a.datas if needed(d)]
 pyz = PYZ(a.pure)
 
-exe = EXE(
-    pyz,
-    a.scripts,
-    a.binaries,
-    a.datas,
-    [],
+common = dict(
     name="YaprakDoktoru",
     icon=str(APP / "assets" / "icon.ico"),
     version=str(Path(SPECPATH) / "version_info.txt"),
@@ -75,3 +88,9 @@ exe = EXE(
     strip=False,
     debug=False,
 )
+
+if ONEDIR:
+    exe = EXE(pyz, a.scripts, [], exclude_binaries=True, **common)
+    coll = COLLECT(exe, a.binaries, a.datas, name="YaprakDoktoru", upx=False, strip=False)
+else:
+    exe = EXE(pyz, a.scripts, a.binaries, a.datas, [], **common)

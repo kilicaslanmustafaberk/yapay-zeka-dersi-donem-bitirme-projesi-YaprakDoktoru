@@ -1,12 +1,12 @@
 {
   "model": "mobilenet_v2",
   "validation_files": [
-    "C:\\Users\\Berk\\Desktop\\yaprak-doktoru\\results\\eval\\stage_A\\mobilenet_v2_seed42\\predictions_val.csv"
+    "results\\eval\\stage_A\\mobilenet_v2_seed42\\predictions_val.csv"
   ],
   "validation_photos": 3430,
   "validation_accuracy": 0.993,
   "check_files": [
-    "C:\\Users\\Berk\\Desktop\\yaprak-doktoru\\results\\eval\\stage_A\\plantdoc\\mobilenet_v2_seed42\\predictions.csv"
+    "results\\eval\\stage_A\\plantdoc\\mobilenet_v2_seed42\\predictions.csv"
   ],
   "scores": {
     "max_prob": {

@@ -14,6 +14,7 @@ import hashlib
 import hmac
 import json
 import os
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -84,6 +85,15 @@ def _threads() -> int:
     return max(1, min(4, (os.cpu_count() or 2) // 2))
 
 
+def _missing_hint() -> str:
+    """What to do when a model file is missing: the .exe carries its models inside,
+    a copy run from source needs them downloaded (they are not in the Git repository)."""
+    if getattr(sys, "frozen", False):
+        return "Uygulamayı yeniden indirin."
+    return ("Model dosyalarını projenin GitHub Releases sayfasından indirip "
+            "app/models klasörüne koyun (bkz. README).")
+
+
 def open_session(info: ModelInfo, catalog: Catalog):
     """Check the model file and open it with ONNX Runtime (CPU)."""
     import onnxruntime as ort  # imported here: the window opens before this heavy import
@@ -94,7 +104,7 @@ def open_session(info: ModelInfo, catalog: Catalog):
             raise ModelError(f"{info.title} model dosyası beklenenden büyük.")
         data = path.read_bytes()
     except OSError:
-        raise ModelError(f"{info.title} model dosyası bulunamadı. Uygulamayı yeniden kurun.") from None
+        raise ModelError(f"{info.title} model dosyası bulunamadı. {_missing_hint()}") from None
     if not hmac.compare_digest(hashlib.sha256(data).hexdigest(), info.sha256):
         raise ModelError(f"{info.title} model dosyası değiştirilmiş ya da bozuk; güvenlik için açılmadı.")
 

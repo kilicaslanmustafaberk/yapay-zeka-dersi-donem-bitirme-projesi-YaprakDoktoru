@@ -1,21 +1,18 @@
-# Yaprak Doktoru desktop app - pinned dependencies (Python 3.13, CPU only, no PyTorch)
-# Install into a separate environment so the .exe stays small:
+# Yaprak Doktoru desktop app - pinned dependencies to RUN the app (Python 3.13, CPU only, no PyTorch)
+# Windows:
 #   py -3.13 -m venv .venv-app
 #   .venv-app\Scripts\python.exe -m pip install -r requirements-app.txt
+# macOS / Linux:
+#   python3.13 -m venv .venv-app
+#   .venv-app/bin/python -m pip install -r requirements-app.txt
+# To build the Windows .exe as well, install requirements-build.txt instead.
 onnxruntime==1.32.0
 PySide6-Essentials==6.12.1
 numpy==2.5.4
 pillow==13.0.0
 
-# packaging the .exe
-pyinstaller==6.22.3
-
 # Installed automatically as dependencies (pinned for reproducibility)
-altgraph==0.17.5
 flatbuffers==25.12.19
 packaging==26.4
-pefile==2024.8.26
 protobuf==7.36.2
-pyinstaller-hooks-contrib==2026.10
-pywin32-ctypes==0.2.3
 shiboken6==6.12.1

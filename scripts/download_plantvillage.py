@@ -5,8 +5,14 @@ Commit : 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a (pinned for reproducibility)
 License: CC BY-SA 3.0 (Hughes & Salathe, arXiv:1511.08060)
 
 Only the 27 classes of this project (tomato, potato, bell pepper, apple,
-grape, corn) and the leaf grouping file are downloaded (~520 MB), using a
-partial + sparse git clone. Requires git.
+grape, corn) and the leaf grouping file are downloaded, using a partial +
+sparse git clone (about 1 GB on disk). Requires git.
+
+Two versions of each photo are downloaded:
+    raw/color       the original colour photos (the dataset the models learn from)
+    raw/segmented   the same photos with the background removed by the dataset
+                    authors; training (step 4B) pastes these leaves onto real
+                    field backgrounds
 
 Usage:
     .venv\\Scripts\\python.exe scripts\\download_plantvillage.py          # download + verify
@@ -24,6 +30,7 @@ COMMIT = "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a"
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 TARGET = PROJECT_ROOT / "data" / "PlantVillage-Dataset"
 COLOR_DIR = TARGET / "raw" / "color"
+SEGMENTED_DIR = TARGET / "raw" / "segmented"
 
 SPARSE_PATTERNS = [
     "/README.md",
@@ -35,6 +42,12 @@ SPARSE_PATTERNS = [
     "/raw/color/Apple___*/",
     "/raw/color/Grape___*/",
     "/raw/color/Corn_(maize)___*/",
+    "/raw/segmented/Tomato___*/",
+    "/raw/segmented/Potato___*/",
+    "/raw/segmented/Pepper,_bell___*/",
+    "/raw/segmented/Apple___*/",
+    "/raw/segmented/Grape___*/",
+    "/raw/segmented/Corn_(maize)___*/",
 ]
 
 # Image counts per class, counted from the repository at COMMIT.
@@ -67,6 +80,8 @@ EXPECTED_COUNTS = {
     "Corn_(maize)___Northern_Leaf_Blight": 985,
     "Corn_(maize)___healthy": 1162,
 }
+# raw/segmented has the same counts, except one extra file in the Esca folder.
+EXPECTED_SEGMENTED = dict(EXPECTED_COUNTS, **{"Grape___Esca_(Black_Measles)": 1384})
 
 
 def run(cmd: list[str], cwd: Path | None = None) -> None:
@@ -105,6 +120,15 @@ def verify() -> bool:
     if extra:
         print("Unexpected class folders:", extra)
         ok = False
+    seg_total = 0
+    for name, expected in EXPECTED_SEGMENTED.items():
+        folder = SEGMENTED_DIR / name
+        n = sum(1 for f in folder.iterdir() if f.is_file()) if folder.is_dir() else 0
+        seg_total += n
+        if n != expected:
+            print(f"segmented: {n:6d}  {name:55s} MISMATCH (expected {expected})")
+            ok = False
+    print(f"Segmented (background removed): {seg_total} images")
     leaf_map = TARGET / "leaf_grouping" / "leaf-map.json"
     print(f"leaf-map.json: {'found' if leaf_map.is_file() else 'MISSING'}")
     ok &= leaf_map.is_file()

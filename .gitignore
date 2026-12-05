@@ -16,7 +16,13 @@ datasets/
 
 # ===== Eğitim çıktıları =====
 checkpoints/
-runs/
+/runs/
+results/runs/**
+!results/runs/**/
+# training curves and settings go to GitHub (team decision, 5 Dec 2026); logs and weights do not
+!results/runs/*/*/history.csv
+!results/runs/*/*/curves.png
+!results/runs/*/*/config.json
 *.pt
 *.pth
 *.ckpt

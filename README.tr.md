@@ -17,8 +17,8 @@ Proje, Yapay Zekâ dersinin (Öğr. Gör. Güney Uğurlu) dönem projesidir. Ayn
 ## İçindekiler
 
 - [Sonuçlar](#sonuçlar)
-- [Uygulamayı indirme ve çalıştırma](#uygulamayı-indirme-ve-çalıştırma)
-- [Kaynak koddan çalıştırma](#kaynak-koddan-çalıştırma)
+- [Uygulamayı indirme ve çalıştırma (Windows)](#uygulamayı-indirme-ve-çalıştırma-windows)
+- [Kaynak koddan çalıştırma (Windows, macOS, Linux)](#kaynak-koddan-çalıştırma-windows-macos-linux)
 - [Eğitimi yeniden üretme](#eğitimi-yeniden-üretme)
 - [Nasıl çalışıyor?](#nasıl-çalışıyor)
 - [Güvenlik](#güvenlik)
@@ -47,48 +47,76 @@ Sayıların anlamı:
 
 Uygulama varsayılan olarak EfficientNet-B0'ı kullanır; diğer iki model menüden seçilebilir.
 
-## Uygulamayı indirme ve çalıştırma
+## Uygulamayı indirme ve çalıştırma (Windows)
 
-Windows uygulaması (`YaprakDoktoru.exe`, tek dosya, yaklaşık 78 MB) ve üç ONNX modeli, SHA-256 özetleriyle birlikte [Releases](https://github.com/kilicaslanmustafaberk/yapay-zeka-dersi-donem-bitirme-projesi-YaprakDoktoru/releases) sayfasında. Kurulum gerekmez. Uygulama internet olmadan çalışır ve hiçbir zaman internete bağlanmaz.
+[Releases](https://github.com/kilicaslanmustafaberk/yapay-zeka-dersi-donem-bitirme-projesi-YaprakDoktoru/releases) sayfasında 64 bit Windows 10 ve 11 için iki dosya var. İkisinde de üç model hazır; başka bir şey gerekmez ve uygulama hiçbir zaman internete bağlanmaz.
 
-Uygulamayı açın, yaprak fotoğrafını pencereye sürükleyip bırakın ya da **Fotoğraf seç** düğmesine basın (`Ctrl+O`). 25 MB'a kadar JPEG, PNG, WebP ve BMP dosyaları kabul edilir.
+| Dosya | Nedir |
+|---|---|
+| `YaprakDoktoru-1.0.0-Setup.exe` (önerilen) | Kurulum sihirbazı: kurulum bitene kadar **İleri**'ye basın. Uygulamayı kendi kullanıcı klasörünüze kurar (yönetici izni gerekmez), Başlat menüsüne ve kutucuk işaretli kalırsa masaüstüne ekler. *Ayarlar → Uygulamalar*'dan kaldırılabilir. Uygulama bir saniyeden kısa sürede açılır. |
+| `YaprakDoktoru.exe` | Taşınabilir tek dosya: kurulum yok, çift tıklamak yeter. Her açılışta kendini geçici bir klasöre açtığı için daha yavaş açılır (yaklaşık 2-5 saniye). |
 
-**Windows uyarıları.** .exe dosyası dijital olarak imzalı değil (imza sertifikası ücretli, öğrenci projesinin bütçesi yok). Bu yüzden:
+Aynı sayfadaki `SHA256SUMS.txt`, her dosyanın SHA-256 özetini listeler. İndirdiğiniz dosyayı denetlemek için PowerShell'de `Get-FileHash .\YaprakDoktoru-1.0.0-Setup.exe` çalıştırın ve sonucu listeyle karşılaştırın.
+
+Uygulamayı açın, yaprak fotoğrafını pencereye sürükleyip bırakın ya da **Fotoğraf seç** düğmesine basın (`Ctrl+O`). 25 MB'a kadar JPEG, PNG, WebP ve BMP dosyaları kabul edilir. İyi fotoğraf: tek yaprak, yakından, net ve eşit ışıkla; mümkünse sade bir arka planla.
+
+**Windows uyarıları.** Programlar dijital olarak imzalı değil (imza sertifikası ücretli, öğrenci projesinin bütçesi yok). Bu yüzden:
 
 - *Microsoft Defender SmartScreen* "Windows bilgisayarınızı korudu" uyarısı gösterebilir. **Ek bilgi**, ardından **Yine de çalıştır**'a basın.
-- *Akıllı Uygulama Denetimi* açık olan bilgisayarlarda Windows imzasız programları engeller ve çalıştırma seçeneği sunmaz. Bu uygulama için Akıllı Uygulama Denetimi'ni kapatmayın; uygulamayı kaynak koddan çalıştırın (sonraki bölüm).
+- *Akıllı Uygulama Denetimi* (Windows 11) henüz tanımadığı imzasız programları engeller ve çalıştırma seçeneği sunmaz. Bizim deneme bilgisayarımızda kurulum dosyasını ve taşınabilir .exe'yi engelledi, kurulmuş uygulamaya izin verdi. Sizin bilgisayarınızda Yaprak Doktoru'nu engellerse Akıllı Uygulama Denetimi'ni kapatmayın; uygulamayı kaynak koddan çalıştırın (sonraki bölüm).
 
-İyi fotoğraf: tek yaprak, yakından, net ve eşit ışıkla; mümkünse sade bir arka planla.
+## Kaynak koddan çalıştırma (Windows, macOS, Linux)
 
-## Kaynak koddan çalıştırma
+**macOS ve Linux için hazır paket yok.** Kurulum dosyası ve .exe Windows programlarıdır; PyInstaller yalnızca üzerinde çalıştığı sistem için paket üretebilir. macOS ve Linux'ta uygulama kaynak koddan çalıştırılır. Python 3.13 ve yaklaşık 300 MB boş disk alanı gerekir.
 
-Gerekenler: Windows (Windows 11'de denendi), Python 3.13.
+1. Kodu alın: GitHub'da **Code → Download ZIP**, ya da depoyu `git clone` ile indirin.
+2. `efficientnet_b0.onnx`, `mobilenet_v2.onnx` ve `simple_cnn.onnx` dosyalarını Releases sayfasından `app/models/` klasörüne (`models.json`'ın yanına) indirin. Modeller büyük oldukları için Git deposunda yok. Uygulama her model dosyasını `models.json`'daki SHA-256 parmak iziyle karşılaştırır, uymayan dosyayı açmaz.
+3. Ortamı oluşturun, paketleri kurun ve uygulamayı başlatın.
+
+Windows (PowerShell):
 
 ```powershell
 py -3.13 -m venv .venv-app
 .venv-app\Scripts\python.exe -m pip install -r requirements-app.txt
-```
-
-Üç `.onnx` dosyasını Releases sayfasından `app\models\` klasörüne (`models.json`'ın yanına) indirin. Uygulama her model dosyasını `models.json`'daki SHA-256 parmak iziyle karşılaştırır, uymayan dosyayı açmaz.
-
-```powershell
 .venv-app\Scripts\python.exe app\main.py
 ```
 
-Güvenlik testleri (18 test):
+macOS ve Linux (Terminal):
+
+```bash
+python3.13 -m venv .venv-app
+.venv-app/bin/python -m pip install -r requirements-app.txt
+.venv-app/bin/python app/main.py
+```
+
+macOS ve Linux için notlar:
+
+- **Denenmedi.** Uygulamayı yalnızca Windows 11'de denedik. Qt (PySide6), ONNX Runtime, NumPy ve Pillow macOS ve Linux'u destekliyor; uygulamanın Windows'a özel birkaç satırı (DLL arama güvenliği, görev çubuğu gruplaması) diğer sistemlerde atlanıyor. Bu yüzden çalışması beklenir. Çalışmazsa lütfen bir issue açın.
+- **Python 3.13:** macOS'ta [python.org](https://www.python.org/downloads/) ya da Homebrew'dan (`brew install python@3.13`); Linux'ta dağıtımın paketlerinden ya da pyenv gibi bir araçla.
+- **Linux:** Qt *could not load the Qt platform plugin "xcb"* hatası verirse eksik sistem kütüphanesini kurun; Debian ve Ubuntu'da `sudo apt install libxcb-cursor0`.
+- pip sabitlenmiş sürümlerden birini sisteminiz için bulamazsa en yeni sürümleri kurun: `.venv-app/bin/python -m pip install onnxruntime PySide6-Essentials numpy pillow`.
+- `app/main.py --selftest` pencere açmadan modelleri sınar; çıkış kodu 0 ise her şey çalışıyor demektir.
+
+Güvenlik testleri (18 test), her sistemde:
 
 ```powershell
 cd app
 ..\.venv-app\Scripts\python.exe -m unittest discover -s tests
 ```
 
-.exe dosyasını kendiniz oluşturmak için:
+macOS ve Linux'ta son satır `../.venv-app/bin/python -m unittest discover -s tests` olur.
+
+### Windows paketlerini kendiniz oluşturma
 
 ```powershell
+.venv-app\Scripts\python.exe -m pip install -r requirements-build.txt
+.venv-app\Scripts\python.exe -X utf8 scripts\third_party_notices.py
 .venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build packaging\yaprak_doktoru.spec
+.venv-app\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath dist --workpath build\onedir packaging\yaprak_doktoru.spec -- --onedir
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=1.0.0 packaging\installer.iss
 ```
 
-**Diğer işletim sistemleri.** Uygulama Python, Qt (PySide6) ve ONNX Runtime ile yazıldı; bunların hepsi macOS ve Linux'ta da çalışıyor ve Windows'a özel kod diğer sistemlerde atlanıyor. Kaynak koddan çalıştırmanın bu sistemlerde de çalışması beklenir ama denenmedi. .exe yalnızca Windows içindir; macOS ya da Linux paketi o sistemin üzerinde ayrıca oluşturulmalıdır.
+Satırlar sırasıyla şunları üretir: lisans bildirimleri, taşınabilir `dist\YaprakDoktoru.exe`, uygulama klasörü `dist\YaprakDoktoru\` ve kurulum dosyası `dist\YaprakDoktoru-1.0.0-Setup.exe` ([Inno Setup 6](https://jrsoftware.org/isinfo.php) gerekir). macOS ya da Linux paketi o sistemin üzerinde PyInstaller ile oluşturulabilir; bunu yapmadık ve denemedik.
 
 ## Eğitimi yeniden üretme
 
@@ -104,7 +132,7 @@ Veri setleri bu depoda yok. Betikler onları `data/` klasörüne indirir (Git bu
 
 | Betik | Ne yapar |
 |---|---|
-| `scripts/download_plantvillage.py` | 27 sınıfın PlantVillage renkli fotoğrafları (yaklaşık 520 MB, Git gerekir; tek bir sürüme sabitlenmiş) |
+| `scripts/download_plantvillage.py` | 27 sınıfın PlantVillage fotoğrafları, renkli ve arka planı silinmiş hâlleriyle (yaklaşık 1 GB, Git gerekir; tek bir sürüme sabitlenmiş) |
 | `scripts/download_plantdoc.py` | Sınıfları eşleşen PlantDoc fotoğrafları |
 | `scripts/prepare_external.py --download` | Endonezya patates ve Bangladeş domates veri setleri (Mendeley Data) |
 
@@ -118,7 +146,7 @@ Ardından sırayla şu adımlar (her betik, seçeneklerini dosyanın başında a
 6. **Tek seferlik son test:** `evaluate_B.py`, ardından `error_analysis.py --stage B`
 7. **Uygulama için dışa aktarma:** `export_onnx.py` (ONNX dosyalarını ve `models.json`'ı yazar)
 
-Tüm rastgele işlemler sabit seed kullanır. Bölme listeleri, tablolar ve grafikler `results/` altına kaydedilir ve depoda bulunur.
+Tüm rastgele işlemler sabit seed kullanır. Bölme listeleri, tablolar ve grafikler `results/` altına kaydedilir ve depoda bulunur. Her eğitimin eğrileri ve ayarları `results/runs/<çalışma>/<model>_seed<seed>/` klasöründe (`curves.png`, `history.csv`, `config.json`). Eğitim betikleri Windows için yazıldı ve Windows'ta çalıştırıldı.
 
 ## Nasıl çalışıyor?
 
@@ -143,7 +171,7 @@ app/
 scripts/                   veri hazırlama, eğitim, test, dışa aktarma
 src/                       ortak eğitim kodu (veri setleri, modeller)
 results/                   tablolar, grafikler ve test sonuçları
-packaging/                 PyInstaller tarifi ve dosya sürüm bilgisi
+packaging/                 PyInstaller ve kurulum tarifleri, lisans bildirimleri
 ```
 
 ## Güvenlik
@@ -165,7 +193,7 @@ Bu kuralları `app/tests/test_security.py` içindeki testler denetler.
 - PlantVillage'daki bazı yaprakların etiketi hatalı olabilir. "Sarı yaprak kıvırcıklık virüsü" etiketli bir domates yaprağı grubunu üç model de "bakteriyel leke" olarak tahmin ediyor; bu doğrulanmadı ve fotoğraflar çıkarılmadı.
 - PlantVillage test fotoğraflarının yaklaşık %2'sinin eğitim kümesinde hâlâ çok benzer bir fotoğrafı var. EfficientNet-B0 bu fotoğraflarda %100, geri kalanında %98,6 doğru; yani genel sonuca etkisi küçük.
 - Patates test sonucu (%99), patates test fotoğrafları eğitimdeki patates fotoğraflarıyla aynı kaynaktan geldiği için yüksek; genel bir sonuç değil.
-- .exe imzasız (bkz. [Uygulamayı indirme ve çalıştırma](#uygulamayı-indirme-ve-çalıştırma)).
+- .exe imzasız (bkz. [Uygulamayı indirme ve çalıştırma](#uygulamayı-indirme-ve-çalıştırma-windows)).
 
 ## Lisanslar
 
@@ -178,6 +206,7 @@ Bu kuralları `app/tests/test_security.py` içindeki testler denetler.
   - Bangladeş yüksek çözünürlüklü domates yaprağı görüntüleri, Mendeley Data, v1, 2025, doi:10.17632/74zvtzx9pr.1. CC BY 4.0.
 - **Ön eğitimli ağırlıklar:** MobileNetV2 ve EfficientNet-B0, torchvision'ın ImageNet ağırlıklarıyla başlar (BSD-3-Clause). torchvision belgeleri, ön eğitimli ağırlıkların eğitildikleri veri setinin koşullarını taşıyabileceğini belirtir.
 - **Ekran görüntüleri** (`docs/screenshots/`): PlantDoc test kümesinden fotoğraflar içerir (CC BY 4.0).
+- **Windows programlarının içindeki diğer yazılımlar:** Python, Qt / PySide6, ONNX Runtime, NumPy ve Pillow; her biri kendi lisansıyla. Tüm lisans metinleri [packaging/THIRD_PARTY_NOTICES.txt](packaging/THIRD_PARTY_NOTICES.txt) dosyasında; bu dosya uygulamanın yanına da kurulur.
 - **Kütüphaneler:** PyTorch ve torchvision (BSD-3-Clause), ONNX Runtime (MIT), PySide6 / Qt (LGPL-3.0), Pillow (MIT-CMU), NumPy (BSD-3-Clause), PyInstaller (oluşturulan programların dağıtımına izin veren istisnayla GPL-2.0).
 
 ## Ekip
