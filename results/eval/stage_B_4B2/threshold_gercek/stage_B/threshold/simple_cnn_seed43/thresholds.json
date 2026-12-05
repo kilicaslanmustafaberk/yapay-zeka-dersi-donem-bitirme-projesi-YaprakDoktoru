@@ -1,0 +1,169 @@
+{
+  "model": "simple_cnn",
+  "validation_files": [
+    "results\\eval\\stage_B_4B2\\simple_cnn_seed43\\predictions_val_real.csv"
+  ],
+  "validation_photos": 464,
+  "validation_accuracy": 0.5582,
+  "check_files": [
+    "results\\eval\\stage_B_4B2\\simple_cnn_seed43\\predictions_plantdoc.csv"
+  ],
+  "scores": {
+    "max_prob": {
+      "auroc_validation": 0.7602,
+      "targets": {
+        "0.80": {
+          "threshold": 0.691186,
+          "validation": {
+            "coverage": 0.3922,
+            "accuracy": 0.8022
+          },
+          "check_information_only": {
+            "coverage": 0.2813,
+            "accuracy": 0.7228
+          }
+        },
+        "0.85": {
+          "threshold": 0.734457,
+          "validation": {
+            "coverage": 0.3341,
+            "accuracy": 0.8516
+          },
+          "check_information_only": {
+            "coverage": 0.2479,
+            "accuracy": 0.7303
+          }
+        },
+        "0.90": {
+          "threshold": 0.869986,
+          "validation": {
+            "coverage": 0.2177,
+            "accuracy": 0.901
+          },
+          "check_information_only": {
+            "coverage": 0.156,
+            "accuracy": 0.75
+          }
+        },
+        "0.95": {
+          "threshold": 0.999332,
+          "validation": {
+            "coverage": 0.0302,
+            "accuracy": 1.0
+          },
+          "check_information_only": {
+            "coverage": 0.0111,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "auroc_check": 0.7264
+    },
+    "margin": {
+      "auroc_validation": 0.7576,
+      "targets": {
+        "0.80": {
+          "threshold": 0.46889,
+          "validation": {
+            "coverage": 0.431,
+            "accuracy": 0.8
+          },
+          "check_information_only": {
+            "coverage": 0.3203,
+            "accuracy": 0.6957
+          }
+        },
+        "0.85": {
+          "threshold": 0.600234,
+          "validation": {
+            "coverage": 0.347,
+            "accuracy": 0.8509
+          },
+          "check_information_only": {
+            "coverage": 0.2368,
+            "accuracy": 0.7294
+          }
+        },
+        "0.90": {
+          "threshold": 0.763066,
+          "validation": {
+            "coverage": 0.2371,
+            "accuracy": 0.9
+          },
+          "check_information_only": {
+            "coverage": 0.1755,
+            "accuracy": 0.7619
+          }
+        },
+        "0.95": {
+          "threshold": 0.99901,
+          "validation": {
+            "coverage": 0.0302,
+            "accuracy": 1.0
+          },
+          "check_information_only": {
+            "coverage": 0.0111,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "auroc_check": 0.7039
+    },
+    "certainty": {
+      "auroc_validation": 0.738,
+      "targets": {
+        "0.80": {
+          "threshold": 0.724178,
+          "validation": {
+            "coverage": 0.3556,
+            "accuracy": 0.8
+          },
+          "check_information_only": {
+            "coverage": 0.3064,
+            "accuracy": 0.7364
+          }
+        },
+        "0.85": {
+          "threshold": 0.787148,
+          "validation": {
+            "coverage": 0.2909,
+            "accuracy": 0.8519
+          },
+          "check_information_only": {
+            "coverage": 0.2117,
+            "accuracy": 0.75
+          }
+        },
+        "0.90": {
+          "threshold": 0.850167,
+          "validation": {
+            "coverage": 0.2177,
+            "accuracy": 0.901
+          },
+          "check_information_only": {
+            "coverage": 0.1643,
+            "accuracy": 0.7627
+          }
+        },
+        "0.95": {
+          "threshold": 0.997663,
+          "validation": {
+            "coverage": 0.0345,
+            "accuracy": 1.0
+          },
+          "check_information_only": {
+            "coverage": 0.0111,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "auroc_check": 0.7132
+    }
+  },
+  "best_score_per_target": {
+    "0.80": "margin",
+    "0.85": "margin",
+    "0.90": "margin",
+    "0.95": "certainty"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "model": "efficientnet_b0",
+  "seed": 44,
+  "best_epoch": 26,
+  "plantvillage": {
+    "photos": 5104,
+    "accuracy": 0.98511,
+    "macro_precision": 0.9842,
+    "macro_recall": 0.98503,
+    "macro_f1": 0.98428,
+    "classes_in_macro": 27,
+    "wrong_plant": 0.00098,
+    "median_confidence_right": 1.0,
+    "median_confidence_wrong": 0.88479,
+    "wrong_above_90": 33
+  },
+  "plantdoc": {
+    "photos": 359,
+    "accuracy": 0.56546,
+    "macro_precision": 0.55877,
+    "macro_recall": 0.548,
+    "macro_f1": 0.54834,
+    "classes_in_macro": 20,
+    "wrong_plant": 0.1727,
+    "median_confidence_right": 0.9987,
+    "median_confidence_wrong": 0.87685,
+    "wrong_above_90": 74
+  },
+  "potato": {
+    "photos": 102,
+    "accuracy": 0.98039,
+    "macro_precision": 0.97944,
+    "macro_recall": 0.97944,
+    "macro_f1": 0.97944,
+    "classes_in_macro": 2,
+    "wrong_plant": 0.0,
+    "median_confidence_right": 1.0,
+    "median_confidence_wrong": 0.54517,
+    "wrong_above_90": 0
+  },
+  "bd_healthy": {
+    "photos": 270,
+    "accuracy": 0.2963,
+    "macro_precision": 1.0,
+    "macro_recall": 0.2963,
+    "macro_f1": 0.45714,
+    "classes_in_macro": 1,
+    "wrong_plant": 0.04815,
+    "median_confidence_right": 0.94725,
+    "median_confidence_wrong": 0.80763,
+    "wrong_above_90": 71,
+    "called_diseased": 0.66667
+  }
+}

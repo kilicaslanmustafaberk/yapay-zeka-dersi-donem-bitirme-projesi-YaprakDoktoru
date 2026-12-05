@@ -1,0 +1,13 @@
+model,set,seeds,accuracy_mean,accuracy_sd,macro_f1_mean,macro_f1_sd,wrong_plant_mean,wrong_plant_sd,called_diseased_mean,called_diseased_sd
+simple_cnn,plantvillage,3,0.94769,0.00472,0.94308,0.00549,0.01313,0.0017,,
+simple_cnn,plantdoc,3,0.49396,0.00643,0.47374,0.00161,0.27855,0.00557,,
+simple_cnn,potato,3,0.95098,0.02594,0.9619,0.02091,0.02287,0.01132,,
+simple_cnn,bd_healthy,3,0.1,0.03208,0.18077,0.05395,0.54691,0.08334,0.58025,0.00566
+mobilenet_v2,plantvillage,3,0.97975,0.00375,0.97845,0.00353,0.00196,0.00078,,
+mobilenet_v2,plantdoc,3,0.56825,0.00279,0.55269,0.00815,0.19313,0.00978,,
+mobilenet_v2,potato,3,0.98693,0.01498,0.99242,0.00664,0.0098,0.01698,,
+mobilenet_v2,bd_healthy,3,0.22963,0.02253,0.37313,0.03012,0.17284,0.03855,0.64197,0.06524
+efficientnet_b0,plantvillage,3,0.98432,0.00208,0.9834,0.00249,0.00137,0.00068,,
+efficientnet_b0,plantdoc,3,0.57567,0.00895,0.55851,0.00889,0.17827,0.00737,,
+efficientnet_b0,potato,3,0.99346,0.01132,0.99315,0.01187,0.0,0.0,,
+efficientnet_b0,bd_healthy,3,0.32716,0.04419,0.49193,0.04934,0.07901,0.03855,0.60247,0.08126

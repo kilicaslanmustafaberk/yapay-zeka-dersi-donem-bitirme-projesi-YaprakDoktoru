@@ -1,0 +1,28 @@
+class,name_tr,photos,precision,recall,f1
+Apple___Apple_scab,E: Karaleke,95,0.9896,1.0000,0.9948
+Apple___Black_rot,E: Siyah çürüklük,96,1.0000,1.0000,1.0000
+Apple___Cedar_apple_rust,E: Sedir pası,43,1.0000,1.0000,1.0000
+Apple___healthy,E: Sağlıklı,247,1.0000,0.9960,0.9980
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,M: Gri yaprak lekesi,78,0.8111,0.9359,0.8690
+Corn_(maize)___Common_rust_,M: Pas,179,0.9890,1.0000,0.9944
+Corn_(maize)___Northern_Leaf_Blight,M: Kuzey yaprak yanıklığı,148,0.9627,0.8716,0.9149
+Corn_(maize)___healthy,M: Sağlıklı,174,1.0000,1.0000,1.0000
+Grape___Black_rot,Ü: Siyah çürüklük,176,1.0000,0.9943,0.9972
+Grape___Esca_(Black_Measles),Ü: Esca,208,1.0000,1.0000,1.0000
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Ü: Yaprak yanıklığı,164,1.0000,1.0000,1.0000
+Grape___healthy,Ü: Sağlıklı,68,0.9855,1.0000,0.9927
+"Pepper,_bell___Bacterial_spot",B: Bakteriyel leke,150,0.9803,0.9933,0.9868
+"Pepper,_bell___healthy",B: Sağlıklı,222,0.9865,0.9865,0.9865
+Potato___Early_blight,P: Erken yanıklık,152,0.9870,1.0000,0.9935
+Potato___Late_blight,P: Mildiyö,152,1.0000,0.9408,0.9695
+Potato___healthy,P: Sağlıklı,24,1.0000,0.9167,0.9565
+Tomato___Bacterial_spot,D: Bakteriyel leke,320,0.9222,0.9625,0.9419
+Tomato___Early_blight,D: Erken yanıklık,152,0.9869,0.9934,0.9902
+Tomato___Late_blight,D: Mildiyö,285,0.9558,0.9860,0.9706
+Tomato___Leaf_Mold,D: Yaprak küfü,144,0.9863,1.0000,0.9931
+Tomato___Septoria_leaf_spot,D: Septorya,266,0.9779,0.9962,0.9870
+Tomato___Spider_mites Two-spotted_spider_mite,D: Kırmızı örümcek,252,0.9960,0.9841,0.9900
+Tomato___Target_Spot,D: Hedef leke,211,0.9668,0.9668,0.9668
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,D: Sarı yaprak kıvırcıklık,804,0.9987,0.9751,0.9868
+Tomato___Tomato_mosaic_virus,D: Mozaik virüsü,56,1.0000,1.0000,1.0000
+Tomato___healthy,D: Sağlıklı,238,1.0000,0.9916,0.9958

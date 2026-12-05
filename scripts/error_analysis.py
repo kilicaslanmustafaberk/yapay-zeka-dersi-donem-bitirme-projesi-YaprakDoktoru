@@ -16,7 +16,11 @@ measured again) and answers three questions:
    Accuracy is compared on photos with and without a twin.
 3. What do the mistakes look like? A figure of example mistakes for the report.
 
-Outputs, results/eval/stage_<A|B>/errors/:
+Stage B (step 5.4): the test predictions of scripts/evaluate_B.py are read
+(results/eval/stage_B_4B2/), for the seed each model uses in the app:
+    .venv\\Scripts\\python.exe scripts\\error_analysis.py --stage B
+
+Outputs, results/eval/stage_A/errors/ (stage B: results/eval/stage_B_4B2/errors/):
     errors_test.csv        every wrong test photo of every model
     error_summary.csv      per model: mistakes, leaf groups behind them,
                            accuracy with / without a training twin
@@ -46,6 +50,8 @@ from src.plantvillage import COLOR_DIR, PROJECT_ROOT, RESULTS_DIR  # noqa: E402
 
 TABLES = RESULTS_DIR / "tables"
 NAMES_FILE = PROJECT_ROOT / "src" / "class_names_tr.csv"
+# Stage B: the seed of each model used in the app (best validation score, step 5.3, kararlar.md)
+APP_SEEDS_B = {"efficientnet_b0": 43, "mobilenet_v2": 44, "simple_cnn": 43}
 
 
 def parse_args() -> argparse.Namespace:
@@ -76,6 +82,21 @@ def training_twins(split_rows: list[dict], classes: list[str]) -> dict[str, bool
             twin[f"{cls}/{f}"] = bool(s >= CLOSE and sa == sb and na is not None and nb is not None
                                       and abs(na - nb) <= NEAR_NUMBER)
     return twin
+
+
+def read_predictions(args, name: str, classes: list[str]) -> list[dict]:
+    """Test predictions of one model in the step 4.1 format (file = 'class/file', labels as numbers)."""
+    if args.stage == "A":
+        path = args.out_dir / "stage_A" / f"{name}_seed{args.seed}" / "predictions_test.csv"
+        with path.open(encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    path = args.out_dir / "stage_B_4B2" / f"{name}_seed{APP_SEEDS_B[name]}" / "predictions_plantvillage.csv"
+    with path.open(encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:  # evaluate_B.py writes the path from the project folder
+        r["file"] = "/".join(r["file"].split("/")[-2:])
+        r["true_label"], r["pred_label"] = str(classes.index(r["true_class"])), str(classes.index(r["pred_class"]))
+    return rows
 
 
 def plot_examples(errors: list[dict], short: dict, path: Path, count: int) -> None:
@@ -111,7 +132,7 @@ def main() -> None:
         split_rows = list(csv.DictReader(f))
     group = {f"{r['class']}/{r['file']}": r["group"] for r in split_rows}
     twin = training_twins(split_rows, classes)
-    stage_dir = args.out_dir / f"stage_{args.stage}"
+    stage_dir = args.out_dir / ("stage_A" if args.stage == "A" else "stage_B_4B2")
     out = stage_dir / "errors"
     out.mkdir(parents=True, exist_ok=True)
     n_twin = sum(twin.values())
@@ -120,8 +141,7 @@ def main() -> None:
 
     all_errors, summary = [], []
     for name in args.models:
-        with (stage_dir / f"{name}_seed{args.seed}" / "predictions_test.csv").open(encoding="utf-8") as f:
-            preds = list(csv.DictReader(f))
+        preds = read_predictions(args, name, classes)
         right = {p["file"]: p["true_label"] == p["pred_label"] for p in preds}
         errors = []
         for p in preds:
